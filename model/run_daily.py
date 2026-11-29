@@ -1,7 +1,7 @@
 """The Ballgorithm daily run: grade whatever has finished, then build (or refresh) today's slate.
 
 Reads   data/raw/<date>/   (written by collect/collect.py)
-Writes  site/data/state.json, site/data/slate-<date>.json, site/data/index.json
+Writes  site/data/state.json, site/data/slate-<date>.json, site/data/index.json, site/data/teams.json
 
 Safe to run more than once a day: games that have already tipped keep the numbers they had, everything
 else is re-blended with the newest sources and lines, and the Hammer is re-picked only among games that
@@ -492,6 +492,13 @@ def main():
     print(f"graded {len(g)} ({sum(x['won'] for x in g)} right), still pending {((rep or {}).get('left'))}; "
           f"today {len(slate['games'])} games, waiting {len(slate['waiting'])}, hammer "
           f"{(slate.get('hammer') or {}).get('team')} {(slate.get('hammer') or {}).get('spread')}")
+    try:          # Teams tab: every game rebuilt from the slate files, so a failure here can't touch the slate
+        import teamlog
+        tl = teamlog.build(SITE, state["updated"])
+        teamlog.save(tl, SITE)
+        print(f"teams: {len(tl['games'])} games, {sum('sc' in x for x in tl['games'])} graded")
+    except Exception as e:
+        print("teams log failed:", type(e).__name__, str(e)[:300])
     if mom_out:   # never moves the blend; saved after the board so a failure here can't touch the slate
         try:
             momentum.save(mom_out)

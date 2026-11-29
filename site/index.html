@@ -294,6 +294,70 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
 .dg-sc .num{font-size:28px;font-weight:700}
 .dg-sc small{display:block;font-size:11px;color:var(--muted);margin-top:3px;white-space:nowrap}
 .whoop{font-family:var(--font-display);font-weight:700;color:var(--accent);letter-spacing:.03em}
+
+/* Teams */
+.tlink{color:inherit;text-decoration:none}
+.tlink:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.sel{height:36px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;padding:0 10px;max-width:220px}
+.tml{display:flex;flex-direction:column}
+.tmr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:11px 16px;border-top:1px solid var(--rule);color:inherit;text-decoration:none}
+.tmr:first-child{border-top:0}
+.tmr:hover{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+.tmr-main{min-width:0;display:flex;flex-direction:column;gap:2px}
+.tmr-name{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;min-width:0}
+.tmr-name b{font-family:var(--font-display);font-size:21px;font-weight:700;line-height:1.1}
+.tmr-name small{font-size:12px;color:var(--muted)}
+.tmr-sub{font-size:12.5px;color:var(--muted)}
+.tmr-v{text-align:right;line-height:1}
+.tmr-v .num{font-size:24px;font-weight:700}
+.tmr-v small{display:block;font-size:11px;color:var(--muted);margin-top:3px;white-space:nowrap}
+.tm-top{display:flex;flex-direction:column;gap:6px}
+.back{align-self:flex-start;font-size:13px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:4px;padding:2px 0}
+.back:hover{color:var(--ink)}
+.tm-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.tm-head h2{font-size:32px;line-height:1.05}
+.tm-head span.c{font-size:13px;color:var(--muted)}
+.nextg{padding:12px 16px;display:flex;flex-direction:column;gap:4px}
+.nextg .num{font-size:24px;font-weight:700}
+.db-legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--muted);padding:0 16px 10px}
+.db-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.db-legend .lr{border:2px solid var(--ink);background:var(--surface)}
+.db-legend .ld{background:var(--accent)}
+.db-legend .lz{width:0;height:12px;border-radius:0;border-left:1px dashed var(--muted);margin-right:8px;vertical-align:-2px}
+.db{border-top:1px solid var(--rule)}
+.db>summary,.db-axis{list-style:none;display:grid;grid-template-columns:156px minmax(0,1fr) 88px;grid-template-areas:"lab plot val";gap:4px 14px;align-items:center;padding:9px 16px}
+.db>summary{cursor:pointer}
+.db>summary::-webkit-details-marker{display:none}
+.db>summary:hover{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+.db[open]>summary{background:var(--surface-2)}
+.db-axis{padding-top:0;padding-bottom:4px}
+.db-lab{grid-area:lab;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.db-lab small{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.db-lab b{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.db-val{grid-area:val;text-align:right;line-height:1.1}
+.db-val .num{font-size:19px;font-weight:700}
+.db-val small{display:block;font-size:11.5px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.db-plot{grid-area:plot;position:relative;height:18px;margin:0 6px}
+.db-axis .db-plot{height:14px}
+.db-plot .zero{position:absolute;top:-9px;bottom:-9px;border-left:1px dashed var(--muted)}
+.db-axis .zero{display:none}
+.db-plot .grid{position:absolute;top:-9px;bottom:-9px;border-left:1px solid var(--rule)}
+.db-plot .seg{position:absolute;top:8px;height:2px;border-radius:1px;background:var(--accent);opacity:.5}
+.db-plot .ring,.db-plot .dot{position:absolute;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%}
+.db-plot .ring{border:2px solid var(--ink);background:var(--surface)}
+.db-plot .dot{background:var(--accent);box-shadow:0 0 0 2px var(--surface)}
+.db[open] .db-plot .dot{box-shadow:0 0 0 2px var(--surface-2)}
+.db-plot .tk{position:absolute;top:0;transform:translateX(-50%);font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums}
+.db-body{padding:4px 16px 14px;background:var(--surface-2);display:flex;flex-direction:column;gap:10px}
+.db-body .mt-stats .st .num{font-size:18px}
+.tt th,.tt td{padding:8px 7px}
+.tt th:first-child,.tt td:first-child{padding-left:10px}
+.tt td:first-child{white-space:normal}
+.tt th:last-child,.tt td:last-child{padding-right:10px}
+@media (max-width:560px){
+  .db>summary,.db-axis{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"lab val" "plot plot";gap:6px 10px}
+  .db-axis .db-lab,.db-axis .db-val{display:none}
+}
 </style>
 
 <header class="top">
@@ -307,6 +371,7 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
     </div>
     <nav class="tabs" role="tablist" aria-label="Views">
       <a href="#today" role="tab" data-view="today" aria-selected="true">Today</a>
+      <a href="#teams" role="tab" data-view="teams" aria-selected="false">Teams</a>
       <a href="#season" role="tab" data-view="season" aria-selected="false">Season</a>
       <a href="#sources" role="tab" data-view="sources" aria-selected="false">Sources</a>
       <a href="#dawgs" role="tab" data-view="dawgs" aria-selected="false">Dawgs</a>
@@ -345,6 +410,19 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
       </div>
     </div>
 
+  </section>
+
+  <!-- TEAMS -->
+  <section class="view" id="v-teams" aria-label="Teams" hidden>
+    <div class="slate"><h2 id="tv-title">Teams</h2><span id="tv-sub"></span></div>
+    <div class="tools">
+      <div class="field"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="tvq" type="search" list="tv-dl" placeholder="Find a team" aria-label="Find a team" autocomplete="off"><datalist id="tv-dl"></datalist></div>
+      <div class="ctl-row" id="tv-ctl" style="gap:8px">
+        <select class="sel" id="tv-conf" aria-label="Conference"></select>
+        <div class="seg" id="tv-sort" role="group" aria-label="Order teams"><button type="button" data-v="best" aria-pressed="true">BEST</button><button type="button" data-v="worst" aria-pressed="false">WORST</button><button type="button" data-v="az" aria-pressed="false">A–Z</button></div>
+      </div>
+    </div>
+    <div id="tv-body"><p class="empty">Loading teams…</p></div>
   </section>
 
   <!-- SEASON -->
@@ -487,12 +565,19 @@ const cache = {};
 async function getJSON(p){ const r = await fetch(p, {cache:"no-store"}); if (!r.ok) throw new Error(p); return r.json(); }
 
 /* ---------- Views ---------- */
-const VIEWS = ["today","season","sources","dawgs","momentum"];
-function showView(v){
-  if (!VIEWS.includes(v)) v = "today";
+const VIEWS = ["today","teams","season","sources","dawgs","momentum"];
+let VIEW = "today";
+function showView(h){
+  // "#teams/Duke" opens one team's page; every other view is a bare name
+  const [v0, ...rest] = String(h || "").split("/");
+  const v = VIEWS.includes(v0) ? v0 : "today";
+  VIEW = v;
   for (const x of VIEWS) $("#v-"+x).hidden = x!==v;
   document.querySelectorAll(".tabs a").forEach(a => a.setAttribute("aria-selected", String(a.dataset.view===v)));
+  if (v==="teams"){ let t = null; try { t = rest.length ? decodeURIComponent(rest.join("/")) : null; } catch(e) {} TSEL = t; renderTeamsTab(); }
 }
+const teamHref = t => "#teams/" + encodeURIComponent(t);
+const teamLink = t => `<a class="tlink" href="${esc(teamHref(t))}">${esc(t)}</a>`;
 window.addEventListener("hashchange", () => { showView(location.hash.slice(1)); window.scrollTo(0,0); });
 
 try { if (localStorage.getItem("ballgorithm:notes")==="open") $("#notes-card").open = true; } catch(e) {}
@@ -616,7 +701,7 @@ function gameCard(g){
   const ranks = t => { const tv = g.sources.torvik?.rank?.[t]; return tv ? "T "+tv : ""; };
   const lineOf = t => a ? `<span class="tline">${spr(t===g.home ? a.sh : -a.sh)}</span>` : "";
   const row = (t, p) => { const fav = a ? t===a.team : t===pk.team; return `
-    <div class="trow ${fav?"":"dog"}"><div class="tname"><b>${esc(t)}</b>${lineOf(t)}${dawgTag(t)}<span class="ranks">${esc(ranks(t))}</span></div>
+    <div class="trow ${fav?"":"dog"}"><div class="tname"><b>${teamLink(t)}</b>${lineOf(t)}${dawgTag(t)}<span class="ranks">${esc(ranks(t))}</span></div>
       <div class="tprob"><span class="num">${pct(p)}</span></div></div>`; };
   const lo = b.margin - b.sd, hi = b.margin + b.sd;
   const end = v => v>=0 ? `${short(g.home)} by ${Math.abs(v).toFixed(0)}` : `${short(g.away)} by ${Math.abs(v).toFixed(0)}`;
@@ -752,6 +837,197 @@ $("#gsort").addEventListener("click", e => {
   syncSort(); renderTiers();
 });
 
+/* ---------- Teams ---------- */
+// data/teams.json holds every game on the board, from the home side; each team's page flips it to that team's side.
+let TL = null, TLP = null, TIDX = null, TSEL = null, TCUR = [], TSORT = "best", TCONF = "";
+try { const v = localStorage.getItem("ballgorithm:tsort"); if (["best","worst","az"].includes(v)) TSORT = v; } catch(e) {}
+function loadTL(){
+  if (!TLP) TLP = getJSON("data/teams.json").then(d => { TL = d; TIDX = indexTeams(d); }).catch(() => { TL = false; });
+  return TLP;
+}
+function teamView(g, t){
+  const home = g.h===t, s = home ? 1 : -1;
+  const v = {g, date: g.d, opp: home ? g.a : g.h, home, neutral: !!g.n, our: g.m*s, sd: g.sd, p: home ? g.ph : 1-g.ph,
+    picked: g.pk===t, line: g.sh!=null ? g.sh*s : null, tot: g.t ?? null, mtot: g.mt ?? null,
+    src: Object.fromEntries(Object.entries(g.src||{}).map(([k,x]) => [k, x*s])), tags: g.tags||[], hm: g.hm||null, graded: !!g.sc};
+  if (g.sc){
+    v.pts = home ? g.sc[1] : g.sc[0]; v.opp_pts = home ? g.sc[0] : g.sc[1];
+    v.act = v.pts - v.opp_pts; v.won = v.act > 0; v.resid = v.act - v.our; v.pickRight = v.picked===v.won;
+    v.cover = v.line!=null ? v.act + v.line : null; v.ftot = g.sc[0] + g.sc[1];
+  }
+  return v;
+}
+function teamSum(V){
+  const G = V.filter(v => v.graded), n = G.length, sum = G.reduce((a,v) => a + v.resid, 0);
+  const L = G.filter(v => v.cover!=null), O = G.filter(v => v.tot!=null);
+  return {n, w: G.filter(v => v.won).length, pr: G.filter(v => v.pickRight).length, avg: n ? sum/n : null, score: sum/(n+4),
+    beat: G.filter(v => v.resid>0).length, mae: n ? G.reduce((a,v) => a + Math.abs(v.resid), 0)/n : null,
+    ats: {w: L.filter(v => v.cover>0).length, l: L.filter(v => v.cover<0).length, p: L.filter(v => v.cover===0).length},
+    ou: {n: O.length, over: O.filter(v => v.ftot > v.tot).length, avg: O.length ? O.reduce((a,v) => a + v.ftot - v.tot, 0)/O.length : null},
+    next: V.filter(v => !v.graded).slice(-1)[0] || null};
+}
+function indexTeams(d){
+  const T = {};
+  for (const g of d.games) for (const t of [g.h, g.a]) (T[t] ||= {team: t, conf: t===g.h ? g.hc : g.ac, games: []}).games.push(g);
+  for (const r of Object.values(T)){
+    r.v = r.games.map(g => teamView(g, r.team)).sort((a,b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+    Object.assign(r, teamSum(r.v));
+  }
+  return T;
+}
+const siteW = v => v.home && !v.neutral ? "vs" : v.neutral ? "vs" : "at";
+const oppTxt = v => `${siteW(v)} ${v.opp}${v.neutral ? " (N)" : ""}`;
+const dayShort = s => { const d = parseYMD(s); return `${DAYS[d.getDay()]} ${MONTHS[d.getMonth()]} ${d.getDate()}`; };
+const nextLbl = v => v.date===todayET() ? "Today" : v.date > todayET() ? "Next game" : "Waiting on a final";
+
+function renderTeamsTab(){
+  if (TL===null){ $("#tv-body").innerHTML = `<p class="empty">Loading teams…</p>`; loadTL().then(renderTeamsTab); return; }
+  if (TL===false || !STATE){
+    $("#tv-sub").textContent = "";
+    $("#tv-body").innerHTML = `<p class="empty">The team logs haven't been published to the board yet. They're built on every daily run; ask Claude to republish the board if this stays empty.</p>`;
+    return;
+  }
+  if (!$("#tv-dl").children.length){
+    $("#tv-dl").innerHTML = Object.keys(TIDX).sort((a,b) => a.localeCompare(b)).map(n => `<option value="${esc(n)}"></option>`).join("");
+    const confs = [...new Set(Object.values(TIDX).map(r => r.conf).filter(Boolean))].sort((a,b) => a.localeCompare(b));
+    $("#tv-conf").innerHTML = `<option value="">All conferences</option>` + confs.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+    $("#tv-conf").value = TCONF;
+  }
+  const G = TL.games.filter(g => g.sc), thru = G.length ? G[G.length-1].d : null;
+  $("#tv-sub").textContent = `${Object.keys(TIDX).length} teams · ${G.length} graded games${thru ? ` · through ${fmtDay(thru)}` : ""}`;
+  const r = TSEL && TIDX[TSEL];
+  $("#tv-ctl").hidden = !!r;
+  if (r) renderTeam(r); else renderTeamList();
+}
+
+function renderTeamList(){
+  const q = $("#tvq").value.trim().toLowerCase();
+  const R = Object.values(TIDX).filter(r => (!TCONF || r.conf===TCONF) && (!q || r.team.toLowerCase().includes(q)));
+  const az = (a,b) => a.team.localeCompare(b.team);
+  R.sort(TSORT==="az" ? az : (a,b) => (!a.n - !b.n) || (TSORT==="best" ? b.score - a.score : a.score - b.score) || az(a,b));
+  const row = r => {
+    const atsN = r.ats.w + r.ats.l + r.ats.p;
+    const sub = r.n ? `${r.w}-${r.n-r.w} · our picks ${r.pr}-${r.n-r.pr} · beat our number ${r.beat} of ${r.n}${atsN ? ` · vs DK ${recATS(r.ats)}` : ""}`
+      : r.next ? `No graded games yet · ${nextLbl(r.next).toLowerCase()} ${oppTxt(r.next)}` : "No graded games yet";
+    return `<a class="tmr" href="${esc(teamHref(r.team))}"><span class="tmr-main"><span class="tmr-name"><b>${esc(r.team)}</b>${dawgTag(r.team)}<small>${esc(r.conf||"")}</small></span><span class="tmr-sub">${esc(sub)}</span></span>
+      <span class="tmr-v"><span class="num">${r.n ? sgn(r.avg) : "—"}</span><small>vs our number</small></span></a>`;
+  };
+  $("#tv-body").innerHTML = `<div style="display:flex;flex-direction:column;gap:12px">
+    <p class="lede">Every team on the board and how its games have gone against our number. The big number is its average margin minus our number: plus means it has played better than we expected. Best and Worst rank teams as if each had 4 extra even games, so one blowout can't carry a team. Open a team for its game-by-game log.</p>
+    ${R.length ? `<section class="card tml" aria-label="Teams">${R.map(row).join("")}</section>` : `<p class="empty">No team matches${q ? ` “${esc(q)}”` : ""}.</p>`}</div>`;
+}
+
+function renderTeam(r){
+  const t = r.team, st = (STATE.teams || {})[t], mo = MOM && (MOM.teams || []).find(x => x.team===t);
+  const atsN = r.ats.w + r.ats.l + r.ats.p, ourSp = v => `${t} ${spr(-Math.round(v.our*10)/10)}`;
+  const tiles = [
+    ["Vs our number", r.n ? sgn(r.avg) : "—", r.n ? `Beat it ${r.beat} of ${r.n} · average miss ${f1(r.mae)}` : "No graded games yet"],
+    ["Record", `${r.w}-${r.n-r.w}`, "In games on our board"],
+    ["Our picks", r.n ? `${r.pr}-${r.n-r.pr}` : "—", r.n ? `${pct(r.pr/r.n)} right on their games` : "Picked once graded"],
+    ["Against DraftKings", atsN ? recATS(r.ats) : "—", atsN ? `Covered the spread ${r.ats.w} of ${atsN}` : "No lines on their games yet"]
+  ].map(([l,v,s]) => `<div class="card kpi"><span class="lbl">${l}</span><span class="num">${v}</span><small>${esc(s)}</small></div>`).join("");
+  const extra = [r.ou.n ? `Their games finished over our total ${r.ou.over} of ${r.ou.n} times, ${sgn(r.ou.avg)} points on average.` : "",
+    mo && mo.index!=null ? `Momentum Index ${s2(mo.index)} ±${mo.sd.toFixed(2)} (${mo.tag}).` : ""].filter(Boolean).join(" ");
+
+  // next game
+  const nx = r.next;
+  const next = nx ? `<section class="card nextg" aria-label="${esc(nextLbl(nx))}"><span class="lbl">${esc(nextLbl(nx))} · ${esc(fmtDay(nx.date))}${nx.g.tip ? " · "+esc(nx.g.tip) : ""}</span>
+      <span class="num">${esc(siteW(nx))} ${teamLink(nx.opp)}${nx.neutral ? " (N)" : ""}</span>
+      <span class="mkt">Our number <b>${esc(ourSp(nx))}</b> ±${f1(nx.sd)} · ${pct(nx.p)} to win${nx.line!=null ? ` · DraftKings <b>${esc(t)} ${spr(nx.line)}</b>` : ""}${nx.hm ? ` · Hammer: <b>${esc(nx.hm.team)} ${spr(nx.hm.spread)}</b>` : ""} · <a href="#today" data-slate="${esc(nx.date)}">Open the slate</a></span></section>` : "";
+
+  // game-by-game: our number (ring) against the final margin (dot), newest first, on one shared scale
+  TCUR = r.v.slice().reverse();
+  const vals = TCUR.flatMap(v => v.graded ? [v.our, v.act] : [v.our]).map(Math.abs);
+  const mx = Math.max(10, ...vals), step = mx > 40 ? 20 : 10, R = Math.ceil(mx/step)*step;
+  const x = val => (val + R) / (2*R) * 100;
+  const ticks = []; for (let k=-R; k<=R; k+=step) ticks.push(k);
+  const grid = ticks.filter(k => k!==0).map(k => `<span class="grid" style="left:${x(k)}%"></span>`).join("") + `<span class="zero" style="left:${x(0)}%"></span>`;
+  const axis = `<div class="db-axis" aria-hidden="true"><span class="db-lab"></span><div class="db-plot">${ticks.map(k => `<span class="tk" style="left:${x(k)}%">${k===0 ? "0" : (k>0 ? "+" : "−") + Math.abs(k)}</span>`).join("")}</div><span class="db-val"></span></div>`;
+  const rows = TCUR.map((v, i) => {
+    const lab = `<span class="db-lab"><small>${esc(dayShort(v.date))}</small><b>${esc(oppTxt(v))}</b></span>`;
+    if (!v.graded){
+      const tip = `${fmtDay(v.date)}: our number ${ourSp(v)}, not played yet`;
+      return `<details class="db" data-i="${i}"><summary title="${esc(tip)}">${lab}<div class="db-plot" aria-label="${esc(tip)}">${grid}<span class="ring" style="left:${x(v.our)}%"></span></div>
+        <span class="db-val"><span class="lbl">${esc(nextLbl(v))}</span><small>our ${esc(spr(-Math.round(v.our*10)/10))}</small></span></summary><div class="db-body"></div></details>`;
+    }
+    const lo = Math.min(v.our, v.act), hi = Math.max(v.our, v.act);
+    const tip = `${fmtDay(v.date)} ${oppTxt(v)}: our number ${ourSp(v)}, final ${v.won ? "won" : "lost"} by ${Math.abs(v.act)}, ${v.resid>=0 ? "beat" : "missed"} our number by ${f1(Math.abs(v.resid))}`;
+    return `<details class="db" data-i="${i}"><summary title="${esc(tip)}">${lab}
+      <div class="db-plot" role="img" aria-label="${esc(tip)}">${grid}<span class="seg" style="left:${x(lo)}%;width:${x(hi)-x(lo)}%"></span><span class="ring" style="left:${x(v.our)}%"></span><span class="dot" style="left:${x(v.act)}%"></span></div>
+      <span class="db-val"><span class="num">${sgn(v.resid)}</span><small>${v.won ? "W" : "L"} ${v.pts}–${v.opp_pts}${v.tags.includes("OT") ? " OT" : ""}</small></span></summary><div class="db-body"></div></details>`;
+  }).join("");
+  const chart = `<section class="card" aria-labelledby="gbg-h" style="overflow:hidden">
+    <div class="card-pad" style="padding-bottom:8px"><h3 id="gbg-h">Game by game: our number vs the final</h3>
+      <p class="lede">Each row is one game, newest first. The number on the right is the final margin minus our number. Right of the dashed line is a ${esc(t)} win. Open a game for each source's number and the DraftKings line.</p></div>
+    <div class="db-legend"><span><i class="lr"></i>Our number</span><span><i class="ld"></i>Final margin</span><span><i class="lz"></i>Even</span></div>
+    ${axis}${rows}</section>`;
+
+  // sources for this team
+  let srcCard = "";
+  if (st){
+    const E = st.err || {}, W = st.weights || {};
+    const live = SRC.filter(([k]) => (E[k] || {}).n);
+    const best = live.filter(([k]) => E[k].n >= 3).sort((a,b) => E[a[0]].mae - E[b[0]].mae)[0]?.[0];
+    const B = (st.bench || {}).market || {n: 0};
+    const basis = st.basis==="team" ? `With ${st.n} graded games, ${t}'s blend leans on its own record.`
+      : `${t} has ${st.n} graded ${st.n===1 ? "game" : "games"}, so its blend still borrows ${st.basis==="conference" ? "its conference's" : "Division I's"} record for each source. Its own record takes over at 10.`;
+    srcCard = `<section class="card card-pad" aria-labelledby="tsrc-h"><h3 id="tsrc-h">Which source reads ${esc(t)} best</h3>
+      ${live.length ? `<div class="tbl-wrap"><table class="tt"><thead><tr><th>Source</th><th class="r">Avg miss</th><th class="r">Weight</th></tr></thead><tbody>
+        ${live.map(([k,n]) => `<tr><td${k===best ? ' style="font-weight:700"' : ""}>${esc(n)}<div class="lede" style="font-size:11.5px;font-weight:400">${E[k].n} ${E[k].n===1 ? "game" : "games"}</div></td><td class="r">${f1(E[k].mae)}</td><td class="r">${pct(W[k] ?? 1/SRC.length)}</td></tr>`).join("")}
+        ${B.n ? `<tr><td>DraftKings <span class="basis">benchmark</span><div class="lede" style="font-size:11.5px">${B.n} ${B.n===1 ? "game" : "games"} · never weighted</div></td><td class="r">${f1(B.mae)}</td><td class="r">0%</td></tr>` : ""}</tbody></table></div>` : `<p class="empty">No graded source numbers for ${esc(t)} yet.</p>`}
+      <p class="lede">${esc(basis)} Avg miss is how far each source's margin landed from the final in ${esc(t)}'s games.</p></section>`;
+  }
+
+  $("#tv-body").innerHTML = `<div style="display:flex;flex-direction:column;gap:14px">
+    <div class="tm-top"><a class="back" href="#teams">← All teams</a>
+      <div class="tm-head"><h2>${esc(t)}</h2>${dawgTag(t)}${mo && mo.index!=null ? `<span class="mtag ${esc(mo.tag)}">${esc(mo.tag)}</span>` : ""}<span class="c">${esc(r.conf||"")}</span></div></div>
+    <div class="tiles">${tiles}</div>
+    ${extra ? `<p class="lede">${esc(extra)}</p>` : ""}
+    ${next}${chart}${srcCard}</div>`;
+}
+
+function gameDetail(v){
+  const t = TSEL, ourSp = `${t} ${spr(-Math.round(v.our*10)/10)}`;
+  const stats = [
+    `<div class="st"><span class="lbl">Our number</span><span class="num">${esc(ourSp)}</span><small>±${f1(v.sd)} · ${pct(v.p)} to win · ${esc(v.g.tier || "")}</small></div>`,
+    v.graded ? `<div class="st"><span class="lbl">Final</span><span class="num">${v.won ? "W" : "L"} ${v.pts}–${v.opp_pts}</span><small>${v.resid>=0 ? "Beat" : "Missed"} our number by ${f1(Math.abs(v.resid))}${v.tags.length ? " · "+esc(v.tags.join(", ")) : ""}</small></div>` : "",
+    `<div class="st"><span class="lbl">DraftKings</span><span class="num">${v.line!=null ? `${esc(t)} ${spr(v.line)}` : "—"}</span><small>${v.line==null ? "No line" : !v.graded ? "Line at last update" : v.cover>0 ? "Covered" : v.cover<0 ? "Didn't cover" : "Push"}</small></div>`,
+    `<div class="st"><span class="lbl">Total</span><span class="num">${v.tot!=null ? f1(v.tot) : "—"}</span><small>${[v.graded ? `final ${v.ftot}` : "", v.mtot!=null ? `DK ${v.mtot}` : ""].filter(Boolean).join(" · ") || "No total"}</small></div>`
+  ].join("");
+  const S = SRC.filter(([k]) => v.src[k]!=null);
+  const src = S.length ? `<div class="tbl-wrap"><table class="tt"><thead><tr><th>Source</th><th class="r">Their number</th>${v.graded ? '<th class="r">Missed by</th>' : ""}</tr></thead><tbody>${S.map(([k,n]) => `<tr><td>${esc(n)}</td><td class="r">${esc(t)} ${spr(-Math.round(v.src[k]*10)/10)}</td>${v.graded ? `<td class="r">${f1(Math.abs(v.act - v.src[k]))}</td>` : ""}</tr>`).join("")}</tbody></table></div>` : "";
+  const hm = v.hm ? `<p class="mkt">Hammer of the Day: <b>${esc(v.hm.team)} ${spr(v.hm.spread)}</b>${v.hm.res ? `, ${esc(v.hm.res)}` : ""}.</p>` : "";
+  return `<div class="mt-stats">${stats}</div>${src}${hm}<p class="mkt"><a href="#today" data-slate="${esc(v.date)}">Open the ${esc(fmtDay(v.date))} slate</a></p>`;
+}
+
+$("#tv-body").addEventListener("toggle", e => {
+  const d = e.target;
+  if (!d.classList || !d.classList.contains("db") || !d.open) return;
+  const body = d.querySelector(".db-body");
+  if (body && !body.innerHTML.trim()) body.innerHTML = gameDetail(TCUR[+d.dataset.i]);
+}, true);
+$("#tv-body").addEventListener("click", async e => {
+  const a = e.target.closest("[data-slate]"); if (!a) return;
+  e.preventDefault();
+  if (IDX.dates.includes(a.dataset.slate)) { await loadSlate(a.dataset.slate); renderToday(); }
+  location.hash = "today";
+});
+$("#tvq").addEventListener("input", () => { if (!TIDX) return; if (TSEL) location.hash = "teams"; else renderTeamList(); });
+$("#tvq").addEventListener("change", e => {
+  if (!TIDX) return;
+  const q = e.target.value.trim().toLowerCase(), hit = Object.keys(TIDX).find(n => n.toLowerCase()===q);
+  if (hit){ e.target.value = ""; location.hash = teamHref(hit).slice(1); }
+});
+$("#tv-conf").addEventListener("change", e => { TCONF = e.target.value; renderTeamList(); });
+function syncTSort(){ $("#tv-sort").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v===TSORT))); }
+syncTSort();
+$("#tv-sort").addEventListener("click", e => {
+  const b = e.target.closest("[data-v]"); if (!b) return;
+  TSORT = b.dataset.v; syncTSort();
+  try { localStorage.setItem("ballgorithm:tsort", TSORT); } catch(err) {}
+  renderTeamList();
+});
+
 /* ---------- Season ---------- */
 function renderSeason(){
   const r = STATE.records, m = STATE.model;
@@ -803,7 +1079,7 @@ function renderTeams(){
     const tt = WK==="total";
     const w = (tt ? t.tweights : t.weights) || {}, basis = (tt ? t.tbasis : t.basis) || "default", errs = (tt ? t.terr : t.err) || {};
     const best = Object.entries(w).sort((a,b)=>b[1]-a[1])[0]?.[0];
-    return `<tr><td><b>${esc(n)}</b> ${dawgTag(n)}<div class="lede" style="font-size:12px">${esc(t.conf||"")}</div></td><td class="r">${t.n}</td><td><span class="basis ${basis==="team"?"team":""}">${esc(basis)}</span></td>${SRC.map(([k]) => { const e = errs[k] || {n:0}; return `<td class="r"${basis!=="default" && k===best ? ' style="font-weight:700"' : ""}>${pct(w[k] ?? 1/SRC.length)}<div class="lede" style="font-size:11.5px">${e.n ? "miss "+f1(e.mae) : "—"}</div></td>`; }).join("")}</tr>`;
+    return `<tr><td><b>${teamLink(n)}</b> ${dawgTag(n)}<div class="lede" style="font-size:12px">${esc(t.conf||"")}</div></td><td class="r">${t.n}</td><td><span class="basis ${basis==="team"?"team":""}">${esc(basis)}</span></td>${SRC.map(([k]) => { const e = errs[k] || {n:0}; return `<td class="r"${basis!=="default" && k===best ? ' style="font-weight:700"' : ""}>${pct(w[k] ?? 1/SRC.length)}<div class="lede" style="font-size:11.5px">${e.n ? "miss "+f1(e.mae) : "—"}</div></td>`; }).join("")}</tr>`;
   }).join("") : `<tr><td colspan="${SRC.length+3}" class="muted">No team matches “${esc(q)}”.</td></tr>`;
   $("#tm-tbl").innerHTML = head + `<tbody>${body}</tbody>`;
 }
@@ -820,7 +1096,7 @@ function renderDawgs(){
     const best = b ? `<span class="dg-best">Best night: ${res}, ${f1(b.over)} better than our number (${esc(fmtDay(b.date))})</span>` : "";
     const cells = Array.from({length:5}, (_,i) => { const v = r.last[i]; return v==null ? `<span class="cell">·</span>` : `<span class="cell ${v>0?"up":v<0?"dn":""}">${sgn(v)}</span>`; }).join("");
     return `<div class="dg${r.rank<=3 ? " top" : ""}"><span class="dg-rk">${r.rank}</span>
-      <div class="dg-main"><div class="dg-name"><b>${esc(r.team)}</b>${dawgTag(r.team)}<span>${esc(r.conf||"")}</span></div>
+      <div class="dg-main"><div class="dg-name"><b>${teamLink(r.team)}</b>${dawgTag(r.team)}<span>${esc(r.conf||"")}</span></div>
         <span class="dg-sub">Average <b>${sgn(r.avg)}</b> vs our number · beat it <b>${r.beat} of ${r.n}</b>${r.whoop ? ` · <span class="whoop">${r.whoop} ${r.whoop>1 ? "WHOOPINS" : "WHOOPIN'"}</span>` : ""}</span>
         ${best}
         <div class="cells" aria-label="Last five results against our number">${cells}</div></div>
@@ -947,6 +1223,7 @@ $("#mscope").addEventListener("click", e => {
   showView(location.hash.slice(1));
   try { MOM = await getJSON("data/momentum.json"); } catch(e) { MOM = null; }   // separate, so a missing file can't break the board
   renderMomentum();
+  if (VIEW==="teams" && TIDX) renderTeamsTab();   // picks up the team's Momentum tag
 })();
 })();
 </script>
