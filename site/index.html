@@ -841,8 +841,31 @@ $("#gsort").addEventListener("click", e => {
 // data/teams.json holds every game on the board, from the home side; each team's page flips it to that team's side.
 let TL = null, TLP = null, TIDX = null, TSEL = null, TCUR = [], TSORT = "best", TCONF = "";
 try { const v = localStorage.getItem("ballgorithm:tsort"); if (["best","worst","az"].includes(v)) TSORT = v; } catch(e) {}
+// Fast path: data/teams.json, written on the same run as state.json. If it's missing or from an older run, the same
+// log is built here from the slate files (same fields as model/teamlog.py), so the tab never shows stale games.
+const r1 = (x, k=1) => x==null ? undefined : Math.floor(x * 10**k + 0.5) / 10**k;   // same as teamlog._r
+function slateEntry(g, ds){
+  const b = g.blend, r = g.result, mk = g.market || {};
+  const e = {id: g.id, d: ds, h: g.home, a: g.away, hc: g.home_conf, ac: g.away_conf, m: r1(b.margin), sd: r1(b.sd), ph: r1(b.p_home, 3),
+    pk: g.pick.team, tier: g.tier, t: r1(b.total), sh: mk.spread_home ?? undefined, mt: mk.total ?? undefined, n: g.neutral || undefined, tip: g.tip,
+    src: Object.fromEntries(Object.entries(g.sources || {}).filter(([,s]) => s && s.margin!=null).map(([k,s]) => [k, r1(s.margin)]))};
+  if (r){ e.sc = r.score; e.tags = r.tags; }
+  if (g.hammer) e.hm = {team: g.hammer.team, spread: g.hammer.spread, res: r ? r.hammer : null};
+  return e;
+}
+async function logFromSlates(){
+  const S = await Promise.all(IDX.dates.map(d => cache[d] ? cache[d] : getJSON(`data/slate-${d}.json`).then(x => (cache[d] = x))));
+  const games = [];
+  S.forEach((sl, i) => { const ds = IDX.dates[i]; for (const g of sl.games || []) if (g.result || ds===IDX.latest) games.push(slateEntry(g, ds)); });
+  return {updated: STATE.updated, latest: IDX.latest, games};
+}
 function loadTL(){
-  if (!TLP) TLP = getJSON("data/teams.json").then(d => { TL = d; TIDX = indexTeams(d); }).catch(() => { TL = false; });
+  if (!TLP) TLP = (async () => {
+    let d = null;
+    try { d = await getJSON("data/teams.json"); } catch(e) {}
+    if (!d || d.updated !== STATE.updated || d.latest !== IDX.latest){ try { d = await logFromSlates(); } catch(e) { d = null; } }
+    if (d){ TL = d; TIDX = indexTeams(d); } else TL = false;
+  })();
   return TLP;
 }
 function teamView(g, t){

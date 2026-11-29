@@ -4,7 +4,8 @@ Rebuilt from scratch on every run from the slate files, so it never drifts from 
 One entry per game, from the home team's side; the page flips it for the away team.
 
 Writes site/data/teams.json:
-  {"updated": ..., "latest": "<latest slate date>", "games": [ ... ]}
+  {"updated": <state.json's "updated", so the page can tell it's from the same run>, "latest": "<latest slate date>", "games": [ ... ]}
+If the page finds this file missing or from an older run, it builds the same log from the slate files itself.
 Each game keeps only what the Teams tab shows:
   id, d (date), h / a (home / away), hc / ac (conferences), n (neutral, only when true),
   m (our blended margin, home side), sd, ph (home win chance), pk (our pick), tier,
@@ -13,7 +14,7 @@ Each game keeps only what the Teams tab shows:
 Games on the latest slate that haven't been graded yet are kept as upcoming (no sc). Older games that never got a
 final (postponed, cancelled) are left out.
 """
-import json, os
+import json, math, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site", "data")
@@ -28,7 +29,8 @@ def _load(path):
 
 
 def _r(x, k=1):
-    return None if x is None else round(x, k)
+    # half-up in plain float math, written the same way in the page's fallback, so both give identical numbers
+    return None if x is None else math.floor(x * 10 ** k + 0.5) / 10 ** k
 
 
 def entry(g, date):
@@ -69,6 +71,6 @@ def save(out, site=SITE):
 
 
 if __name__ == "__main__":
-    out = build()
+    out = build(updated=(_load(os.path.join(SITE, "state.json")) or {}).get("updated"))
     save(out)
     print(f"teams.json: {len(out['games'])} games, {sum('sc' in g for g in out['games'])} graded")
