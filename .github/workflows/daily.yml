@@ -3,6 +3,7 @@ name: Daily collect and build
 on:
   schedule:
     - cron: "40 10 * * *"   # about 5:40 AM Eastern (6:40 AM in daylight time): finals, then today's slate
+    - cron: "10 15 * * 1-5" # weekdays about 10:10 AM Eastern (11:10 AM in daylight time): midday refresh ahead of the 11:37 board publish
     - cron: "20 20 * * *"   # about 3:20 PM Eastern (4:20 PM in daylight time): fresh lines, re-blend games not yet tipped
   workflow_dispatch: {}
 
