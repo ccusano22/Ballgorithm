@@ -1,8 +1,8 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T16:07:14-05:00",
+ "generated_at": "2026-11-30T18:42:15-05:00",
  "notes": [
-  "10 D1 games on the board. Coverage: Torvik 0, Haslametrics 10, ESPN 10, DRatings 0, Massey 9, CBBD 10, DraftKings lines 10.",
+  "10 D1 games on the board (1 locked at tip). Coverage: Torvik 0, Haslametrics 9, ESPN 9, DRatings 9, Massey 8, CBBD 9, DraftKings lines 9.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "5 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
  ],
@@ -163,6 +163,11 @@
      "total": 150.8,
      "note": "Published projection: Florida A&M 61.7, Kennesaw St. 89.1."
     },
+    "dratings": {
+     "margin": 20.7,
+     "total": 156.7,
+     "note": "Published projection: Florida A&M 68.0, Kennesaw St. 88.7."
+    },
     "massey": {
      "margin": 19.5,
      "total": 152.5,
@@ -181,16 +186,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
     "spread_home": -24.5,
     "total": 155.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -217,34 +218,36 @@
      }
     },
     "used": {
-     "hasla": 0.273,
-     "espn": 0.252,
-     "massey": 0.272,
-     "cbbd": 0.203
+     "hasla": 0.215,
+     "espn": 0.198,
+     "dratings": 0.212,
+     "massey": 0.215,
+     "cbbd": 0.16
     },
     "used_total": {
-     "hasla": 0.505,
-     "massey": 0.495
+     "hasla": 0.33,
+     "dratings": 0.348,
+     "massey": 0.322
     }
    },
    "blend": {
-    "margin": 22.18,
-    "src_sd": 3.22,
+    "margin": 21.87,
+    "src_sd": 2.92,
     "model_sd": 12.33,
-    "sd": 12.74,
-    "p_home": 0.9592,
-    "p_sd": 0.0177,
-    "total": 151.6,
+    "sd": 12.67,
+    "p_home": 0.9578,
+    "p_sd": 0.016,
+    "total": 153.4,
     "total_sd": 17.0,
     "baseline_total": 154.7,
     "lean": "near",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Kennesaw St.",
     "dog": "Florida A&M",
-    "p": 0.9592,
-    "margin": 22.18,
+    "p": 0.9578,
+    "margin": 21.87,
     "lock": true
    },
    "momentum": {
@@ -278,7 +281,7 @@
     }
    },
    "tier": "Strong",
-   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "tier_reason": "4 core systems agree (win chance ±2%)",
    "result": null
   },
   {
@@ -299,6 +302,11 @@
      "total": 153.6,
      "note": "Published projection: Southeast Missouri 64.6, Wichita St. 89.0."
     },
+    "dratings": {
+     "margin": 17.5,
+     "total": 150.7,
+     "note": "Published projection: Southeast Missouri 66.6, Wichita St. 84.1."
+    },
     "massey": {
      "margin": 17.5,
      "total": 150.5,
@@ -317,16 +325,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
     "spread_home": -20.5,
     "total": 151.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -353,34 +357,36 @@
      }
     },
     "used": {
-     "hasla": 0.287,
-     "espn": 0.261,
-     "massey": 0.281,
-     "cbbd": 0.171
+     "hasla": 0.223,
+     "espn": 0.203,
+     "dratings": 0.224,
+     "massey": 0.218,
+     "cbbd": 0.132
     },
     "used_total": {
-     "hasla": 0.481,
-     "massey": 0.519
+     "hasla": 0.314,
+     "dratings": 0.347,
+     "massey": 0.339
     }
    },
    "blend": {
-    "margin": 20.12,
-    "src_sd": 2.66,
+    "margin": 19.53,
+    "src_sd": 2.56,
     "model_sd": 12.33,
-    "sd": 12.61,
-    "p_home": 0.9446,
-    "p_sd": 0.0204,
-    "total": 152.0,
+    "sd": 12.59,
+    "p_home": 0.9395,
+    "p_sd": 0.0201,
+    "total": 151.5,
     "total_sd": 17.0,
     "baseline_total": 156.0,
     "lean": "near",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Wichita St.",
     "dog": "Southeast Missouri",
-    "p": 0.9446,
-    "margin": 20.12,
+    "p": 0.9395,
+    "margin": 19.53,
     "lock": true
    },
    "momentum": {
@@ -416,7 +422,7 @@
     }
    },
    "tier": "Strong",
-   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "tier_reason": "4 core systems agree (win chance ±2%)",
    "result": null
   },
   {
@@ -437,6 +443,11 @@
      "total": 153.2,
      "note": "Published projection: Montana 67.8, Arizona St. 85.4."
     },
+    "dratings": {
+     "margin": 17.7,
+     "total": 146.3,
+     "note": "Published projection: Montana 64.3, Arizona St. 82.0."
+    },
     "massey": {
      "margin": 14.5,
      "total": 149.5,
@@ -455,16 +466,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
-    "spread_home": -22.5,
+    "spread_home": -21.5,
     "total": 142.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -491,34 +498,36 @@
      }
     },
     "used": {
-     "hasla": 0.303,
-     "espn": 0.247,
-     "massey": 0.234,
-     "cbbd": 0.216
+     "hasla": 0.237,
+     "espn": 0.193,
+     "dratings": 0.216,
+     "massey": 0.184,
+     "cbbd": 0.17
     },
     "used_total": {
-     "hasla": 0.458,
-     "massey": 0.542
+     "hasla": 0.303,
+     "dratings": 0.339,
+     "massey": 0.358
     }
    },
    "blend": {
-    "margin": 14.6,
-    "src_sd": 2.69,
+    "margin": 15.27,
+    "src_sd": 2.77,
     "model_sd": 12.33,
-    "sd": 12.62,
-    "p_home": 0.8764,
+    "sd": 12.64,
+    "p_home": 0.8866,
     "p_sd": 0.0477,
-    "total": 151.2,
+    "total": 149.5,
     "total_sd": 17.0,
     "baseline_total": 140.7,
     "lean": "over",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Arizona St.",
     "dog": "Montana",
-    "p": 0.8764,
-    "margin": 14.6,
+    "p": 0.8866,
+    "margin": 15.27,
     "lock": false
    },
    "momentum": {
@@ -551,7 +560,7 @@
     }
    },
    "tier": "Strong",
-   "tier_reason": "3 core systems agree (win chance ±5%)",
+   "tier_reason": "4 core systems agree (win chance ±5%)",
    "result": null
   },
   {
@@ -572,6 +581,11 @@
      "total": 142.7,
      "note": "Published projection: Western Illinois 65.3, Houston Christian 77.4."
     },
+    "dratings": {
+     "margin": 11.3,
+     "total": 136.1,
+     "note": "Published projection: Western Illinois 62.4, Houston Christian 73.7."
+    },
     "massey": {
      "margin": 7.5,
      "total": 142.5,
@@ -590,16 +604,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
     "spread_home": -13.5,
     "total": 136.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -626,34 +636,36 @@
      }
     },
     "used": {
-     "hasla": 0.276,
-     "espn": 0.261,
-     "massey": 0.269,
-     "cbbd": 0.194
+     "hasla": 0.217,
+     "espn": 0.206,
+     "dratings": 0.213,
+     "massey": 0.212,
+     "cbbd": 0.153
     },
     "used_total": {
-     "hasla": 0.507,
-     "massey": 0.493
+     "hasla": 0.324,
+     "dratings": 0.36,
+     "massey": 0.316
     }
    },
    "blend": {
-    "margin": 10.57,
-    "src_sd": 1.84,
+    "margin": 10.73,
+    "src_sd": 1.67,
     "model_sd": 12.33,
-    "sd": 12.47,
-    "p_home": 0.8018,
-    "p_sd": 0.0437,
-    "total": 142.6,
+    "sd": 12.44,
+    "p_home": 0.8057,
+    "p_sd": 0.0397,
+    "total": 140.3,
     "total_sd": 17.0,
     "baseline_total": 149.4,
     "lean": "under",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Houston Christian",
     "dog": "Western Illinois",
-    "p": 0.8018,
-    "margin": 10.57,
+    "p": 0.8057,
+    "margin": 10.73,
     "lock": false
    },
    "momentum": {
@@ -687,7 +699,7 @@
     }
    },
    "tier": "Strong",
-   "tier_reason": "3 core systems agree (win chance ±4%)",
+   "tier_reason": "4 core systems agree (win chance ±4%)",
    "result": null
   },
   {
@@ -708,6 +720,11 @@
      "total": 145.6,
      "note": "Published projection: Chicago St. 67.3, Evansville 78.2."
     },
+    "dratings": {
+     "margin": 7.9,
+     "total": 135.3,
+     "note": "Published projection: Chicago St. 63.7, Evansville 71.6."
+    },
     "massey": {
      "margin": 9.5,
      "total": 141.5,
@@ -726,16 +743,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
-    "spread_home": -7.5,
+    "spread_home": -8.5,
     "total": 133.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -762,34 +775,36 @@
      }
     },
     "used": {
-     "hasla": 0.26,
-     "espn": 0.262,
-     "massey": 0.274,
-     "cbbd": 0.205
+     "hasla": 0.207,
+     "espn": 0.208,
+     "dratings": 0.204,
+     "massey": 0.218,
+     "cbbd": 0.163
     },
     "used_total": {
-     "hasla": 0.443,
-     "massey": 0.557
+     "hasla": 0.285,
+     "dratings": 0.357,
+     "massey": 0.358
     }
    },
    "blend": {
-    "margin": 9.45,
-    "src_sd": 1.02,
+    "margin": 9.13,
+    "src_sd": 1.1,
     "model_sd": 12.33,
-    "sd": 12.37,
-    "p_home": 0.7775,
-    "p_sd": 0.0245,
-    "total": 143.3,
+    "sd": 12.38,
+    "p_home": 0.7697,
+    "p_sd": 0.0267,
+    "total": 140.5,
     "total_sd": 17.0,
     "baseline_total": 139.4,
     "lean": "near",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Evansville",
     "dog": "Chicago St.",
-    "p": 0.7775,
-    "margin": 9.45,
+    "p": 0.7697,
+    "margin": 9.13,
     "lock": false
    },
    "momentum": {
@@ -825,7 +840,7 @@
     }
    },
    "tier": "Strong",
-   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "tier_reason": "4 core systems agree (win chance ±3%)",
    "result": null
   },
   {
@@ -846,6 +861,11 @@
      "total": 146.4,
      "note": "Published projection: Lindenwood 68.3, Missouri St. 78.1."
     },
+    "dratings": {
+     "margin": 7.8,
+     "total": 142.8,
+     "note": "Published projection: Lindenwood 67.5, Missouri St. 75.3."
+    },
     "massey": {
      "margin": 11.5,
      "total": 144.5,
@@ -864,16 +884,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
     "spread_home": -8.5,
     "total": 140.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -900,34 +916,36 @@
      }
     },
     "used": {
-     "hasla": 0.275,
-     "espn": 0.255,
-     "massey": 0.312,
-     "cbbd": 0.158
+     "hasla": 0.213,
+     "espn": 0.198,
+     "dratings": 0.225,
+     "massey": 0.242,
+     "cbbd": 0.123
     },
     "used_total": {
-     "hasla": 0.511,
-     "massey": 0.489
+     "hasla": 0.334,
+     "dratings": 0.346,
+     "massey": 0.319
     }
    },
    "blend": {
-    "margin": 8.32,
-    "src_sd": 3.1,
+    "margin": 8.2,
+    "src_sd": 2.78,
     "model_sd": 12.33,
-    "sd": 12.71,
-    "p_home": 0.7436,
-    "p_sd": 0.0841,
-    "total": 145.5,
+    "sd": 12.64,
+    "p_home": 0.7419,
+    "p_sd": 0.0752,
+    "total": 144.5,
     "total_sd": 17.0,
     "baseline_total": 137.2,
     "lean": "over",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Missouri St.",
     "dog": "Lindenwood",
-    "p": 0.7436,
-    "margin": 8.32,
+    "p": 0.7419,
+    "margin": 8.2,
     "lock": false
    },
    "momentum": {
@@ -981,6 +999,11 @@
      "total": 160.5,
      "note": "Published projection: Washington St. 77.6, Murray St. 83.0."
     },
+    "dratings": {
+     "margin": 8.7,
+     "total": 157.3,
+     "note": "Published projection: Washington St. 74.3, Murray St. 83.0."
+    },
     "massey": {
      "margin": 1.5,
      "total": 156.5,
@@ -999,16 +1022,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
     "spread_home": -11.5,
     "total": 159.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -1035,34 +1054,36 @@
      }
     },
     "used": {
-     "hasla": 0.254,
-     "espn": 0.271,
-     "massey": 0.264,
-     "cbbd": 0.211
+     "hasla": 0.201,
+     "espn": 0.214,
+     "dratings": 0.212,
+     "massey": 0.208,
+     "cbbd": 0.166
     },
     "used_total": {
-     "hasla": 0.471,
-     "massey": 0.529
+     "hasla": 0.301,
+     "dratings": 0.361,
+     "massey": 0.338
     }
    },
    "blend": {
-    "margin": 6.48,
-    "src_sd": 3.45,
+    "margin": 6.95,
+    "src_sd": 3.2,
     "model_sd": 12.33,
-    "sd": 12.8,
-    "p_home": 0.6937,
-    "p_sd": 0.0982,
-    "total": 158.4,
+    "sd": 12.74,
+    "p_home": 0.7074,
+    "p_sd": 0.0914,
+    "total": 158.0,
     "total_sd": 17.0,
     "baseline_total": 151.2,
     "lean": "over",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Murray St.",
     "dog": "Washington St.",
-    "p": 0.6937,
-    "margin": 6.48,
+    "p": 0.7074,
+    "margin": 6.95,
     "lock": false
    },
    "momentum": {
@@ -1097,7 +1118,7 @@
     }
    },
    "tier": "Mid",
-   "tier_reason": "some source disagreement (win chance ±10%)",
+   "tier_reason": "some source disagreement (win chance ±9%)",
    "result": null,
    "hammer": {
     "id": "2026-11-30-washington-st-murray-st",
@@ -1105,10 +1126,10 @@
     "side": "away",
     "spread": 11.5,
     "spread_home": -11.5,
-    "edge": 5.02,
-    "cover_p": 0.6525,
-    "agree": 4,
-    "n": 4
+    "edge": 4.55,
+    "cover_p": 0.6395,
+    "agree": 5,
+    "n": 5
    }
   },
   {
@@ -1129,6 +1150,11 @@
      "total": 153.4,
      "note": "Published projection: Montana St. 79.8, South Dakota 73.6."
     },
+    "dratings": {
+     "margin": -4.4,
+     "total": 151.8,
+     "note": "Published projection: Montana St. 78.1, South Dakota 73.7."
+    },
     "massey": {
      "margin": -3.5,
      "total": 153.5,
@@ -1147,16 +1173,12 @@
     "torvik": {
      "margin": null,
      "note": "No number today."
-    },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
     }
    },
    "market": {
-    "spread_home": 5.5,
+    "spread_home": 4.5,
     "total": 146.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -1183,34 +1205,36 @@
      }
     },
     "used": {
-     "hasla": 0.3,
-     "espn": 0.265,
-     "massey": 0.231,
-     "cbbd": 0.204
+     "hasla": 0.234,
+     "espn": 0.207,
+     "dratings": 0.22,
+     "massey": 0.181,
+     "cbbd": 0.159
     },
     "used_total": {
-     "hasla": 0.551,
-     "massey": 0.449
+     "hasla": 0.362,
+     "dratings": 0.342,
+     "massey": 0.296
     }
    },
    "blend": {
-    "margin": -6.29,
-    "src_sd": 2.05,
+    "margin": -5.88,
+    "src_sd": 1.96,
     "model_sd": 12.33,
-    "sd": 12.5,
-    "p_home": 0.3073,
-    "p_sd": 0.0574,
-    "total": 153.4,
+    "sd": 12.49,
+    "p_home": 0.3189,
+    "p_sd": 0.0551,
+    "total": 152.9,
     "total_sd": 17.0,
     "baseline_total": 148.9,
     "lean": "near",
-    "n_sources": 4
+    "n_sources": 5
    },
    "pick": {
     "team": "Montana St.",
     "dog": "South Dakota",
-    "p": 0.6927,
-    "margin": 6.29,
+    "p": 0.6811,
+    "margin": 5.88,
     "lock": false
    },
    "momentum": {
@@ -1267,6 +1291,11 @@
      "total": 140.5,
      "note": "Published projection: Binghamton 70.7, Fairleigh Dickinson 69.8."
     },
+    "dratings": {
+     "margin": 2.9,
+     "total": 135.5,
+     "note": "Published projection: Binghamton 66.3, Fairleigh Dickinson 69.2."
+    },
     "espn": {
      "margin": 4.12,
      "derived": true,
@@ -1281,19 +1310,15 @@
      "margin": null,
      "note": "No number today."
     },
-    "dratings": {
-     "margin": null,
-     "note": "No number today."
-    },
     "massey": {
      "margin": null,
      "note": "No number today."
     }
    },
    "market": {
-    "spread_home": -3.5,
+    "spread_home": -2.5,
     "total": 137.5,
-    "book": "Draft Kings"
+    "book": "DraftKings"
    },
    "injuries": [],
    "weights": {
@@ -1320,32 +1345,34 @@
      }
     },
     "used": {
-     "hasla": 0.375,
-     "espn": 0.35,
-     "cbbd": 0.275
+     "hasla": 0.279,
+     "espn": 0.261,
+     "dratings": 0.255,
+     "cbbd": 0.205
     },
     "used_total": {
-     "hasla": 1.0
+     "hasla": 0.435,
+     "dratings": 0.565
     }
    },
    "blend": {
-    "margin": 0.83,
-    "src_sd": 2.39,
+    "margin": 1.36,
+    "src_sd": 2.27,
     "model_sd": 12.33,
-    "sd": 12.56,
-    "p_home": 0.5264,
-    "p_sd": 0.0763,
-    "total": 140.5,
+    "sd": 12.54,
+    "p_home": 0.5431,
+    "p_sd": 0.0727,
+    "total": 137.7,
     "total_sd": 17.0,
     "baseline_total": 129.4,
     "lean": "over",
-    "n_sources": 3
+    "n_sources": 4
    },
    "pick": {
     "team": "Fairleigh Dickinson",
     "dog": "Binghamton",
-    "p": 0.5264,
-    "margin": 0.83,
+    "p": 0.5431,
+    "margin": 1.36,
     "lock": false
    },
    "momentum": {
@@ -1379,7 +1406,7 @@
     }
    },
    "tier": "Mid",
-   "tier_reason": "some source disagreement (win chance ±8%)",
+   "tier_reason": "some source disagreement (win chance ±7%)",
    "result": null
   }
  ],
@@ -1390,10 +1417,10 @@
   "side": "away",
   "spread": 11.5,
   "spread_home": -11.5,
-  "edge": 5.02,
-  "cover_p": 0.6525,
-  "agree": 4,
-  "n": 4
+  "edge": 4.55,
+  "cover_p": 0.6395,
+  "agree": 5,
+  "n": 5
  },
  "graded": false,
  "unmatched": [
