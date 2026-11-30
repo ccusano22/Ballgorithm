@@ -11,6 +11,7 @@ import datetime, json, os, re, statistics, sys, zoneinfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine as E
 import names as N
+import track
 
 ET = zoneinfo.ZoneInfo("America/New_York")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -78,7 +79,26 @@ def parse_odds(o, home_abbr, away_abbr):
         sh = float(o["spread"])
     if sh is None:
         return None
-    return {"spread_home": sh, "total": o.get("overUnder"), "book": (o.get("provider") or {}).get("name") or "DraftKings"}
+    out = {"spread_home": sh, "total": o.get("overUnder"), "book": (o.get("provider") or {}).get("name") or "DraftKings"}
+    # American prices for the track record and the long-shot finder (DraftKings posts "OFF" on lopsided moneylines)
+    for mk, key in (("moneyline", "ml"), ("pointSpread", "sp")):
+        for side in ("home", "away"):
+            v = american(((((o.get(mk) or {}).get(side) or {}).get("close") or {}).get("odds")))
+            if v is not None:
+                out[f"{key}_{side}"] = v
+    return out
+
+
+def american(x):
+    """'-250' / '+180' / 'EVEN' -> int; 'OFF', blanks and nonsense -> None."""
+    s = str(x or "").strip().upper()
+    if s in ("EVEN", "EV", "PK"):
+        return 100
+    try:
+        v = int(float(s.replace("+", "")))
+    except ValueError:
+        return None
+    return v if abs(v) >= 100 else None
 
 
 def espn_games(sb, unmatched):
@@ -108,6 +128,16 @@ def espn_games(sb, unmatched):
             g["market"] = parse_odds(odds[0], cs["home"]["team"].get("abbreviation"), cs["away"]["team"].get("abbreviation"))
         out.append(g)
     return out
+
+
+def game_id(day_iso, away, home):
+    return f"{day_iso}-" + re.sub(r"[^a-z0-9]+", "-", f"{away}-{home}".lower()).strip("-")
+
+
+def raw_markets(day_iso):
+    """{game_id: market} from that day's saved ESPN scoreboard (the last DraftKings snapshot the collector took)."""
+    sb = jload(os.path.join(RAW, day_iso, "espn_scoreboard.json"))
+    return {game_id(day_iso, g["away"], g["home"]): g["market"] for g in espn_games(sb, set()) if g.get("market")}
 
 
 def tip(g, day):
@@ -359,7 +389,7 @@ def build_today(state, now, momentum=None):
     for g in sched:
         if g["state"] != "pre":
             continue
-        gid = f"{today.isoformat()}-" + re.sub(r"[^a-z0-9]+", "-", f"{g['away']}-{g['home']}".lower()).strip("-")
+        gid = game_id(today.isoformat(), g["away"], g["home"])
         tsort, tlabel = tip(g, today)
         if gid in locked_ids or tsort <= now_m + 2:
             continue
@@ -458,6 +488,11 @@ def build_today(state, now, momentum=None):
                 pg["hammer"] = None
     else:
         E.set_hammer(slate, state, eligible={x["id"] for x in games})
+    try:          # long-shot finder: display only, a failure here leaves the slate as it was
+        slate["longshots"] = track.slate_longshots(slate["games"], {x["id"] for x in games},
+                                                   (old or {}).get("longshots"), locked_ids)
+    except Exception as e:
+        print("long shots failed:", type(e).__name__, str(e)[:300])
     slate["unmatched"] = sorted(unmatched)
     jsave(path, slate)
     idx = jload(os.path.join(SITE, "index.json"), {"dates": []})
@@ -487,6 +522,10 @@ def main():
     slate = build_today(state, now, mom)
     state["updated"] = now.isoformat(timespec="seconds")
     E.refresh_display(state)
+    try:          # track record + long-shot record, rebuilt from the slate files
+        state["track"] = track.build(SITE, raw_markets, state["updated"])
+    except Exception as e:
+        print("track record failed:", type(e).__name__, str(e)[:300])
     jsave(os.path.join(SITE, "state.json"), state)
     g = (rep or {}).get("graded", [])
     print(f"graded {len(g)} ({sum(x['won'] for x in g)} right), still pending {((rep or {}).get('left'))}; "

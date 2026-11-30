@@ -37,11 +37,13 @@ one was missing. `data/raw/<date>/status.json` records what worked on every run.
 - `model/run_daily.py` — grade what finished, build or refresh today's slate
 - `model/momentum.py` — Momentum Index (who is hot or cold, display only); writes `site/data/momentum.json` and a daily snapshot to `data/momentum/`
 - `model/teamlog.py` — every game on the board, rebuilt from the slate files each run, for the board's Teams tab; writes `site/data/teams.json`
+- `model/track.py` — the Track record tab (moneyline and against the spread, $10 a bet at DraftKings prices) and the Long shots tab (the parlay most likely to hit at +500 / +1000 / +2000 from spread and moneyline legs), rebuilt from the slate files each run into `state.json`'s `track` block; today's parlays are saved on the slate as `longshots`
 - `model/names.py`, `model/teams.json` — one name per team, plus every alias seen from other sites
 - `site/` — the board page and its data (`site/data/state.json` is the season's single source of truth)
 - `tests/test_engine.py` — simulated season check of the learning loop
 - `tests/test_momentum.py` — simulated checks of the Momentum Index
 - `tests/test_teamlog.py` — checks of the Teams tab's game log
+- `tests/test_track.py` — checks of the long-shot finder (price, one leg per game, brute-force optimality) and parlay grading
 - `research/momentum/` — the two-season backtest behind the Momentum Index, with findings
 
 ## Adding a team-name alias
