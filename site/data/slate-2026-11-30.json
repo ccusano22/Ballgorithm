@@ -1,0 +1,1406 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T16:07:14-05:00",
+ "notes": [
+  "10 D1 games on the board. Coverage: Torvik 0, Haslametrics 10, ESPN 10, DRatings 0, Massey 9, CBBD 10, DraftKings lines 10.",
+  "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
+  "5 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
+ ],
+ "games": [
+  {
+   "id": "2026-11-30-rider-connecticut",
+   "away": "Rider",
+   "home": "Connecticut",
+   "away_conf": "MC",
+   "home_conf": "BE",
+   "short": {},
+   "neutral": false,
+   "site": "at Connecticut",
+   "tip": "6:30 PM ET",
+   "tip_sort": 1110,
+   "tv": "FS1",
+   "sources": {
+    "hasla": {
+     "margin": 41.11,
+     "total": 140.4,
+     "note": "Published projection: Rider 49.6, Connecticut 90.8."
+    },
+    "massey": {
+     "margin": 44.5,
+     "total": 140.5,
+     "note": "Published median margin: Connecticut by 44.5, total 140.5."
+    },
+    "espn": {
+     "margin": 31.92,
+     "derived": true,
+     "note": "BPI matchup predictor: Connecticut 99.8% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 22.24,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 63.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -44.5,
+    "total": 138.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.19,
+      "espn": 0.154,
+      "dratings": 0.18,
+      "massey": 0.17,
+      "cbbd": 0.139
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.187,
+      "espn": 0.161,
+      "dratings": 0.16,
+      "massey": 0.158,
+      "cbbd": 0.168
+     }
+    },
+    "used": {
+     "hasla": 0.284,
+     "espn": 0.237,
+     "massey": 0.247,
+     "cbbd": 0.231
+    },
+    "used_total": {
+     "hasla": 0.484,
+     "massey": 0.516
+    }
+   },
+   "blend": {
+    "margin": 35.41,
+    "src_sd": 8.66,
+    "model_sd": 12.33,
+    "sd": 15.07,
+    "p_home": 0.9906,
+    "p_sd": 0.0148,
+    "total": 140.5,
+    "total_sd": 17.0,
+    "baseline_total": 142.2,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Connecticut",
+    "dog": "Rider",
+    "p": 0.9906,
+    "margin": 35.41,
+    "lock": true
+   },
+   "momentum": {
+    "Rider": {
+     "n": 5,
+     "avg": -2.5,
+     "last": [
+      -4.7,
+      -11.8,
+      8.0,
+      -11.8,
+      8.0
+     ],
+     "flag": null,
+     "index": 0.03,
+     "sd": 0.17,
+     "tag": "Steady"
+    },
+    "Connecticut": {
+     "n": 5,
+     "avg": 0.2,
+     "last": [
+      4.8,
+      6.7,
+      6.2,
+      -2.8,
+      -14.0
+     ],
+     "flag": null,
+     "index": -0.05,
+     "sd": 0.12,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-florida-a-m-kennesaw-st",
+   "away": "Florida A&M",
+   "home": "Kennesaw St.",
+   "away_conf": "SWAC",
+   "home_conf": "CUSA",
+   "short": {},
+   "neutral": false,
+   "site": "at Kennesaw St.",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 27.39,
+     "total": 150.8,
+     "note": "Published projection: Florida A&M 61.7, Kennesaw St. 89.1."
+    },
+    "massey": {
+     "margin": 19.5,
+     "total": 152.5,
+     "note": "Published median margin: Kennesaw St. by 19.5, total 152.5."
+    },
+    "espn": {
+     "margin": 21.55,
+     "derived": true,
+     "note": "BPI matchup predictor: Kennesaw St. 97.4% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 19.58,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 81.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -24.5,
+    "total": 155.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.198,
+      "espn": 0.152,
+      "dratings": 0.173,
+      "massey": 0.144,
+      "cbbd": 0.168
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.16,
+      "hasla": 0.162,
+      "espn": 0.181,
+      "dratings": 0.182,
+      "massey": 0.216,
+      "cbbd": 0.1
+     }
+    },
+    "used": {
+     "hasla": 0.273,
+     "espn": 0.252,
+     "massey": 0.272,
+     "cbbd": 0.203
+    },
+    "used_total": {
+     "hasla": 0.505,
+     "massey": 0.495
+    }
+   },
+   "blend": {
+    "margin": 22.18,
+    "src_sd": 3.22,
+    "model_sd": 12.33,
+    "sd": 12.74,
+    "p_home": 0.9592,
+    "p_sd": 0.0177,
+    "total": 151.6,
+    "total_sd": 17.0,
+    "baseline_total": 154.7,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Kennesaw St.",
+    "dog": "Florida A&M",
+    "p": 0.9592,
+    "margin": 22.18,
+    "lock": true
+   },
+   "momentum": {
+    "Florida A&M": {
+     "n": 3,
+     "avg": -8.6,
+     "last": [
+      -10.0,
+      -6.3,
+      -9.4
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.11,
+     "tag": "Steady"
+    },
+    "Kennesaw St.": {
+     "n": 5,
+     "avg": 2.2,
+     "last": [
+      1.3,
+      5.4,
+      26.6,
+      -7.1,
+      -15.1
+     ],
+     "flag": null,
+     "index": -0.01,
+     "sd": 0.12,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-southeast-missouri-wichita-st",
+   "away": "Southeast Missouri",
+   "home": "Wichita St.",
+   "away_conf": "OVC",
+   "home_conf": "Amer",
+   "short": {},
+   "neutral": false,
+   "site": "at Wichita St.",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 24.32,
+     "total": 153.6,
+     "note": "Published projection: Southeast Missouri 64.6, Wichita St. 89.0."
+    },
+    "massey": {
+     "margin": 17.5,
+     "total": 150.5,
+     "note": "Published median margin: Wichita St. by 17.5, total 150.5."
+    },
+    "espn": {
+     "margin": 19.55,
+     "derived": true,
+     "note": "BPI matchup predictor: Wichita St. 96.1% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 18.22,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 72.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -20.5,
+    "total": 151.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.161,
+      "hasla": 0.196,
+      "espn": 0.151,
+      "dratings": 0.196,
+      "massey": 0.19,
+      "cbbd": 0.106
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.177,
+      "espn": 0.188,
+      "dratings": 0.18,
+      "massey": 0.175,
+      "cbbd": 0.116
+     }
+    },
+    "used": {
+     "hasla": 0.287,
+     "espn": 0.261,
+     "massey": 0.281,
+     "cbbd": 0.171
+    },
+    "used_total": {
+     "hasla": 0.481,
+     "massey": 0.519
+    }
+   },
+   "blend": {
+    "margin": 20.12,
+    "src_sd": 2.66,
+    "model_sd": 12.33,
+    "sd": 12.61,
+    "p_home": 0.9446,
+    "p_sd": 0.0204,
+    "total": 152.0,
+    "total_sd": 17.0,
+    "baseline_total": 156.0,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Wichita St.",
+    "dog": "Southeast Missouri",
+    "p": 0.9446,
+    "margin": 20.12,
+    "lock": true
+   },
+   "momentum": {
+    "Southeast Missouri": {
+     "n": 5,
+     "avg": -6.8,
+     "last": [
+      6.6,
+      -6.6,
+      -23.9,
+      -6.3,
+      -3.5
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.13,
+     "tag": "Steady"
+    },
+    "Wichita St.": {
+     "n": 5,
+     "avg": 8.2,
+     "last": [
+      3.1,
+      0.6,
+      25.5,
+      3.4,
+      8.6
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.11,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-montana-arizona-st",
+   "away": "Montana",
+   "home": "Arizona St.",
+   "away_conf": "BSky",
+   "home_conf": "B12",
+   "short": {},
+   "neutral": false,
+   "site": "at Arizona St.",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 17.58,
+     "total": 153.2,
+     "note": "Published projection: Montana 67.8, Arizona St. 85.4."
+    },
+    "massey": {
+     "margin": 14.5,
+     "total": 149.5,
+     "note": "Published median margin: Arizona St. by 14.5, total 149.5."
+    },
+    "espn": {
+     "margin": 15.01,
+     "derived": true,
+     "note": "BPI matchup predictor: Arizona St. 91.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 10.09,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 64.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -22.5,
+    "total": 142.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.223,
+      "espn": 0.167,
+      "dratings": 0.174,
+      "massey": 0.14,
+      "cbbd": 0.132
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.173,
+      "espn": 0.156,
+      "dratings": 0.187,
+      "massey": 0.166,
+      "cbbd": 0.151
+     }
+    },
+    "used": {
+     "hasla": 0.303,
+     "espn": 0.247,
+     "massey": 0.234,
+     "cbbd": 0.216
+    },
+    "used_total": {
+     "hasla": 0.458,
+     "massey": 0.542
+    }
+   },
+   "blend": {
+    "margin": 14.6,
+    "src_sd": 2.69,
+    "model_sd": 12.33,
+    "sd": 12.62,
+    "p_home": 0.8764,
+    "p_sd": 0.0477,
+    "total": 151.2,
+    "total_sd": 17.0,
+    "baseline_total": 140.7,
+    "lean": "over",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Arizona St.",
+    "dog": "Montana",
+    "p": 0.8764,
+    "margin": 14.6,
+    "lock": false
+   },
+   "momentum": {
+    "Montana": {
+     "n": 3,
+     "avg": -5.8,
+     "last": [
+      3.2,
+      6.7,
+      -27.2
+     ],
+     "flag": null,
+     "index": null,
+     "sd": null,
+     "tag": null
+    },
+    "Arizona St.": {
+     "n": 4,
+     "avg": 3.1,
+     "last": [
+      14.4,
+      9.7,
+      3.0,
+      -14.8
+     ],
+     "flag": null,
+     "index": -0.02,
+     "sd": 0.15,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±5%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-western-illinois-houston-christian",
+   "away": "Western Illinois",
+   "home": "Houston Christian",
+   "away_conf": "OVC",
+   "home_conf": "Slnd",
+   "short": {},
+   "neutral": false,
+   "site": "at Houston Christian",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 12.06,
+     "total": 142.7,
+     "note": "Published projection: Western Illinois 65.3, Houston Christian 77.4."
+    },
+    "massey": {
+     "margin": 7.5,
+     "total": 142.5,
+     "note": "Published median margin: Houston Christian by 7.5, total 142.5."
+    },
+    "espn": {
+     "margin": 11.26,
+     "derived": true,
+     "note": "BPI matchup predictor: Houston Christian 84.5% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 11.78,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 70.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -13.5,
+    "total": 136.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.161,
+      "hasla": 0.196,
+      "espn": 0.151,
+      "dratings": 0.196,
+      "massey": 0.19,
+      "cbbd": 0.106
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.168,
+      "espn": 0.192,
+      "dratings": 0.16,
+      "massey": 0.164,
+      "cbbd": 0.15
+     }
+    },
+    "used": {
+     "hasla": 0.276,
+     "espn": 0.261,
+     "massey": 0.269,
+     "cbbd": 0.194
+    },
+    "used_total": {
+     "hasla": 0.507,
+     "massey": 0.493
+    }
+   },
+   "blend": {
+    "margin": 10.57,
+    "src_sd": 1.84,
+    "model_sd": 12.33,
+    "sd": 12.47,
+    "p_home": 0.8018,
+    "p_sd": 0.0437,
+    "total": 142.6,
+    "total_sd": 17.0,
+    "baseline_total": 149.4,
+    "lean": "under",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Houston Christian",
+    "dog": "Western Illinois",
+    "p": 0.8018,
+    "margin": 10.57,
+    "lock": false
+   },
+   "momentum": {
+    "Western Illinois": {
+     "n": 5,
+     "avg": -0.1,
+     "last": [
+      -2.6,
+      -6.3,
+      -0.8,
+      3.3,
+      6.1
+     ],
+     "flag": null,
+     "index": 0.06,
+     "sd": 0.16,
+     "tag": "Steady"
+    },
+    "Houston Christian": {
+     "n": 3,
+     "avg": 9.2,
+     "last": [
+      14.2,
+      -10.3,
+      23.8
+     ],
+     "flag": null,
+     "index": null,
+     "sd": null,
+     "tag": null
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±4%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-chicago-st-evansville",
+   "away": "Chicago St.",
+   "home": "Evansville",
+   "away_conf": "NEC",
+   "home_conf": "MVC",
+   "short": {},
+   "neutral": false,
+   "site": "at Evansville",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 10.95,
+     "total": 145.6,
+     "note": "Published projection: Chicago St. 67.3, Evansville 78.2."
+    },
+    "massey": {
+     "margin": 9.5,
+     "total": 141.5,
+     "note": "Published median margin: Evansville by 9.5, total 141.5."
+    },
+    "espn": {
+     "margin": 8.08,
+     "derived": true,
+     "note": "BPI matchup predictor: Evansville 76.7% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 9.23,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 62.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -7.5,
+    "total": 133.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.186,
+      "espn": 0.165,
+      "dratings": 0.169,
+      "massey": 0.169,
+      "cbbd": 0.145
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.159,
+      "espn": 0.182,
+      "dratings": 0.171,
+      "massey": 0.196,
+      "cbbd": 0.128
+     }
+    },
+    "used": {
+     "hasla": 0.26,
+     "espn": 0.262,
+     "massey": 0.274,
+     "cbbd": 0.205
+    },
+    "used_total": {
+     "hasla": 0.443,
+     "massey": 0.557
+    }
+   },
+   "blend": {
+    "margin": 9.45,
+    "src_sd": 1.02,
+    "model_sd": 12.33,
+    "sd": 12.37,
+    "p_home": 0.7775,
+    "p_sd": 0.0245,
+    "total": 143.3,
+    "total_sd": 17.0,
+    "baseline_total": 139.4,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Evansville",
+    "dog": "Chicago St.",
+    "p": 0.7775,
+    "margin": 9.45,
+    "lock": false
+   },
+   "momentum": {
+    "Chicago St.": {
+     "n": 5,
+     "avg": 6.1,
+     "last": [
+      28.6,
+      -8.6,
+      -23.2,
+      10.9,
+      22.7
+     ],
+     "flag": null,
+     "index": 0.03,
+     "sd": 0.17,
+     "tag": "Steady"
+    },
+    "Evansville": {
+     "n": 5,
+     "avg": 5.9,
+     "last": [
+      5.5,
+      0.2,
+      8.8,
+      -0.7,
+      16.0
+     ],
+     "flag": null,
+     "index": 0.04,
+     "sd": 0.11,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-lindenwood-missouri-st",
+   "away": "Lindenwood",
+   "home": "Missouri St.",
+   "away_conf": "OVC",
+   "home_conf": "CUSA",
+   "short": {},
+   "neutral": false,
+   "site": "at Missouri St.",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 9.75,
+     "total": 146.4,
+     "note": "Published projection: Lindenwood 68.3, Missouri St. 78.1."
+    },
+    "massey": {
+     "margin": 11.5,
+     "total": 144.5,
+     "note": "Published median margin: Missouri St. by 11.5, total 144.5."
+    },
+    "espn": {
+     "margin": 3.18,
+     "derived": true,
+     "note": "BPI matchup predictor: Missouri St. 61.3% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 7.86,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.4 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -8.5,
+    "total": 140.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.161,
+      "hasla": 0.196,
+      "espn": 0.151,
+      "dratings": 0.196,
+      "massey": 0.19,
+      "cbbd": 0.106
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.16,
+      "hasla": 0.162,
+      "espn": 0.181,
+      "dratings": 0.182,
+      "massey": 0.216,
+      "cbbd": 0.1
+     }
+    },
+    "used": {
+     "hasla": 0.275,
+     "espn": 0.255,
+     "massey": 0.312,
+     "cbbd": 0.158
+    },
+    "used_total": {
+     "hasla": 0.511,
+     "massey": 0.489
+    }
+   },
+   "blend": {
+    "margin": 8.32,
+    "src_sd": 3.1,
+    "model_sd": 12.33,
+    "sd": 12.71,
+    "p_home": 0.7436,
+    "p_sd": 0.0841,
+    "total": 145.5,
+    "total_sd": 17.0,
+    "baseline_total": 137.2,
+    "lean": "over",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Missouri St.",
+    "dog": "Lindenwood",
+    "p": 0.7436,
+    "margin": 8.32,
+    "lock": false
+   },
+   "momentum": {
+    "Lindenwood": {
+     "n": 4,
+     "avg": -1.9,
+     "last": [
+      -2.9,
+      -7.2,
+      6.4,
+      -3.9
+     ],
+     "flag": null,
+     "index": 0.04,
+     "sd": 0.12,
+     "tag": "Steady"
+    },
+    "Missouri St.": {
+     "n": 3,
+     "avg": 2.3,
+     "last": [
+      4.0,
+      5.6,
+      -2.6
+     ],
+     "flag": null,
+     "index": null,
+     "sd": null,
+     "tag": null
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±8%)",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-washington-st-murray-st",
+   "away": "Washington St.",
+   "home": "Murray St.",
+   "away_conf": "P12",
+   "home_conf": "MVC",
+   "short": {},
+   "neutral": false,
+   "site": "at Murray St.",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 5.38,
+     "total": 160.5,
+     "note": "Published projection: Washington St. 77.6, Murray St. 83.0."
+    },
+    "massey": {
+     "margin": 1.5,
+     "total": 156.5,
+     "note": "Published median margin: Murray St. by 1.5, total 156.5."
+    },
+    "espn": {
+     "margin": 10.24,
+     "derived": true,
+     "note": "BPI matchup predictor: Murray St. 82.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 9.22,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 75.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -11.5,
+    "total": 159.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.176,
+      "espn": 0.175,
+      "dratings": 0.182,
+      "massey": 0.151,
+      "cbbd": 0.15
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.159,
+      "espn": 0.182,
+      "dratings": 0.171,
+      "massey": 0.196,
+      "cbbd": 0.128
+     }
+    },
+    "used": {
+     "hasla": 0.254,
+     "espn": 0.271,
+     "massey": 0.264,
+     "cbbd": 0.211
+    },
+    "used_total": {
+     "hasla": 0.471,
+     "massey": 0.529
+    }
+   },
+   "blend": {
+    "margin": 6.48,
+    "src_sd": 3.45,
+    "model_sd": 12.33,
+    "sd": 12.8,
+    "p_home": 0.6937,
+    "p_sd": 0.0982,
+    "total": 158.4,
+    "total_sd": 17.0,
+    "baseline_total": 151.2,
+    "lean": "over",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Murray St.",
+    "dog": "Washington St.",
+    "p": 0.6937,
+    "margin": 6.48,
+    "lock": false
+   },
+   "momentum": {
+    "Washington St.": {
+     "n": 5,
+     "avg": 7.6,
+     "last": [
+      1.4,
+      16.9,
+      18.5,
+      5.1,
+      -3.6
+     ],
+     "flag": null,
+     "index": 0.06,
+     "sd": 0.15,
+     "tag": "Steady"
+    },
+    "Murray St.": {
+     "n": 4,
+     "avg": 9.9,
+     "last": [
+      17.5,
+      2.1,
+      -1.1,
+      21.2
+     ],
+     "flag": null,
+     "index": -0.02,
+     "sd": 0.13,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±10%)",
+   "result": null,
+   "hammer": {
+    "id": "2026-11-30-washington-st-murray-st",
+    "team": "Washington St.",
+    "side": "away",
+    "spread": 11.5,
+    "spread_home": -11.5,
+    "edge": 5.02,
+    "cover_p": 0.6525,
+    "agree": 4,
+    "n": 4
+   }
+  },
+  {
+   "id": "2026-11-30-montana-st-south-dakota",
+   "away": "Montana St.",
+   "home": "South Dakota",
+   "away_conf": "BSky",
+   "home_conf": "Sum",
+   "short": {},
+   "neutral": false,
+   "site": "at South Dakota",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "Summit League Network, Midco Sports Plus",
+   "sources": {
+    "hasla": {
+     "margin": -6.19,
+     "total": 153.4,
+     "note": "Published projection: Montana St. 79.8, South Dakota 73.6."
+    },
+    "massey": {
+     "margin": -3.5,
+     "total": 153.5,
+     "note": "Published median margin: Montana St. by 3.5, total 153.5."
+    },
+    "espn": {
+     "margin": -9.25,
+     "derived": true,
+     "note": "BPI matchup predictor: South Dakota 20.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -5.78,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.6 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 5.5,
+    "total": 146.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.223,
+      "espn": 0.167,
+      "dratings": 0.174,
+      "massey": 0.14,
+      "cbbd": 0.132
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.168,
+      "espn": 0.179,
+      "dratings": 0.193,
+      "massey": 0.162,
+      "cbbd": 0.134
+     }
+    },
+    "used": {
+     "hasla": 0.3,
+     "espn": 0.265,
+     "massey": 0.231,
+     "cbbd": 0.204
+    },
+    "used_total": {
+     "hasla": 0.551,
+     "massey": 0.449
+    }
+   },
+   "blend": {
+    "margin": -6.29,
+    "src_sd": 2.05,
+    "model_sd": 12.33,
+    "sd": 12.5,
+    "p_home": 0.3073,
+    "p_sd": 0.0574,
+    "total": 153.4,
+    "total_sd": 17.0,
+    "baseline_total": 148.9,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Montana St.",
+    "dog": "South Dakota",
+    "p": 0.6927,
+    "margin": 6.29,
+    "lock": false
+   },
+   "momentum": {
+    "Montana St.": {
+     "n": 5,
+     "avg": 6.7,
+     "last": [
+      3.7,
+      5.0,
+      18.0,
+      8.2,
+      -1.3
+     ],
+     "flag": null,
+     "index": 0.02,
+     "sd": 0.11,
+     "tag": "Steady"
+    },
+    "South Dakota": {
+     "n": 5,
+     "avg": -0.5,
+     "last": [
+      -2.8,
+      -14.2,
+      4.3,
+      5.4,
+      4.8
+     ],
+     "flag": null,
+     "index": 0.02,
+     "sd": 0.12,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2026-11-30-binghamton-fairleigh-dickinson",
+   "away": "Binghamton",
+   "home": "Fairleigh Dickinson",
+   "away_conf": "AE",
+   "home_conf": "NEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Fairleigh Dickinson",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "NEC Front Row",
+   "sources": {
+    "hasla": {
+     "margin": -0.87,
+     "total": 140.5,
+     "note": "Published projection: Binghamton 70.7, Fairleigh Dickinson 69.8."
+    },
+    "espn": {
+     "margin": 4.12,
+     "derived": true,
+     "note": "BPI matchup predictor: Fairleigh Dickinson 64.5% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -1.04,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 62.2 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -3.5,
+    "total": 137.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.178,
+      "espn": 0.175,
+      "dratings": 0.163,
+      "massey": 0.198,
+      "cbbd": 0.122
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.186,
+      "espn": 0.165,
+      "dratings": 0.169,
+      "massey": 0.169,
+      "cbbd": 0.145
+     }
+    },
+    "used": {
+     "hasla": 0.375,
+     "espn": 0.35,
+     "cbbd": 0.275
+    },
+    "used_total": {
+     "hasla": 1.0
+    }
+   },
+   "blend": {
+    "margin": 0.83,
+    "src_sd": 2.39,
+    "model_sd": 12.33,
+    "sd": 12.56,
+    "p_home": 0.5264,
+    "p_sd": 0.0763,
+    "total": 140.5,
+    "total_sd": 17.0,
+    "baseline_total": 129.4,
+    "lean": "over",
+    "n_sources": 3
+   },
+   "pick": {
+    "team": "Fairleigh Dickinson",
+    "dog": "Binghamton",
+    "p": 0.5264,
+    "margin": 0.83,
+    "lock": false
+   },
+   "momentum": {
+    "Binghamton": {
+     "n": 5,
+     "avg": 6.8,
+     "last": [
+      6.0,
+      1.9,
+      -10.9,
+      20.7,
+      16.2
+     ],
+     "flag": null,
+     "index": 0.09,
+     "sd": 0.15,
+     "tag": "Steady"
+    },
+    "Fairleigh Dickinson": {
+     "n": 3,
+     "avg": 10.0,
+     "last": [
+      10.4,
+      7.1,
+      12.5
+     ],
+     "flag": null,
+     "index": 0.05,
+     "sd": 0.1,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±8%)",
+   "result": null
+  }
+ ],
+ "waiting": [],
+ "hammer": {
+  "id": "2026-11-30-washington-st-murray-st",
+  "team": "Washington St.",
+  "side": "away",
+  "spread": 11.5,
+  "spread_home": -11.5,
+  "edge": 5.02,
+  "cover_p": 0.6525,
+  "agree": 4,
+  "n": 4
+ },
+ "graded": false,
+ "unmatched": [
+  "Central Penn Knights",
+  "Champion Christian Tigers",
+  "Hartwick Hawks",
+  "Peru State PERU STATE",
+  "Southwestern Adventist Knights"
+ ]
+}

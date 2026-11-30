@@ -2,6 +2,7 @@
  "date": "2026-11-29",
  "generated_at": "2026-11-29T21:02:38-05:00",
  "notes": [
+  "GRADED: 32-6 picking winners (84%), average margin miss 8.6. Hammer Utah St. +1.5: loss.",
   "38 D1 games on the board (38 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "5 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -303,7 +304,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 9, 14.9 short of our number",
+    "tags": [],
+    "score": [
+     59,
+     68
+    ],
+    "model_err": 14.89,
+    "src_err": {
+     "market": 13.5,
+     "hasla": 14.49,
+     "espn": 13.34,
+     "dratings": 14.4,
+     "massey": 17.5
+    },
+    "src_tot_err": {
+     "hasla": 23.0,
+     "dratings": 20.0,
+     "massey": 23.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 22.1
+   }
   },
   {
    "id": "2026-11-29-incarnate-word-grand-canyon",
@@ -443,7 +467,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±3%)",
-   "result": null
+   "result": {
+    "label": "Won by 20, 3.1 short of our number",
+    "tags": [],
+    "score": [
+     71,
+     91
+    ],
+    "model_err": 3.12,
+    "src_err": {
+     "market": 10.5,
+     "hasla": 10.54,
+     "espn": 4.69,
+     "dratings": 3.1,
+     "massey": 0.5,
+     "cbbd": 4.26
+    },
+    "src_tot_err": {
+     "hasla": 12.6,
+     "dratings": 9.5,
+     "massey": 11.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 11.1
+   }
   },
   {
    "id": "2026-11-29-tennessee-st-oklahoma-st",
@@ -6122,7 +6170,7 @@
   "agree": 5,
   "n": 5
  },
- "graded": false,
+ "graded": true,
  "unmatched": [
   "Arkansas Monticello Boll Weevils",
   "Georgia Southern-East Georgia Golden Eagles",
