@@ -2,6 +2,7 @@
  "date": "2026-12-03",
  "generated_at": "2026-12-03T15:37:45-05:00",
  "notes": [
+  "GRADED: 13-11 picking winners (54%), average margin miss 8.3. Hammer California +12.5: win.",
   "24 D1 games on the board. Coverage: Torvik 0, Haslametrics 16, ESPN 24, DRatings 23, Massey 21, CBBD 19, DraftKings lines 24.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "5 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -144,7 +145,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±0%)",
-   "result": null
+   "result": {
+    "label": "Won by 31, 2.9 short of our number",
+    "tags": [],
+    "score": [
+     57,
+     88
+    ],
+    "model_err": 2.85,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 7.18,
+     "espn": 3.14,
+     "dratings": 1.5,
+     "massey": 5.5
+    },
+    "src_tot_err": {
+     "hasla": 1.3,
+     "dratings": 1.9,
+     "massey": 0.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.3
+   }
   },
   {
    "id": "2026-12-03-coppin-st-vcu",
@@ -285,7 +309,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±4%)",
-   "result": null
+   "result": {
+    "label": "Won by 38, 12.1 better our number",
+    "tags": [],
+    "score": [
+     55,
+     93
+    ],
+    "model_err": 12.08,
+    "src_err": {
+     "market": 7.5,
+     "hasla": 11.5,
+     "espn": 13.93,
+     "dratings": 8.2,
+     "massey": 5.5,
+     "cbbd": 23.17
+    },
+    "src_tot_err": {
+     "hasla": 3.8,
+     "dratings": 2.8,
+     "massey": 4.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 3.6
+   }
   },
   {
    "id": "2026-12-03-uc-riverside-uc-irvine",
@@ -424,7 +472,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±5%)",
-   "result": null
+   "result": {
+    "label": "Won by 9, 0.6 short of our number",
+    "tags": [],
+    "score": [
+     78,
+     87
+    ],
+    "model_err": 0.56,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 2.87,
+     "espn": 0.94,
+     "dratings": 1.6,
+     "massey": 0.5,
+     "cbbd": 2.65
+    },
+    "src_tot_err": {
+     "hasla": 20.8,
+     "dratings": 18.8,
+     "massey": 20.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 20.0
+   }
   },
   {
    "id": "2026-12-03-sacramento-st-cal-st-fullerton",
@@ -556,7 +628,27 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±6%)",
-   "result": null
+   "result": {
+    "label": "Won by 10, 0.6 better our number",
+    "tags": [],
+    "score": [
+     84,
+     94
+    ],
+    "model_err": 0.61,
+    "src_err": {
+     "market": 2.5,
+     "espn": 3.9,
+     "dratings": 0.3,
+     "cbbd": 2.42
+    },
+    "src_tot_err": {
+     "dratings": 8.1
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 8.1
+   }
   },
   {
    "id": "2026-12-03-uc-santa-barbara-cal-st-bakersfield",
@@ -694,7 +786,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±6%)",
-   "result": null
+   "result": {
+    "label": "Lost by 5",
+    "tags": [],
+    "score": [
+     67,
+     72
+    ],
+    "model_err": 13.64,
+    "src_err": {
+     "market": 13.5,
+     "espn": 15.32,
+     "dratings": 16.2,
+     "massey": 10.5,
+     "cbbd": 11.7
+    },
+    "src_tot_err": {
+     "dratings": 11.0,
+     "massey": 10.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 10.8
+   }
   },
   {
    "id": "2026-12-03-weber-st-utah-tech",
@@ -835,7 +949,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 5, 3.1 short of our number",
+    "tags": [],
+    "score": [
+     77,
+     82
+    ],
+    "model_err": 3.05,
+    "src_err": {
+     "market": 1.5,
+     "hasla": 3.08,
+     "espn": 5.36,
+     "dratings": 4.2,
+     "massey": 0.5,
+     "cbbd": 2.3
+    },
+    "src_tot_err": {
+     "hasla": 2.7,
+     "dratings": 0.8,
+     "massey": 1.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.1
+   }
   },
   {
    "id": "2026-12-03-grambling-st-howard",
@@ -974,7 +1112,30 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 10, 2.8 better our number",
+    "tags": [],
+    "score": [
+     71,
+     81
+    ],
+    "model_err": 2.77,
+    "src_err": {
+     "market": 1.5,
+     "hasla": 1.36,
+     "espn": 2.9,
+     "dratings": 2.5,
+     "massey": 4.5
+    },
+    "src_tot_err": {
+     "hasla": 7.0,
+     "dratings": 6.1,
+     "massey": 0.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.4
+   }
   },
   {
    "id": "2026-12-03-missouri-st-arkansas-st",
@@ -1114,7 +1275,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 20, 12.8 better our number",
+    "tags": [],
+    "score": [
+     69,
+     89
+    ],
+    "model_err": 12.79,
+    "src_err": {
+     "market": 9.5,
+     "hasla": 13.27,
+     "espn": 9.37,
+     "dratings": 11.9,
+     "massey": 14.5,
+     "cbbd": 16.29
+    },
+    "src_tot_err": {
+     "hasla": 1.3,
+     "dratings": 0.7,
+     "massey": 0.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.3
+   }
   },
   {
    "id": "2026-12-03-eastern-washington-portland-st",
@@ -1255,7 +1440,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 15, 8.5 better our number",
+    "tags": [],
+    "score": [
+     71,
+     86
+    ],
+    "model_err": 8.49,
+    "src_err": {
+     "market": 10.5,
+     "hasla": 6.8,
+     "espn": 8.83,
+     "dratings": 10.4,
+     "massey": 10.5,
+     "cbbd": 6.23
+    },
+    "src_tot_err": {
+     "hasla": 7.2,
+     "dratings": 1.2,
+     "massey": 5.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.5
+   }
   },
   {
    "id": "2026-12-03-utah-valley-long-beach-st",
@@ -1393,7 +1602,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 12",
+    "tags": [],
+    "score": [
+     68,
+     80
+    ],
+    "model_err": 17.39,
+    "src_err": {
+     "market": 18.5,
+     "hasla": 19.2,
+     "espn": 15.21,
+     "dratings": 19.6,
+     "massey": 16.5,
+     "cbbd": 15.69
+    },
+    "src_tot_err": {
+     "hasla": 6.8,
+     "dratings": 2.6,
+     "massey": 1.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 3.7
+   }
   },
   {
    "id": "2026-12-03-wright-st-milwaukee",
@@ -1530,7 +1763,30 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 19, 13.8 better our number",
+    "tags": [],
+    "score": [
+     86,
+     67
+    ],
+    "model_err": 13.82,
+    "src_err": {
+     "market": 15.5,
+     "hasla": 14.04,
+     "espn": 15.32,
+     "dratings": 10.2,
+     "massey": 15.5
+    },
+    "src_tot_err": {
+     "hasla": 2.4,
+     "dratings": 4.4,
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.6
+   }
   },
   {
    "id": "2026-12-03-cal-poly-csun",
@@ -1665,7 +1921,28 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 4, 1.0 short of our number",
+    "tags": [],
+    "score": [
+     92,
+     96
+    ],
+    "model_err": 0.97,
+    "src_err": {
+     "market": 0.5,
+     "espn": 1.69,
+     "dratings": 0.0,
+     "massey": 1.5
+    },
+    "src_tot_err": {
+     "dratings": 15.6,
+     "massey": 20.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 17.7
+   }
   },
   {
    "id": "2026-12-03-james-madison-elon",
@@ -1806,7 +2083,33 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 8",
+    "tags": [
+     "OT"
+    ],
+    "score": [
+     70,
+     78
+    ],
+    "model_err": 11.96,
+    "src_err": {
+     "market": 10.5,
+     "hasla": 11.87,
+     "espn": 12.03,
+     "dratings": 13.2,
+     "massey": 11.5,
+     "cbbd": 10.49
+    },
+    "src_tot_err": {
+     "hasla": 2.2,
+     "dratings": 2.0,
+     "massey": 2.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 2.2
+   }
   },
   {
    "id": "2026-12-03-uc-davis-north-dakota-st",
@@ -1947,7 +2250,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 3",
+    "tags": [],
+    "score": [
+     98,
+     95
+    ],
+    "model_err": 6.78,
+    "src_err": {
+     "market": 8.5,
+     "hasla": 7.94,
+     "espn": 7.36,
+     "dratings": 6.8,
+     "massey": 7.5,
+     "cbbd": 3.95
+    },
+    "src_tot_err": {
+     "hasla": 45.1,
+     "dratings": 41.8,
+     "massey": 43.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 43.5
+   }
   },
   {
    "id": "2026-12-03-binghamton-le-moyne",
@@ -2088,7 +2415,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 1",
+    "tags": [],
+    "score": [
+     60,
+     59
+    ],
+    "model_err": 3.42,
+    "src_err": {
+     "market": 3.5,
+     "hasla": 0.85,
+     "espn": 3.69,
+     "dratings": 6.6,
+     "massey": 4.5,
+     "cbbd": 1.12
+    },
+    "src_tot_err": {
+     "hasla": 30.4,
+     "dratings": 18.8,
+     "massey": 29.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 25.9
+   }
   },
   {
    "id": "2026-12-03-idaho-st-southern-utah",
@@ -2227,7 +2578,31 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±9%)",
-   "result": null
+   "result": {
+    "label": "Lost by 16",
+    "tags": [],
+    "score": [
+     86,
+     70
+    ],
+    "model_err": 18.26,
+    "src_err": {
+     "market": 18.5,
+     "hasla": 16.56,
+     "espn": 22.8,
+     "dratings": 18.7,
+     "massey": 18.5,
+     "cbbd": 14.4
+    },
+    "src_tot_err": {
+     "hasla": 4.1,
+     "dratings": 0.7,
+     "massey": 0.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 1.4
+   }
   },
   {
    "id": "2026-12-03-princeton-vermont",
@@ -2366,7 +2741,30 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 5, 3.1 better our number",
+    "tags": [],
+    "score": [
+     78,
+     73
+    ],
+    "model_err": 3.11,
+    "src_err": {
+     "market": 2.5,
+     "hasla": 1.45,
+     "espn": 3.38,
+     "dratings": 2.9,
+     "massey": 4.5
+    },
+    "src_tot_err": {
+     "hasla": 9.4,
+     "dratings": 15.1,
+     "massey": 11.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 12.2
+   }
   },
   {
    "id": "2026-12-03-south-dakota-north-florida",
@@ -2507,7 +2905,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 11",
+    "tags": [],
+    "score": [
+     78,
+     67
+    ],
+    "model_err": 12.88,
+    "src_err": {
+     "market": 12.5,
+     "hasla": 13.61,
+     "espn": 12.93,
+     "dratings": 10.0,
+     "massey": 12.5,
+     "cbbd": 15.78
+    },
+    "src_tot_err": {
+     "hasla": 21.0,
+     "dratings": 22.2,
+     "massey": 21.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 21.6
+   }
   },
   {
    "id": "2026-12-03-washington-st-southern-illinois",
@@ -2645,7 +3067,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 15",
+    "tags": [],
+    "score": [
+     69,
+     84
+    ],
+    "model_err": 16.18,
+    "src_err": {
+     "market": 16.5,
+     "espn": 14.05,
+     "dratings": 17.5,
+     "massey": 17.5,
+     "cbbd": 15.65
+    },
+    "src_tot_err": {
+     "dratings": 1.1,
+     "massey": 3.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 2.3
+   }
   },
   {
    "id": "2026-12-03-idaho-northern-colorado",
@@ -2782,7 +3226,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±10%)",
-   "result": null
+   "result": {
+    "label": "Won by 2, 1.2 better our number",
+    "tags": [],
+    "score": [
+     74,
+     76
+    ],
+    "model_err": 1.17,
+    "src_err": {
+     "market": 3.5,
+     "espn": 0.41,
+     "dratings": 0.9,
+     "massey": 1.5,
+     "cbbd": 6.54
+    },
+    "src_tot_err": {
+     "dratings": 3.7,
+     "massey": 3.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 3.6
+   }
   },
   {
    "id": "2026-12-03-montana-northern-arizona",
@@ -2919,7 +3385,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±13%)",
-   "result": null
+   "result": {
+    "label": "Lost by 18",
+    "tags": [],
+    "score": [
+     80,
+     62
+    ],
+    "model_err": 18.58,
+    "src_err": {
+     "market": 19.5,
+     "espn": 18.31,
+     "dratings": 14.8,
+     "massey": 16.5,
+     "cbbd": 26.26
+    },
+    "src_tot_err": {
+     "dratings": 7.8,
+     "massey": 5.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 6.7
+   }
   },
   {
    "id": "2026-12-03-northern-illinois-green-bay",
@@ -3060,7 +3548,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 3, 2.5 better our number",
+    "tags": [],
+    "score": [
+     74,
+     71
+    ],
+    "model_err": 2.53,
+    "src_err": {
+     "market": 4.5,
+     "hasla": 2.71,
+     "espn": 3.56,
+     "dratings": 2.9,
+     "massey": 4.5,
+     "cbbd": 0.17
+    },
+    "src_tot_err": {
+     "hasla": 0.9,
+     "dratings": 3.5,
+     "massey": 3.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.7
+   }
   },
   {
    "id": "2026-12-03-ut-rio-grande-valley-nicholls",
@@ -3191,7 +3703,24 @@
    },
    "tier": "Mid",
    "tier_reason": "only 2 of 6 sources have a number; they agree within 1.8 pts",
-   "result": null
+   "result": {
+    "label": "Lost by 5",
+    "tags": [],
+    "score": [
+     77,
+     72
+    ],
+    "model_err": 5.32,
+    "src_err": {
+     "market": 2.5,
+     "espn": 6.06,
+     "cbbd": 4.25
+    },
+    "src_tot_err": {},
+    "won": false,
+    "hammer": null,
+    "total_err": null
+   }
   },
   {
    "id": "2026-12-03-california-uc-san-diego",
@@ -3326,7 +3855,27 @@
    },
    "tier": "Weak",
    "tier_reason": "sources split on the winner's chances (±30%)",
-   "result": null,
+   "result": {
+    "label": "Lost by 6",
+    "tags": [],
+    "score": [
+     83,
+     77
+    ],
+    "model_err": 9.25,
+    "src_err": {
+     "market": 18.5,
+     "espn": 18.34,
+     "dratings": 4.4,
+     "cbbd": 16.38
+    },
+    "src_tot_err": {
+     "dratings": 8.2
+    },
+    "won": false,
+    "hammer": "win",
+    "total_err": 8.2
+   },
    "hammer": {
     "id": "2026-12-03-california-uc-san-diego",
     "team": "California",
@@ -3352,7 +3901,7 @@
   "agree": 3,
   "n": 3
  },
- "graded": false,
+ "graded": true,
  "unmatched": [
   "Mission Patriots",
   "Mitchell Mariners",
