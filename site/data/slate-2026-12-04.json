@@ -1,8 +1,8 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T14:27:54-05:00",
+ "generated_at": "2026-12-04T21:32:54-05:00",
  "notes": [
-  "18 D1 games on the board. Coverage: Torvik 0, Haslametrics 18, ESPN 18, DRatings 18, Massey 13, CBBD 16, DraftKings lines 18.",
+  "18 D1 games on the board (17 locked at tip). Coverage: Torvik 0, Haslametrics 1, ESPN 1, DRatings 1, Massey 0, CBBD 1, DraftKings lines 1.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "3 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
  ],
@@ -146,7 +146,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 32, 2.5 better our number",
+    "tags": [],
+    "score": [
+     46,
+     78
+    ],
+    "model_err": 2.47,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 2.92,
+     "espn": 4.14,
+     "dratings": 1.9,
+     "massey": 4.5,
+     "cbbd": 12.53
+    },
+    "src_tot_err": {
+     "hasla": 14.0,
+     "dratings": 16.7,
+     "massey": 13.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 14.8
+   }
   },
   {
    "id": "2026-12-04-wagner-high-point",
@@ -287,7 +311,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 33, 9.8 better our number",
+    "tags": [],
+    "score": [
+     46,
+     79
+    ],
+    "model_err": 9.81,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 4.25,
+     "espn": 11.07,
+     "dratings": 6.7,
+     "massey": 14.5,
+     "cbbd": 14.54
+    },
+    "src_tot_err": {
+     "hasla": 15.4,
+     "dratings": 14.1,
+     "massey": 17.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 15.7
+   }
   },
   {
    "id": "2026-12-04-kansas-st-seton-hall",
@@ -428,7 +476,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±7%)",
-   "result": null
+   "result": {
+    "label": "Won by 15, 4.9 better our number",
+    "tags": [],
+    "score": [
+     57,
+     72
+    ],
+    "model_err": 4.89,
+    "src_err": {
+     "market": 7.5,
+     "hasla": 4.23,
+     "espn": 4.02,
+     "dratings": 6.6,
+     "massey": 9.5,
+     "cbbd": 0.62
+    },
+    "src_tot_err": {
+     "hasla": 15.9,
+     "dratings": 19.2,
+     "massey": 19.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 18.3
+   }
   },
   {
    "id": "2026-12-04-manhattan-fairfield",
@@ -569,7 +641,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±5%)",
-   "result": null
+   "result": {
+    "label": "Won by 11, 2.5 better our number",
+    "tags": [],
+    "score": [
+     70,
+     81
+    ],
+    "model_err": 2.46,
+    "src_err": {
+     "market": 2.5,
+     "hasla": 0.34,
+     "espn": 0.42,
+     "dratings": 3.0,
+     "massey": 4.5,
+     "cbbd": 4.25
+    },
+    "src_tot_err": {
+     "hasla": 8.0,
+     "dratings": 8.4,
+     "massey": 4.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 7.0
+   }
   },
   {
    "id": "2026-12-04-connecticut-illinois",
@@ -707,7 +803,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±7%)",
-   "result": null
+   "result": {
+    "label": "Won by 22, 15.2 better our number",
+    "tags": [],
+    "score": [
+     68,
+     90
+    ],
+    "model_err": 15.21,
+    "src_err": {
+     "market": 17.5,
+     "hasla": 15.78,
+     "espn": 15.7,
+     "dratings": 18.4,
+     "cbbd": 10.78
+    },
+    "src_tot_err": {
+     "hasla": 6.3,
+     "dratings": 3.2
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.7
+   }
   },
   {
    "id": "2026-12-04-florida-a-m-norfolk-st",
@@ -980,145 +1098,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±9%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-04-hawaii-loyola-marymount",
-   "away": "Hawaii",
-   "home": "Loyola Marymount",
-   "away_conf": "MWC",
-   "home_conf": "WCC",
-   "short": {},
-   "neutral": false,
-   "site": "at Loyola Marymount",
-   "tip": "10 PM ET",
-   "tip_sort": 1320,
-   "tv": "ESPN+",
-   "sources": {
-    "hasla": {
-     "margin": 2.18,
-     "total": 148.3,
-     "note": "Published projection: Hawaii 73.1, Loyola Marymount 75.2."
+   "result": {
+    "label": "Won by 8, 3.1 better our number",
+    "tags": [],
+    "score": [
+     56,
+     64
+    ],
+    "model_err": 3.1,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 0.58,
+     "espn": 5.42,
+     "dratings": 1.7,
+     "cbbd": 7.49
     },
-    "dratings": {
-     "margin": 3.4,
-     "total": 145.4,
-     "note": "Published projection: Hawaii 71.0, Loyola Marymount 74.4."
+    "src_tot_err": {
+     "hasla": 36.9,
+     "dratings": 33.1
     },
-    "espn": {
-     "margin": 6.7,
-     "derived": true,
-     "note": "BPI matchup predictor: Loyola Marymount 72.7% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 6.51,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 68.9 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    },
-    "massey": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -2.5,
-    "total": 144.5,
-    "book": "Draft Kings"
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.167,
-      "hasla": 0.166,
-      "espn": 0.173,
-      "dratings": 0.165,
-      "massey": 0.167,
-      "cbbd": 0.163
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.164,
-      "espn": 0.154,
-      "dratings": 0.177,
-      "massey": 0.189,
-      "cbbd": 0.15
-     }
-    },
-    "used": {
-     "hasla": 0.252,
-     "espn": 0.25,
-     "dratings": 0.26,
-     "cbbd": 0.238
-    },
-    "used_total": {
-     "hasla": 0.445,
-     "dratings": 0.555
-    }
-   },
-   "blend": {
-    "margin": 4.66,
-    "src_sd": 1.96,
-    "model_sd": 12.2,
-    "sd": 12.36,
-    "p_home": 0.6469,
-    "p_sd": 0.0594,
-    "total": 146.7,
-    "total_sd": 16.8,
-    "baseline_total": 145.5,
-    "lean": "near",
-    "n_sources": 4
-   },
-   "pick": {
-    "team": "Loyola Marymount",
-    "dog": "Hawaii",
-    "p": 0.6469,
-    "margin": 4.66,
-    "lock": false
-   },
-   "momentum": {
-    "Hawaii": {
-     "n": 5,
-     "avg": -7.5,
-     "last": [
-      0.1,
-      -15.2,
-      -16.9,
-      -10.7,
-      5.3
-     ],
-     "flag": null,
-     "index": -0.02,
-     "sd": 0.14,
-     "tag": "Steady"
-    },
-    "Loyola Marymount": {
-     "n": 5,
-     "avg": 4.4,
-     "last": [
-      23.2,
-      -3.7,
-      6.4,
-      3.0,
-      -6.8
-     ],
-     "flag": null,
-     "index": -0.01,
-     "sd": 0.13,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Mid",
-   "tier_reason": "thin margin",
-   "result": null
+    "won": true,
+    "hammer": null,
+    "total_err": 35.0
+   }
   },
   {
    "id": "2026-12-04-sacred-heart-marist",
@@ -1259,7 +1261,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null,
+   "result": {
+    "label": "Lost by 9",
+    "tags": [],
+    "score": [
+     63,
+     54
+    ],
+    "model_err": 13.54,
+    "src_err": {
+     "market": 11.5,
+     "hasla": 13.66,
+     "espn": 14.12,
+     "dratings": 12.3,
+     "massey": 13.5,
+     "cbbd": 14.37
+    },
+    "src_tot_err": {
+     "hasla": 39.5,
+     "dratings": 24.3,
+     "massey": 29.5
+    },
+    "won": false,
+    "hammer": "loss",
+    "total_err": 30.3
+   },
    "hammer": {
     "id": "2026-12-04-sacred-heart-marist",
     "team": "Marist",
@@ -1410,7 +1436,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 11",
+    "tags": [],
+    "score": [
+     70,
+     59
+    ],
+    "model_err": 15.23,
+    "src_err": {
+     "market": 14.5,
+     "hasla": 15.25,
+     "espn": 16.22,
+     "dratings": 14.5,
+     "massey": 14.5,
+     "cbbd": 15.95
+    },
+    "src_tot_err": {
+     "hasla": 15.1,
+     "dratings": 9.5,
+     "massey": 11.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 11.7
+   }
   },
   {
    "id": "2026-12-04-merrimack-siena",
@@ -1551,7 +1601,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 3, 0.9 short of our number",
+    "tags": [],
+    "score": [
+     75,
+     78
+    ],
+    "model_err": 0.9,
+    "src_err": {
+     "market": 1.5,
+     "hasla": 0.31,
+     "espn": 0.13,
+     "dratings": 1.5,
+     "massey": 0.5,
+     "cbbd": 2.21
+    },
+    "src_tot_err": {
+     "hasla": 1.1,
+     "dratings": 5.9,
+     "massey": 12.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 6.7
+   }
   },
   {
    "id": "2026-12-04-mount-st-mary-s-niagara",
@@ -1692,7 +1766,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 7, 4.2 better our number",
+    "tags": [],
+    "score": [
+     64,
+     71
+    ],
+    "model_err": 4.24,
+    "src_err": {
+     "market": 4.5,
+     "hasla": 2.51,
+     "espn": 4.13,
+     "dratings": 6.3,
+     "massey": 6.5,
+     "cbbd": 1.31
+    },
+    "src_tot_err": {
+     "hasla": 13.3,
+     "dratings": 7.7,
+     "massey": 8.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 9.5
+   }
   },
   {
    "id": "2026-12-04-brown-bryant",
@@ -1831,7 +1929,30 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 3",
+    "tags": [],
+    "score": [
+     67,
+     64
+    ],
+    "model_err": 5.57,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 6.69,
+     "espn": 4.23,
+     "dratings": 5.9,
+     "massey": 5.5
+    },
+    "src_tot_err": {
+     "hasla": 6.2,
+     "dratings": 6.1,
+     "massey": 10.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 7.5
+   }
   },
   {
    "id": "2026-12-04-sam-houston-st-rice",
@@ -2109,7 +2230,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 4",
+    "tags": [],
+    "score": [
+     74,
+     78
+    ],
+    "model_err": 4.42,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 6.32,
+     "espn": 1.28,
+     "dratings": 4.7,
+     "cbbd": 5.28
+    },
+    "src_tot_err": {
+     "hasla": 9.8,
+     "dratings": 14.1
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 12.1
+   }
   },
   {
    "id": "2026-12-04-columbia-new-haven",
@@ -2248,7 +2391,30 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Won by 15, 6.4 better our number",
+    "tags": [],
+    "score": [
+     79,
+     64
+    ],
+    "model_err": 6.36,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 6.05,
+     "espn": 7.17,
+     "dratings": 5.7,
+     "massey": 6.5
+    },
+    "src_tot_err": {
+     "hasla": 11.3,
+     "dratings": 12.7,
+     "massey": 4.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 9.7
+   }
   },
   {
    "id": "2026-12-04-bradley-north-texas",
@@ -2531,6 +2697,155 @@
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
    "result": null
+  },
+  {
+   "id": "2026-12-04-hawaii-loyola-marymount",
+   "away": "Hawaii",
+   "home": "Loyola Marymount",
+   "away_conf": "MWC",
+   "home_conf": "WCC",
+   "short": {},
+   "neutral": false,
+   "site": "at Loyola Marymount",
+   "tip": "10 PM ET",
+   "tip_sort": 1320,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 2.18,
+     "total": 148.3,
+     "note": "Published projection: Hawaii 73.1, Loyola Marymount 75.2."
+    },
+    "dratings": {
+     "margin": 3.4,
+     "total": 145.4,
+     "note": "Published projection: Hawaii 71.0, Loyola Marymount 74.4."
+    },
+    "espn": {
+     "margin": 6.7,
+     "derived": true,
+     "note": "BPI matchup predictor: Loyola Marymount 72.7% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 6.51,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 68.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -3.5,
+    "total": 144.5,
+    "book": "Draft Kings"
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.167,
+      "hasla": 0.166,
+      "espn": 0.172,
+      "dratings": 0.164,
+      "massey": 0.166,
+      "cbbd": 0.165
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.163,
+      "espn": 0.154,
+      "dratings": 0.176,
+      "massey": 0.189,
+      "cbbd": 0.151
+     }
+    },
+    "used": {
+     "hasla": 0.251,
+     "espn": 0.249,
+     "dratings": 0.26,
+     "cbbd": 0.241
+    },
+    "used_total": {
+     "hasla": 0.445,
+     "dratings": 0.555
+    }
+   },
+   "blend": {
+    "margin": 4.66,
+    "src_sd": 1.96,
+    "model_sd": 12.16,
+    "sd": 12.32,
+    "p_home": 0.6475,
+    "p_sd": 0.0596,
+    "total": 146.7,
+    "total_sd": 16.8,
+    "baseline_total": 145.5,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Loyola Marymount",
+    "dog": "Hawaii",
+    "p": 0.6475,
+    "margin": 4.66,
+    "lock": false
+   },
+   "momentum": {
+    "Hawaii": {
+     "n": 5,
+     "avg": -7.5,
+     "last": [
+      0.1,
+      -15.2,
+      -16.9,
+      -10.7,
+      5.3
+     ],
+     "flag": null,
+     "index": -0.02,
+     "sd": 0.14,
+     "tag": "Steady"
+    },
+    "Loyola Marymount": {
+     "n": 5,
+     "avg": 4.4,
+     "last": [
+      23.2,
+      -3.7,
+      6.4,
+      3.0,
+      -6.8
+     ],
+     "flag": null,
+     "index": -0.01,
+     "sd": 0.13,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null,
+   "hammer": {
+    "id": "2026-12-04-hawaii-loyola-marymount",
+    "team": "Loyola Marymount",
+    "side": "home",
+    "spread": -3.5,
+    "spread_home": -3.5,
+    "edge": 1.16,
+    "cover_p": 0.5375,
+    "agree": 2,
+    "n": 4
+   }
   }
  ],
  "waiting": [],
