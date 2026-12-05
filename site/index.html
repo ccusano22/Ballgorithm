@@ -1171,8 +1171,9 @@ async function renderLongshots(){
   const T = ls && ls.targets ? ls.targets[LST] : null;
   LSC = T ? [T.pick, ...(T.alts||[])] : [];
   const titles = [`Best chance at +${LST}`, "Next best", "Third best"];
+  const inMenu = new Set(live ? sl.longshots.menu.map(legKey) : []);        // a leg that has tipped is no longer on the builder's menu
   $("#ls-combos").innerHTML = !ls ? `<div class="empty">No long shots on this slate. The finder runs with each data refresh.</div>`
-    : (LSC.length ? LSC : [null]).map((c,i) => comboCard(c, titles[i] || "Also", sl, i, live && c && c.legs.every(l => !started(l, sl)))).join("");
+    : (LSC.length ? LSC : [null]).map((c,i) => comboCard(c, titles[i] || "Also", sl, i, live && c && c.legs.every(l => !started(l, sl) && inMenu.has(legKey(l))))).join("");
   $("#ls-note").textContent = !ls ? "" : bt
     ? `This day is a backtest: the finder went live ${L.launch ? fmtDay(L.launch) : "later"}, so these are the parlays it would have built from that slate's own numbers, with trust learned only from games graded before it. Prices are the last ones the board saw before tip; spreads without a captured price are assumed at −110.`
     : "Chances multiply across legs because legs come from different games. Prices are DraftKings' as of the board's last refresh; check them at DraftKings before betting.";
