@@ -2,6 +2,7 @@
 
 Reads   data/raw/<date>/   (written by collect/collect.py)
 Writes  site/data/state.json, site/data/slate-<date>.json, site/data/index.json
+        (the long-shot finder also writes a one-time backtest onto slates from before it went live)
 
 Safe to run more than once a day: games that have already tipped keep the numbers they had, everything
 else is re-blended with the newest sources and lines, and the Hammer is re-picked only among games that
@@ -78,7 +79,37 @@ def parse_odds(o, home_abbr, away_abbr):
         sh = float(o["spread"])
     if sh is None:
         return None
-    return {"spread_home": sh, "total": o.get("overUnder"), "book": (o.get("provider") or {}).get("name") or "DraftKings"}
+    out = {"spread_home": sh, "total": o.get("overUnder"), "book": (o.get("provider") or {}).get("name") or "DraftKings"}
+    # DraftKings prices for the long-shot finder. Moneylines go up as posted ("OFF" on lopsided games is skipped);
+    # spread prices only when they belong to the same spread as spread_home.
+    ml, ps = o.get("moneyline") or {}, o.get("pointSpread") or {}
+    for side in ("home", "away"):
+        v = american(((ml.get(side) or {}).get("close") or {}).get("odds"))
+        if v is not None:
+            out[f"ml_{side}"] = v
+    close = {s: (ps.get(s) or {}).get("close") or {} for s in ("home", "away")}
+    try:
+        same = float(close["home"].get("line")) == sh
+    except (TypeError, ValueError):
+        same = False
+    if same:
+        for side in ("home", "away"):
+            v = american(close[side].get("odds"))
+            if v is not None:
+                out[f"sp_{side}"] = v
+    return out
+
+
+def american(x):
+    """'-250' / '+180' / 'EVEN' -> int; 'OFF', blanks and nonsense -> None."""
+    s = str(x or "").strip().upper()
+    if s in ("EVEN", "EV"):
+        return 100
+    try:
+        v = int(float(s.replace("+", "")))
+    except ValueError:
+        return None
+    return v if abs(v) >= 100 else None
 
 
 def espn_games(sb, unmatched):
@@ -108,6 +139,10 @@ def espn_games(sb, unmatched):
             g["market"] = parse_odds(odds[0], cs["home"]["team"].get("abbreviation"), cs["away"]["team"].get("abbreviation"))
         out.append(g)
     return out
+
+
+def game_id(day_iso, away, home):
+    return f"{day_iso}-" + re.sub(r"[^a-z0-9]+", "-", f"{away}-{home}".lower()).strip("-")
 
 
 def tip(g, day):
@@ -359,7 +394,7 @@ def build_today(state, now, momentum=None):
     for g in sched:
         if g["state"] != "pre":
             continue
-        gid = f"{today.isoformat()}-" + re.sub(r"[^a-z0-9]+", "-", f"{g['away']}-{g['home']}".lower()).strip("-")
+        gid = game_id(today.isoformat(), g["away"], g["home"])
         tsort, tlabel = tip(g, today)
         if gid in locked_ids or tsort <= now_m + 2:
             continue
@@ -458,6 +493,12 @@ def build_today(state, now, momentum=None):
                 pg["hammer"] = None
     else:
         E.set_hammer(slate, state, eligible={x["id"] for x in games})
+    try:          # long-shot finder + parlay builder: display only, so a failure here leaves the slate as it was
+        import longshots as LS
+        slate["longshots"] = LS.for_slate(slate["games"], {x["id"] for x in games}, (old or {}).get("longshots"),
+                                          locked_ids, LS.calibrate(SITE, today.isoformat()))
+    except Exception as e:
+        print("long shots failed:", type(e).__name__, str(e)[:300])
     slate["unmatched"] = sorted(unmatched)
     jsave(path, slate)
     idx = jload(os.path.join(SITE, "index.json"), {"dates": []})
@@ -487,6 +528,14 @@ def main():
     slate = build_today(state, now, mom)
     state["updated"] = now.isoformat(timespec="seconds")
     E.refresh_display(state)
+    try:          # long-shot record: grades each day's picks, backtests days from before the finder went live
+        import longshots as LS
+        ls = LS.refresh(SITE, state, now.date().isoformat())
+        tr = ls["trust"]
+        print(f"long shots: trust in our number {tr['w']:.2f} (learned {tr['w_raw']}, {tr['n']} games), "
+              f"{sum(not d['backtest'] for d in ls['days'].values())} live days, {len(ls['days'])} in all")
+    except Exception as e:
+        print("long shots record failed:", type(e).__name__, str(e)[:300])
     jsave(os.path.join(SITE, "state.json"), state)
     g = (rep or {}).get("graded", [])
     print(f"graded {len(g)} ({sum(x['won'] for x in g)} right), still pending {((rep or {}).get('left'))}; "
