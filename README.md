@@ -20,7 +20,7 @@ A Claude scheduled task publishes `site/` to the board artifact after each run.
 
 | Source | How it's collected | Notes |
 |---|---|---|
-| ESPN | Public JSON API | Schedule, DraftKings spread and total, final scores, BPI matchup predictor |
+| ESPN | Public JSON API | Schedule, DraftKings spread, total, moneylines and prices, final scores, BPI matchup predictor |
 | DRatings | Plain page fetch, "Upcoming Games" table | Projected score for each team and win chance |
 | Massey | Headless browser, games page | Median margin, median total and win chance |
 | Torvik | cbbdata API (barttorvik.com blocks GitHub) | **Dormant:** as of Nov 2026 cbbdata's T-Rank data stops after 2024-25. Collected every run; joins the blend automatically if numbers return |
@@ -36,11 +36,14 @@ one was missing. `data/raw/<date>/status.json` records what worked on every run.
 - `model/engine.py` — blend, SD, tiers, source weighting, grading, Hammer
 - `model/run_daily.py` — grade what finished, build or refresh today's slate
 - `model/momentum.py` — Momentum Index (who is hot or cold, display only); writes `site/data/momentum.json` and a daily snapshot to `data/momentum/`
+- `model/longshots.py` — the Long shots tab (display only): the likeliest parlays at +500 / +1000 / +1500 / +2000 from DraftKings spreads and moneylines, and the legs for the parlay builder. Each leg's chance is DraftKings' no-vig price, moved toward our number only as far as our number has beaten the spread on graded games. Today's are saved on the slate as `longshots`; the season record goes in `state.json` → `longshots`
 - `model/names.py`, `model/teams.json` — one name per team, plus every alias seen from other sites
 - `site/` — the board page and its data (`site/data/state.json` is the season's single source of truth)
 - `tests/test_engine.py` — simulated season check of the learning loop
 - `tests/test_momentum.py` — simulated checks of the Momentum Index
+- `tests/test_longshots.py` — the long-shot search against brute force, earned trust, devig, grading, freezing
 - `research/momentum/` — the two-season backtest behind the Momentum Index, with findings
+- `research/longshots/backfill_odds.py` — one-time recovery of DraftKings prices for slates from before prices were kept, from the scoreboard snapshots in the repo's history; writes `data/odds_backfill.json` for the finder's backtest
 
 ## Adding a team-name alias
 
