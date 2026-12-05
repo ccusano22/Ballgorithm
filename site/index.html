@@ -297,41 +297,90 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
 .whoop{font-family:var(--font-display);font-weight:700;color:var(--accent);letter-spacing:.03em}
 
 /* Long shots */
-.ls-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 16px}
+.btn{font-family:var(--font-display);font-weight:700;font-size:15px;letter-spacing:.05em;text-transform:uppercase;padding:7px 14px;border-radius:8px;background:var(--ink);color:var(--surface);white-space:nowrap}
+.btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--rule)}
+.btn.sm{font-size:13px;padding:4px 10px;border-radius:6px}
+.btn:disabled{opacity:.45;cursor:default}
+.ls-trust{padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media (min-width:760px){.ls-trust{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px}}
+.ls-trust .big{font-family:var(--font-display);font-size:34px;font-weight:700;line-height:1}
+.ls-trust p{font-size:13.5px;color:var(--muted);max-width:76ch}
+.ls-trust p b{color:var(--ink);font-weight:600}
+.ls-meter{height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden;width:150px;margin-top:6px}
+.ls-meter i{display:block;height:100%;background:var(--accent)}
 .ls-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-@media (min-width:860px){.ls-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:760px){.ls-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ls-card.pick{grid-column:1/-1}.ls-card.pick .ls-legs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:0}.ls-card.pick .ls-leg:nth-child(2){border-top:0}.ls-card.pick .ls-leg:nth-child(even){border-left:1px solid var(--rule)}.ls-card.pick .ls-stats{grid-template-columns:repeat(3,minmax(0,200px))}}
+.ls-swap{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 .ls-card{display:flex;flex-direction:column;overflow:hidden}
-.ls-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:14px 16px 10px}
-.ls-kicker{display:block;font-family:var(--font-display);font-weight:700;font-size:19px;letter-spacing:.03em}
+.ls-card.pick{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.ls-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:14px 16px 8px}
+.ls-kicker{display:block;font-family:var(--font-display);font-weight:700;font-size:18px;letter-spacing:.03em}
 .ls-scope{display:block;font-size:12px;color:var(--muted)}
 .ls-price{text-align:right;line-height:1}
-.ls-price b{display:block;font-family:var(--font-display);font-size:36px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.ls-price b{display:block;font-family:var(--font-display);font-size:34px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 .ls-price span{font-size:12px;color:var(--muted)}
-.ls-stats{display:flex;flex-wrap:wrap;gap:6px 20px;padding:0 16px 12px;border-bottom:1px solid var(--rule)}
-.ls-stats div{display:flex;flex-direction:column}
-.ls-stats .num{font-size:21px;font-weight:700}
+.ls-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px;padding:2px 16px 12px;border-bottom:1px solid var(--rule)}
+.ls-stats div{display:flex;flex-direction:column;min-width:0}
+.ls-stats .num{font-size:21px;font-weight:700;line-height:1.1}
+.ls-stats small{font-size:11.5px;color:var(--muted)}
+.ev-pos{color:var(--hit)} .ev-neg{color:var(--miss)}
 .ls-legs{list-style:none;margin:0;padding:0}
-.ls-leg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 16px;border-top:1px solid var(--rule);align-items:center}
+.ls-leg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:9px 16px;border-top:1px solid var(--rule);align-items:center}
 .ls-leg:first-child{border-top:0}
 .ls-team{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;min-width:0}
-.ls-team b{font-family:var(--font-display);font-size:20px;font-weight:700;line-height:1.1}
-.ls-bet{font-family:var(--font-display);font-size:17px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ls-team b{font-family:var(--font-display);font-size:19px;font-weight:700;line-height:1.1}
+.ls-bet{font-family:var(--font-display);font-size:16px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ls-odds{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ls-sub{font-size:12.5px;color:var(--muted)}
 .ls-p{text-align:right;line-height:1.1}
-.ls-p .num{display:block;font-size:21px;font-weight:700}
+.ls-p .num{display:block;font-size:20px;font-weight:700}
 .ls-why{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-.ls-why span.t{font-size:11.5px;font-weight:600;padding:1px 7px;border-radius:5px;background:var(--surface-2);color:var(--muted);font-variant-numeric:tabular-nums}
+.ls-why .t{font-size:11.5px;font-weight:600;padding:1px 7px;border-radius:5px;background:var(--surface-2);color:var(--muted);font-variant-numeric:tabular-nums}
 .ls-none{padding:18px 16px;color:var(--muted);font-size:13.5px}
-.ls-foot{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:10px 16px;background:var(--surface-2);font-size:13px;margin-top:auto}
+.ls-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 10px;padding:10px 16px;background:var(--surface-2);font-size:13px;margin-top:auto}
 .ls-foot b{font-weight:600}
 .badge.bt{background:transparent;border:1px solid var(--rule);color:var(--muted)}
-.lsh td.cell-r{white-space:normal;min-width:150px}
-.lsh .chips{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}
-.lsh .chips span{font-size:11px;padding:0 6px;border-radius:4px;background:var(--surface-2);white-space:nowrap}
-.lsh .chips span.w{background:color-mix(in srgb,var(--hit) 22%,var(--surface))}
-.lsh .chips span.l{background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--miss) 70%,var(--surface))}
-
+.lsd .chips{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}
+.lsd .chips span{font-size:11.5px;padding:1px 6px;border-radius:4px;background:var(--surface-2);color:var(--muted);white-space:nowrap}
+.lsd .chips span.w{background:color-mix(in srgb,var(--hit) 22%,var(--surface));color:var(--ink)}
+.lsd .chips span.l{background:color-mix(in srgb,var(--miss) 18%,var(--surface));color:var(--ink)}
+.lsd td.cell-r{white-space:normal;min-width:170px}
+/* Parlay builder */
+.pb{display:flex;flex-direction:column;gap:10px}
+.pb-pick{display:flex;flex-direction:column;gap:6px}
+.pb-results{display:flex;flex-direction:column;max-height:340px;overflow:auto;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+.pb-row{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:10px 12px;border-top:1px solid var(--rule)}
+.pb-row:first-child{border-top:0}
+@media (min-width:640px){.pb-row{grid-template-columns:minmax(0,1fr) auto;align-items:center}}
+.pb-who b{font-family:var(--font-display);font-size:19px;font-weight:700}
+.pb-who span{font-size:12.5px;color:var(--muted);margin-left:6px}
+.pb-opts{display:flex;gap:6px;flex-wrap:wrap}
+@media (max-width:639px){.pb-opt{flex:1 1 130px;min-width:0}}
+.pb-opt{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:6px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);min-width:118px;text-align:left}
+.pb-opt b{font-family:var(--font-display);font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+.pb-opt span{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pb-opt[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface))}
+.pb-opt:disabled{opacity:.45;cursor:default}
+.pb-bar{position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--surface);display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.pb-bar .sum{display:flex;flex-direction:column;min-width:0;line-height:1.2}
+.pb-bar .sum b{font-family:var(--font-display);font-size:21px;font-weight:700;font-variant-numeric:tabular-nums}
+.pb-bar .sum span{font-size:12.5px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pb-bar .btn{background:var(--accent);color:var(--accent-ink)}
+body.pb-on main{padding-bottom:84px}
+dialog.pb-dlg{border:0;padding:0;margin:auto;width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 32px);border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 18px 60px rgba(0,0,0,.35)}
+dialog.pb-dlg::backdrop{background:rgba(10,14,20,.55)}
+@media (max-width:560px){dialog.pb-dlg{margin:auto auto 0;width:100vw;max-width:100vw;border-radius:16px 16px 0 0;max-height:88vh}}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px 6px}
+.dlg-x{width:32px;height:32px;border-radius:50%;background:var(--surface-2);font-size:18px;line-height:32px;text-align:center}
+.dlg-big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:6px 16px 12px}
+.dlg-big div{background:var(--surface-2);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.dlg-big .num{font-size:32px;font-weight:700;line-height:1}
+.dlg-big small{font-size:12px;color:var(--muted)}
+.dlg-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px;padding:0 16px 12px}
+.dlg-stats div{display:flex;flex-direction:column}
+.dlg-stats .num{font-size:19px;font-weight:700}
+.dlg-note{font-size:12.5px;color:var(--muted);padding:10px 16px 16px;border-top:1px solid var(--rule)}
+.leg-x{font-size:12px;font-weight:600;color:var(--muted);text-decoration:underline}
 /* Track record */
 .tk-pos{color:var(--hit);font-weight:600}.tk-neg{color:var(--miss);font-weight:600}
 .chart{margin:0;position:relative}
@@ -471,20 +520,25 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
   </section>
 
   <!-- LONG SHOTS -->
-  <section class="view" id="v-longshots" aria-label="Long-shot finder" hidden>
-    <div class="ls-head">
-      <div style="display:flex;flex-direction:column;gap:6px">
-        <h2>Long-shot finder</h2>
-        <p class="lede">The parlay most likely to hit at the target price, built from DraftKings spreads and moneylines on games that haven't tipped. Every leg is priced better than our own chance says it should be, one leg per game, at most 6 legs, and no legs from games with a spread above 20 (the same rule as the Hammer).</p>
-      </div>
-      <div class="seg" id="ls-target" role="group" aria-label="Pays at least"><button type="button" data-v="500" aria-pressed="false">+500</button><button type="button" data-v="1000" aria-pressed="true">+1000</button><button type="button" data-v="2000" aria-pressed="false">+2000</button></div>
+  <section class="view" id="v-longshots" aria-label="Long shots" hidden>
+    <div class="slate"><h2>Long-shot finder</h2><span id="ls-sub"></span></div>
+    <p class="lede">The parlays with the best chance of hitting at each price, built from DraftKings spreads and moneylines on games that haven't tipped. At a set price, the likeliest parlay is also the best value, because expected return is chance × payout − 1.</p>
+    <div class="ctl-row">
+      <div class="seg" id="ls-target" role="group" aria-label="Pays at least"><button type="button" data-v="500" aria-pressed="false">+500</button><button type="button" data-v="1000" aria-pressed="true">+1000</button><button type="button" data-v="1500" aria-pressed="false">+1500</button><button type="button" data-v="2000" aria-pressed="false">+2000</button></div>
+      <button type="button" class="btn ghost" id="pb-jump">Build your own</button>
     </div>
     <div class="scroller" id="ls-dates" aria-label="Slate date"></div>
-    <div class="ls-grid">
-      <article class="card ls-card" id="ls-spread" aria-label="Spreads parlay"></article>
-      <article class="card ls-card" id="ls-mix" aria-label="Spreads and moneylines parlay"></article>
-    </div>
+    <div class="card ls-trust" id="ls-trust"></div>
+    <div class="ls-grid" id="ls-combos"><div class="empty">Loading…</div></div>
     <p class="lede" id="ls-note"></p>
+
+    <section class="card card-pad pb" id="ls-builder" aria-labelledby="pb-h">
+      <h3 id="pb-h">Parlay builder</h3>
+      <p class="lede">Pick a team, then its moneyline or its spread. Each leg uses the same chance as the finder: DraftKings' price with the vig taken out, moved toward our number only as far as our number has earned. One leg per game, because two bets on the same game move together.</p>
+      <div class="field" style="max-width:420px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="pb-q" type="search" placeholder="Find a team playing today" aria-label="Find a team for your parlay" autocomplete="off"></div>
+      <div class="pb-results" id="pb-results"></div>
+    </section>
+
     <section class="card card-pad" aria-labelledby="lsr-h">
       <h3 id="lsr-h">Finder record</h3>
       <div class="tbl-wrap"><table id="ls-rec"></table></div>
@@ -492,7 +546,17 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
     </section>
     <section class="card card-pad" aria-labelledby="lsd-h">
       <h3 id="lsd-h">Day by day</h3>
-      <div class="tbl-wrap lsh"><table id="ls-days"></table></div>
+      <div class="tbl-wrap lsd"><table id="ls-days"></table></div>
+    </section>
+    <section class="card card-pad" aria-labelledby="lsh-h">
+      <h3 id="lsh-h">How the finder works</h3>
+      <ol class="steps">
+        <li><b>Start from DraftKings.</b> Each leg starts at DraftKings' own chance for that bet: both sides' prices with the vig taken out (the power method, which fit this season's results better than an even split and doesn't overrate long underdogs).</li>
+        <li><b>Move toward our number only as far as it has earned.</b> On every graded game, the finder measures how much of the gap between our margin and DraftKings' spread actually showed up in the final score. That share, shrunk as if 100 extra games had shown no edge, sets how far each chance moves toward our number. Each day uses only games graded before it.</li>
+        <li><b>Search every combination.</b> Spreads and moneylines, one leg per game, no legs from games with a spread above 20 (the Hammer's rule). For each price the search finds the three likeliest parlays that pay at least that much. Chances multiply because legs from different games are independent.</li>
+        <li><b>Grade the top one.</b> The top parlay at each price is the day's pick. It freezes once any of its legs tips and is graded from the final scores. A push or a postponed game drops out and the parlay reprices. Days before the finder went live are backtests on that day's own numbers.</li>
+        <li><b>Display only.</b> Nothing here moves our blend, the tiers or the Hammer. Prices are DraftKings' main spread and moneyline as of the board's last refresh, so check them at DraftKings before betting. A real DraftKings parlay can price slightly differently from the product of its legs.</li>
+      </ol>
     </section>
   </section>
 
@@ -631,6 +695,15 @@ footer{padding-block:20px 40px;color:var(--muted);font-size:12.5px;display:flex;
   </footer>
 </main>
 
+<div class="pb-bar" id="pb-bar" hidden>
+  <div class="sum"><b id="pb-bar-odds"></b><span id="pb-bar-sub"></span></div>
+  <button type="button" class="btn" id="pb-view">View parlay</button>
+</div>
+<dialog class="pb-dlg" id="pb-dlg" aria-labelledby="pb-dlg-h">
+  <div class="dlg-h"><h2 id="pb-dlg-h" style="font-size:21px">Your parlay</h2><button type="button" class="dlg-x" id="pb-close" aria-label="Close">×</button></div>
+  <div id="pb-dlg-body"></div>
+</dialog>
+
 <script>
 (() => {
 "use strict";
@@ -679,16 +752,16 @@ async function getJSON(p){ const r = await fetch(p, {cache:"no-store"}); if (!r.
 
 /* ---------- Views ---------- */
 const VIEWS = ["today","longshots","teams","season","track","sources","dawgs","momentum"];
-let VIEW = "today";
+let VIEW = "today", CURV = "today";
 function showView(h){
   // "#teams/Duke" opens one team's page; every other view is a bare name
   const [v0, ...rest] = String(h || "").split("/");
   const v = VIEWS.includes(v0) ? v0 : "today";
-  VIEW = v;
+  VIEW = CURV = v;
   for (const x of VIEWS) $("#v-"+x).hidden = x!==v;
+  renderBar();
   document.querySelectorAll(".tabs a").forEach(a => a.setAttribute("aria-selected", String(a.dataset.view===v)));
   if (v==="track" && STATE) renderTrack();
-  if (v==="longshots" && STATE) renderLongshots();
   if (v==="teams"){ let t = null; try { t = rest.length ? decodeURIComponent(rest.join("/")) : null; } catch(e) {} TSEL = t; renderTeamsTab(); }
 }
 const teamHref = t => "#teams/" + encodeURIComponent(t);
@@ -1346,15 +1419,223 @@ $("#mscope").addEventListener("click", e => {
   renderMomentum();
 });
 
-/* ---------- Money helpers (track record + long shots) ---------- */
-const usd = x => x==null ? "—" : (x>0.004 ? "+$" : x<-0.004 ? "−$" : "$") + Math.abs(x).toFixed(Math.abs(x)>=100 ? 0 : 2);
+/* ---------- Long shots ---------- */
+const LS_T = ["500","1000","1500","2000"];
+let LST = "1000", LSD = null;
+try { const t = localStorage.getItem("ballgorithm:lstarget"); if (LS_T.includes(t)) LST = t; } catch(e) {}
+const decOf = a => a>0 ? 1+a/100 : 1+100/-a;
+const amOf = d => d<=1 ? null : d>=2 ? Math.round((d-1)*100) : Math.round(-100/(d-1));
+const impOf = a => a>0 ? 100/(a+100) : -a/(-a+100);
+const pct1 = p => p==null ? "—" : p>0 && p<0.001 ? "<0.1%" : (p*100).toFixed(1)+"%";
+const usd = x => (x<0 ? "−$" : "$") + Math.abs(x).toFixed(2);
+const evCls = x => x>0.0005 ? "ev-pos" : x<-0.0005 ? "ev-neg" : "";
+const ev10 = ev => (ev>=0 ? "+" : "−") + "$" + Math.abs(10*ev).toFixed(2);
+const legBet = l => l.kind==="ml" ? "ML" : spr(l.line);
+const legVs = l => l.neutral ? "vs" : l.site==="home" ? "vs" : "at";
+const legKey = l => `${l.id}|${l.kind}|${l.site}`;
+const LEGRES = {w:["cov","Hit"], l:["nocov","Miss"], p:["","Push"]};
+const nowMinET = () => { const p = new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()); return +p.find(x=>x.type==="hour").value*60 + +p.find(x=>x.type==="minute").value; };
+async function slateFor(d){ if (!cache[d]) cache[d] = await getJSON(`data/slate-${d}.json`); return cache[d]; }
+const gmap = sl => Object.fromEntries((sl.games||[]).map(g => [g.id, g]));
+function gradeLeg(l, G){
+  const r = (G[l.id]||{}).result; if (!r) return null;
+  const mt = l.site==="home" ? r.score[1]-r.score[0] : r.score[0]-r.score[1];
+  if (l.kind==="ml") return mt>0 ? "w" : "l";
+  const c = mt + l.line; return c>0 ? "w" : c<0 ? "l" : "p";
+}
+function gradeCombo(c, sl){
+  const G = gmap(sl); let res = c.legs.map(l => gradeLeg(l, G));
+  if (sl.graded) res = res.map(r => r || "p");                 // never got a final: drops out like a push
+  const st = res.includes("l") ? "lost" : res.includes(null) ? "pending" : res.every(r => r==="p") ? "void" : "won";
+  const paid = st==="won" ? c.legs.reduce((d,l,i) => res[i]==="w" ? d*decOf(l.odds) : d, 1) : null;
+  return {res, st, paid};
+}
+// The builder's legs: the latest slate's priced legs (live finder only)
+const menuSlate = () => { const sl = cache[IDX.latest]; return sl && sl.longshots && !sl.longshots.backtest && sl.longshots.menu ? sl : null; };
+function started(l, sl){ const t = todayET(); return t > sl.date || (t===sl.date && (l.tip_sort ?? 99999) <= nowMinET()); }
+
+function legLI(l, G, r, extra){
+  const gm = G[l.id] || {}, rr = LEGRES[r];
+  return `<li class="ls-leg"><div style="min-width:0"><div class="ls-team"><b>${esc(l.team)}</b>${dawgTag(l.team)}<span class="ls-bet">${esc(legBet(l))}</span><span class="ls-odds">${odds(l.odds)}${l.priced===false ? " (assumed)" : ""}</span></div>
+      <div class="ls-sub">${legVs({...l, neutral: gm.neutral ?? l.neutral})} ${esc(l.opp)} · ${l.kind==="ml" ? "moneyline" : "spread"}${gm.tip || l.tip ? " · "+esc(gm.tip || l.tip) : ""}</div></div>
+    <div class="ls-p"><span class="num">${pct(l.p)}</span><span class="lbl">Chance</span></div>
+    <div class="ls-why"><span class="t">Breaks even at ${pct(impOf(l.odds))}</span><span class="t">DK no-vig ${pct(l.q)}</span>${l.blend_p!=null ? `<span class="t">Our blend ${pct(l.blend_p)}</span>` : ""}${l.n ? `<span class="t">${l.agree} of ${l.n} sources ${l.kind==="ml" ? "pick them" : "have them covering"}</span>` : ""}${rr ? `<span class="badge ${rr[0]}">${rr[1]}</span>` : ""}${extra || ""}</div></li>`;
+}
+
+function swapTxt(c, base){
+  if (!base || c===base) return "";
+  const k = new Set(base.legs.map(legKey)), out = c.legs.filter(l => !k.has(legKey(l))), kc = new Set(c.legs.map(legKey)), gone = base.legs.filter(l => !kc.has(legKey(l)));
+  const nm = l => `${short(l.team)} ${legBet(l)}`;
+  const how = out.length && gone.length && out.length + gone.length <= 4 ? `Swaps ${gone.map(nm).join(" + ")} for ${out.map(nm).join(" + ")}`
+    : !gone.length ? `Adds ${out.map(nm).join(" + ")}` : `${out.length} different ${out.length===1 ? "leg" : "legs"}`;
+  const d = c.p - base.p;
+  return `<span class="ls-swap">${esc(how)} · ${Math.abs(d) < 0.00005 ? "same chance" : `${(Math.abs(d)*100).toFixed(2)} pts ${d < 0 ? "less" : "more"} likely`}</span>`;
+}
+function comboCard(c, title, sl, i, canLoad){
+  if (!c) return `<article class="card ls-card"><div class="ls-top"><div><span class="ls-kicker">${title}</span></div></div><div class="ls-none">No combination reaches +${LST} from this slate's priced legs.</div></article>`;
+  const g = gradeCombo(c, sl), G = gmap(sl);
+  const st = g.st==="pending" ? `<span class="badge">${i===0 ? "Pick · pending" : "Pending"}</span>`
+    : g.st==="won" ? `<span><span class="badge cov">Hit</span> paid <b>${odds(amOf(g.paid))}</b> · <b class="ev-pos">${usd(10*(g.paid-1))}</b> on $10</span>`
+    : g.st==="lost" ? `<span><span class="badge nocov">Missed</span> ${g.res.filter(r => r==="w").length} of ${c.legs.length} legs hit</span>`
+    : `<span class="badge">Void</span>`;
+  return `<article class="card ls-card${i===0 ? " pick" : ""}">
+    <div class="ls-top"><div><span class="ls-kicker">${title}</span><span class="ls-scope">${c.legs.length===1 ? "Single bet" : c.legs.length+"-leg parlay"}${c.priced===false ? " · some spread prices assumed at −110" : ""}</span>${i > 0 ? swapTxt(c, LSC[0]) : ""}</div>
+      <div class="ls-price"><b>${odds(c.odds)}</b><span>DraftKings</span></div></div>
+    <div class="ls-stats"><div><span class="lbl">Chance</span><span class="num">${pct1(c.p)}</span><small>fair odds ${odds(c.fair)}</small></div>
+      <div><span class="lbl">Price needs</span><span class="num">${pct1(1/c.dec)}</span><small>to break even</small></div>
+      <div><span class="lbl">Expected</span><span class="num ${evCls(c.ev)}">${ev10(c.ev)}</span><small>per $10 · pays ${usd(10*(c.dec-1))}</small></div></div>
+    <ol class="ls-legs">${c.legs.map((l,j) => legLI(l, G, g.res[j])).join("")}</ol>
+    <div class="ls-foot">${st}${canLoad ? `<button type="button" class="btn sm ghost" data-load="${i}">Open in builder</button>` : ""}</div></article>`;
+}
+
+function trustHTML(tr){
+  if (!tr) return "";
+  const w = tr.w || 0;
+  const raw = tr.w_raw==null ? null : `${tr.w_raw>=0 ? "+" : "−"}${Math.abs(tr.w_raw).toFixed(2)}${tr.se!=null ? ` ± ${tr.se.toFixed(2)}` : ""}`;
+  const body = !tr.n ? "No graded games yet, so every chance is DraftKings' own, with the vig taken out."
+    : `On ${tr.n.toLocaleString()} graded games, DraftKings' spread missed the final margin by <b>${f1(tr.mae_dk)}</b> points on average and our blend by <b>${f1(tr.mae_ours)}</b>. Each point our number sat away from the spread has shown up as <b>${raw}</b> points in the final margin`
+      + (w > 0 ? `. Shrunk as if 100 extra games had shown no edge, that moves each chance <b>${Math.round(w*100)}%</b> of the way from DraftKings' price toward our number.`
+               : `, which is no better than zero. So every chance here is DraftKings' own with the vig taken out, and expected returns show the vig you'd be paying. This is re-measured every run, and the finder starts leaning on our number once it earns it.`);
+  return `<div><span class="lbl">Trust in our number</span><div class="big num">${Math.round(w*100)}%</div><div class="ls-meter" aria-hidden="true"><i style="width:${w*100}%"></i></div></div><p>${body}</p>`;
+}
+
+let LSC = [];          // the combinations on screen, for "Open in builder"
+async function renderLongshots(){
+  const L = STATE.longshots;
+  $("#ls-target").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v===LST)));
+  if (!L){
+    $("#ls-combos").innerHTML = `<div class="empty">The finder starts on the next data run.</div>`;
+    $("#ls-trust").hidden = true; renderBuilder(); return;
+  }
+  const dates = [...new Set(Object.keys(L.days).concat(IDX.latest))].filter(d => IDX.dates.includes(d)).sort().reverse();
+  if (!LSD || !dates.includes(LSD)) LSD = dates[0];
+  $("#ls-dates").innerHTML = dates.map(d => `<button type="button" class="chip" data-v="${d}" aria-pressed="${d===LSD}">${esc(fmtDay(d))}</button>`).join("");
+  const sl = await slateFor(LSD), ls = sl.longshots;
+  const bt = !!(ls && ls.backtest), live = menuSlate() && LSD===IDX.latest;
+  $("#ls-sub").textContent = ls ? `${fmtDay(LSD)} · ${ls.legs} priced legs from ${ls.games} games${bt ? " · backtest" : ""}` : fmtDay(LSD);
+  $("#ls-trust").hidden = !ls;
+  $("#ls-trust").innerHTML = ls ? trustHTML(ls.trust) : "";
+  const T = ls && ls.targets ? ls.targets[LST] : null;
+  LSC = T ? [T.pick, ...(T.alts||[])] : [];
+  const titles = [`Best chance at +${LST}`, "Next best", "Third best"];
+  const inMenu = new Set(live ? sl.longshots.menu.map(legKey) : []);        // a leg that has tipped is no longer on the builder's menu
+  $("#ls-combos").innerHTML = !ls ? `<div class="empty">No long shots on this slate. The finder runs with each data refresh.</div>`
+    : (LSC.length ? LSC : [null]).map((c,i) => comboCard(c, titles[i] || "Also", sl, i, live && c && c.legs.every(l => !started(l, sl) && inMenu.has(legKey(l))))).join("");
+  $("#ls-note").textContent = !ls ? "" : bt
+    ? `This day is a backtest: the finder went live ${L.launch ? fmtDay(L.launch) : "later"}, so these are the parlays it would have built from that slate's own numbers, with trust learned only from games graded before it. Prices are the last ones the board saw before tip; spreads without a captured price are assumed at −110.`
+    : "Chances multiply across legs because legs come from different games. Prices are DraftKings' as of the board's last refresh; check them at DraftKings before betting.";
+  renderRecord(L); renderBuilder();
+}
+
+function renderRecord(L){
+  const S = L.summary, rows = LS_T.map(t => { const a = S[t].all, v = S[t].live;
+    return `<tr><td><b>+${t}</b></td><td class="r">${a.won} of ${a.n}</td><td class="r">${a.exp.toFixed(1)}</td><td class="r ${evCls(a.pl)}">${a.n ? usd(a.pl) : "—"}</td><td class="r">${a.legs ? `${a.legs_won} of ${a.legs} (${pct1(a.legs_won/a.legs)})` : "—"}</td><td class="r">${a.legs ? pct1(a.legs_exp/a.legs) : "—"}</td><td class="r">${v.n ? `${v.won} of ${v.n}` : "—"}</td></tr>`; }).join("");
+  $("#ls-rec").innerHTML = `<thead><tr><th>Price</th><th class="r">Hit</th><th class="r">Expected</th><th class="r">$10 each</th><th class="r">Legs hit</th><th class="r">Leg chance</th><th class="r">Live</th></tr></thead><tbody>${rows}</tbody>`;
+  const nlive = Object.values(L.days).filter(d => !d.backtest).length;
+  $("#ls-rec-note").textContent = `Every graded daily pick, backtests included. Expected is the sum of the picks' chances, so an honest finder hits about that many; legs hit against leg chance is the same check one leg at a time. ${nlive ? `Live since ${fmtDay(L.launch)} (${nlive} ${nlive===1 ? "day" : "days"}); earlier days are backtests.` : "Every graded day so far is a backtest from before the finder went live."}`;
+  $("#lsd-h").textContent = `Day by day at +${LST}`;
+  const D = Object.entries(L.days).sort((a,b) => a[0] < b[0] ? 1 : -1);
+  $("#ls-days").innerHTML = `<thead><tr><th>Day</th><th class="r">Price</th><th class="r">Chance</th><th class="r">Legs</th><th>Result</th></tr></thead><tbody>${D.map(([d, x]) => { const c = x.picks[LST];
+      const res = !c ? `<span class="ls-sub">No parlay</span>` : c.result==="won" ? `<b class="ev-pos">Hit ${usd(10*(c.paid_dec-1))}</b>` : c.result==="lost" ? `<span class="ev-neg">Missed</span> <span class="ls-sub">${c.leg_res.filter(r => r==="w").length} of ${c.n} legs</span>` : esc(c.result[0].toUpperCase() + c.result.slice(1));
+      return `<tr><td><button type="button" class="leg-x" data-day="${d}">${esc(fmtDay(d))}</button>${x.backtest ? ` <span class="badge bt">Backtest</span>` : ""}</td><td class="r">${c ? odds(c.odds) : "—"}</td><td class="r">${c ? pct1(c.p) : "—"}</td><td class="r">${c ? c.n : "—"}</td><td>${res}</td></tr>`; }).join("")}</tbody>`;
+}
+
+$("#ls-target").addEventListener("click", e => {
+  const b = e.target.closest("[data-v]"); if (!b) return;
+  LST = b.dataset.v;
+  try { localStorage.setItem("ballgorithm:lstarget", LST); } catch(err) {}
+  renderLongshots();
+});
+$("#ls-dates").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (!b) return; LSD = b.dataset.v; renderLongshots(); });
+$("#ls-days").addEventListener("click", e => { const b = e.target.closest("[data-day]"); if (!b) return; LSD = b.dataset.day; renderLongshots().then(() => $("#ls-dates").scrollIntoView({block:"nearest"})); });
+$("#ls-combos").addEventListener("click", e => {
+  const b = e.target.closest("[data-load]"); if (!b) return;
+  const c = LSC[+b.dataset.load], sl = menuSlate(); if (!c || !sl) return;
+  const M = Object.fromEntries(sl.longshots.menu.map(l => [legKey(l), l]));
+  SLIP = c.legs.map(l => M[legKey(l)]).filter(Boolean);
+  saveSlip(); renderBuilder(); openSlip();
+});
+$("#pb-jump").addEventListener("click", () => { $("#ls-builder").scrollIntoView({behavior:"smooth", block:"start"}); setTimeout(() => $("#pb-q").focus({preventScroll:true}), 300); });
+
+/* ---------- Parlay builder ---------- */
+let SLIP = [], PBQ = "";
+const slipKey = () => "ballgorithm:slip:" + IDX.latest;
+function saveSlip(){ try { localStorage.setItem(slipKey(), JSON.stringify(SLIP.map(legKey))); } catch(e) {} }
+function loadSlip(){
+  const sl = menuSlate(); if (!sl) { SLIP = []; return; }
+  let keys = []; try { keys = JSON.parse(localStorage.getItem(slipKey()) || "[]"); } catch(e) {}
+  const M = Object.fromEntries(sl.longshots.menu.map(l => [legKey(l), l]));
+  SLIP = (Array.isArray(keys) ? keys : []).map(k => M[k]).filter(Boolean);
+}
+function slipMath(legs){
+  const d = legs.reduce((x,l) => x*decOf(l.odds), 1), p = legs.reduce((x,l) => x*l.p, 1);
+  return {d, p, am: amOf(d), fair: p>0 ? amOf(1/p) : null, ev: p*d - 1};
+}
+let SLIP_READY = false;
+function renderBuilder(){
+  const el = $("#pb-results"), sl = menuSlate();
+  if (!SLIP_READY && sl){ loadSlip(); SLIP_READY = true; }
+  if (!sl){ el.innerHTML = `<p class="ls-none">The builder opens on today's slate once the board has DraftKings prices for it.</p>`; renderBar(); return; }
+  const G = gmap(sl), q = PBQ.toLowerCase(), byTeam = {};
+  for (const l of sl.longshots.menu) (byTeam[l.team] = byTeam[l.team] || {team: l.team, opp: l.opp, id: l.id, site: l.site, tip_sort: l.tip_sort, legs: {}}).legs[l.kind] = l;
+  const teams = Object.values(byTeam).filter(t => !q || t.team.toLowerCase().includes(q) || t.opp.toLowerCase().includes(q))
+    .sort((a,b) => (a.tip_sort??0) - (b.tip_sort??0) || a.id.localeCompare(b.id) || (a.site==="away" ? -1 : 1));
+  const inSlip = new Set(SLIP.map(legKey));
+  const opt = l => { if (!l) return ""; const off = started(l, sl);
+    return `<button type="button" class="pb-opt" data-leg="${esc(legKey(l))}" aria-pressed="${inSlip.has(legKey(l))}"${off ? " disabled" : ""}><b>${l.kind==="ml" ? "Moneyline" : "Spread "+spr(l.line)} ${odds(l.odds)}</b><span>${off ? "Started" : `${pct(l.p)} chance · needs ${pct(impOf(l.odds))}`}</span></button>`; };
+  el.innerHTML = teams.length ? teams.map(t => { const gm = G[t.id] || {};
+      return `<div class="pb-row"><div class="pb-who"><b>${esc(t.team)}</b>${dawgTag(t.team)}<span>${gm.neutral ? "vs" : t.site==="home" ? "vs" : "at"} ${esc(t.opp)}${gm.tip ? " · "+esc(gm.tip) : ""}</span></div><div class="pb-opts">${opt(t.legs.ml)}${opt(t.legs.spread)}</div></div>`; }).join("")
+    : `<p class="ls-none">${q ? `No team playing today matches “${esc(PBQ)}”.` : "No priced games left on today's slate."}</p>`;
+  renderBar();
+}
+function renderBar(){
+  const bar = $("#pb-bar"), on = SLIP.length > 0 && CURV==="longshots";
+  bar.hidden = !on; document.body.classList.toggle("pb-on", on);
+  if (!on) return;
+  const m = slipMath(SLIP);
+  $("#pb-bar-odds").textContent = `${odds(m.am)} · ${pct1(m.p)} to hit`;
+  $("#pb-bar-sub").textContent = `${SLIP.length} ${SLIP.length===1 ? "leg" : "legs"} · ${SLIP.map(l => `${short(l.team)} ${legBet(l)}`).join(", ")}`;
+}
+function renderSlip(){
+  const sl = menuSlate(), body = $("#pb-dlg-body");
+  if (!SLIP.length || !sl){ body.innerHTML = `<p class="ls-none">No legs yet. Pick a team and its moneyline or spread.</p>`; return; }
+  const m = slipMath(SLIP), G = gmap(sl), tr = sl.longshots.trust || {};
+  const late = SLIP.filter(l => started(l, sl));
+  body.innerHTML = `<div class="dlg-big"><div><span class="lbl">Chance of hitting</span><span class="num">${pct1(m.p)}</span><small>fair odds ${odds(m.fair)}</small></div>
+      <div><span class="lbl">Estimated odds</span><span class="num" style="color:var(--accent)">${odds(m.am)}</span><small>${SLIP.length===1 ? "DraftKings price" : `${SLIP.length} DraftKings prices multiplied`}</small></div></div>
+    <div class="dlg-stats"><div><span class="lbl">$10 pays</span><span class="num">${usd(10*(m.d-1))}</span></div><div><span class="lbl">Price needs</span><span class="num">${pct1(1/m.d)}</span></div><div><span class="lbl">Expected</span><span class="num ${evCls(m.ev)}">${ev10(m.ev)}</span></div></div>
+    <ol class="ls-legs" style="border-top:1px solid var(--rule)">${SLIP.map(l => legLI(l, G, null, `<button type="button" class="leg-x" data-rm="${esc(legKey(l))}">Remove</button>`)).join("")}</ol>
+    <p class="dlg-note">${late.length ? `<b style="color:var(--miss)">${late.map(l => esc(l.team)).join(", ")} ${late.length===1 ? "has" : "have"} already tipped, so ${late.length===1 ? "that price is" : "those prices are"} gone.</b> ` : ""}Expected is per $10: chance × payout − 1. Each chance is DraftKings' price with the vig taken out${tr.w > 0 ? `, moved ${Math.round(tr.w*100)}% of the way toward our number` : " (our number hasn't earned any trust beyond that yet)"}. DraftKings may price the parlay a little differently than its legs multiplied, and lines move after the board's last refresh.
+      <span style="display:flex;gap:8px;margin-top:10px"><button type="button" class="btn sm ghost" id="pb-clear">Clear all</button><button type="button" class="btn sm" id="pb-done">Done</button></span></p>`;
+}
+function openSlip(){ renderSlip(); const d = $("#pb-dlg"); if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute("open", ""); }
+function closeSlip(){ const d = $("#pb-dlg"); if (d.close) d.close(); else d.removeAttribute("open"); }
+$("#pb-q").addEventListener("input", e => { PBQ = e.target.value.trim(); renderBuilder(); });
+$("#pb-results").addEventListener("click", e => {
+  const b = e.target.closest("[data-leg]"); if (!b || b.disabled) return;
+  const sl = menuSlate(); if (!sl) return;
+  const l = sl.longshots.menu.find(x => legKey(x)===b.dataset.leg); if (!l) return;
+  const had = SLIP.some(x => legKey(x)===legKey(l));
+  SLIP = SLIP.filter(x => x.id !== l.id);                   // one leg per game: picking another bet on the same game swaps it
+  if (!had) SLIP.push(l);
+  saveSlip(); renderBuilder();
+  if ($("#pb-dlg").open) renderSlip();
+});
+$("#pb-view").addEventListener("click", openSlip);
+$("#pb-close").addEventListener("click", closeSlip);
+$("#pb-dlg").addEventListener("click", e => {
+  if (e.target === e.currentTarget) { closeSlip(); return; }      // tap outside the card
+  const rm = e.target.closest("[data-rm]");
+  if (rm){ SLIP = SLIP.filter(x => legKey(x) !== rm.dataset.rm); saveSlip(); renderBuilder(); if (SLIP.length) renderSlip(); else closeSlip(); return; }
+  if (e.target.closest("#pb-clear")){ SLIP = []; saveSlip(); renderBuilder(); closeSlip(); return; }
+  if (e.target.closest("#pb-done")) closeSlip();
+});
+
+/* ---------- Track record helpers ---------- */
+const usdS = x => x==null ? "—" : (x>0.004 ? "+$" : x<-0.004 ? "−$" : "$") + Math.abs(x).toFixed(Math.abs(x)>=100 ? 0 : 2);
 const usdCls = x => x>0.004 ? "tk-pos" : x<-0.004 ? "tk-neg" : "";
 const roiTxt = r => r==null ? "—" : (r>=0 ? "+" : "−") + Math.abs(r*100).toFixed(1) + "%";
-const pct1 = p => p==null ? "—" : (p*100).toFixed(1) + "%";
 const wlp = a => `${a.w}-${a.l}${a.p ? "-"+a.p : ""}`;
-const decOf = a => a>0 ? 1 + a/100 : 1 + 100/Math.abs(a);
-const impOf = a => a>0 ? 100/(a+100) : Math.abs(a)/(Math.abs(a)+100);
-const amOf = d => d>=2 ? Math.round((d-1)*100) : Math.round(-100/(d-1));
 
 /* ---------- Line chart: running totals, crosshair + tooltip ---------- */
 function niceStep(range){ const raw = range/4, mag = Math.pow(10, Math.floor(Math.log10(raw || 1))); return [1,2,5,10].map(m => m*mag).find(x => x >= raw) || mag*10; }
@@ -1376,7 +1657,7 @@ function lineChart(svg, fig, labels, series, tipRows){
   series.forEach((s,k) => {
     const d = s.vals.map((v,i) => `${i?"L":"M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
     g += `<path class="${s.cls}" d="${d}"/><circle class="${s.dot}" cx="${x(n-1)}" cy="${y(s.vals[n-1] ?? 0)}" r="4"/>`;
-    g += `<text class="dlab" x="${x(n-1)+8}" y="${ends[k].yy+4}">${esc(s.short)} ${usd(s.vals[n-1] ?? 0)}</text>`;
+    g += `<text class="dlab" x="${x(n-1)+8}" y="${ends[k].yy+4}">${esc(s.short)} ${usdS(s.vals[n-1] ?? 0)}</text>`;
   });
   g += `<g id="tk-hover" style="display:none"><line class="xh" y1="${T}" y2="${H-B}"/>${series.map(s => `<circle class="${s.dot}" r="4.5"/>`).join("")}</g><rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" id="tk-hit"/>`;
   svg.innerHTML = g;
@@ -1387,7 +1668,7 @@ function lineChart(svg, fig, labels, series, tipRows){
     const i = Math.max(0, Math.min(n-1, Math.round((px - L) / ((W-L-R)/Math.max(1,n-1)))));
     hov.style.display = ""; hov.querySelector("line").setAttribute("x1", x(i)); hov.querySelector("line").setAttribute("x2", x(i));
     hov.querySelectorAll("circle").forEach((c,k) => { c.setAttribute("cx", x(i)); c.setAttribute("cy", y(series[k].vals[i])); });
-    tip.innerHTML = `<b>${esc(fmtDay(labels[i]))}</b><br>` + series.map(s => `<i style="background:var(${s.v})"></i>${esc(s.name)}: ${usd(s.vals[i])}`).join("<br>") + (tipRows ? "<br>" + tipRows(i) : "");
+    tip.innerHTML = `<b>${esc(fmtDay(labels[i]))}</b><br>` + series.map(s => `<i style="background:var(${s.v})"></i>${esc(s.name)}: ${usdS(s.vals[i])}`).join("<br>") + (tipRows ? "<br>" + tipRows(i) : "");
     tip.hidden = false;
     const fx = x(i) * r.width / W, tw = tip.offsetWidth;
     tip.style.left = Math.max(0, Math.min(r.width - tw, fx + (fx > r.width/2 ? -tw - 12 : 12))) + "px";
@@ -1409,7 +1690,7 @@ $("#tk-mode").addEventListener("click", e => {
 });
 function kpi(l, v, s, cls){ return `<div class="card kpi"><span class="lbl">${l}</span><span class="num ${cls||""}">${v}</span><small>${s}</small></div>`; }
 function bucketTable(rows, first, money){
-  return `<thead><tr><th>${first}</th><th class="r">Bets</th><th class="r">W-L</th><th class="r">Our chance</th><th class="r">Hit</th><th class="r">$10 each</th><th class="r">ROI</th></tr></thead><tbody>${rows.map(b => `<tr><td>${esc(b.label)}</td><td class="r">${b.n}</td><td class="r">${wlp(b)}</td><td class="r">${pct1(b.avg_p)}</td><td class="r">${pct1(b.hit)}</td><td class="r ${usdCls(b.pl)}">${b.priced ? usd(b.pl) : "—"}</td><td class="r">${money(b)}</td></tr>`).join("")}</tbody>`;
+  return `<thead><tr><th>${first}</th><th class="r">Bets</th><th class="r">W-L</th><th class="r">Our chance</th><th class="r">Hit</th><th class="r">$10 each</th><th class="r">ROI</th></tr></thead><tbody>${rows.map(b => `<tr><td>${esc(b.label)}</td><td class="r">${b.n}</td><td class="r">${wlp(b)}</td><td class="r">${pct1(b.avg_p)}</td><td class="r">${pct1(b.hit)}</td><td class="r ${usdCls(b.pl)}">${b.priced ? usdS(b.pl) : "—"}</td><td class="r">${money(b)}</td></tr>`).join("")}</tbody>`;
 }
 function renderTrack(){
   syncTrk();
@@ -1427,17 +1708,17 @@ function renderTrack(){
     $("#tk-lede").innerHTML = `Every graded game, two ways. <b>Our pick</b> is the team we give the better chance to win. <b>Value side</b> is whichever team, favorite or underdog, our chance beats DraftKings' moneyline on. Money is $10 a bet at the DraftKings moneyline, counted only on games where that price was captured (${A.priced} of ${A.n} picks so far). Lopsided games often have no moneyline posted.`;
     $("#tk-tiles").innerHTML = [
       kpi("Our pick, straight up", wlp(A), `${pct1(A.hit)} won · our chances averaged ${pct1(A.avg_p)}`),
-      kpi("Our pick, $10 a bet", usd(A.pl), `ROI ${roiTxt(A.roi)} on ${A.priced} priced ${A.priced===1?"pick":"picks"}`, usdCls(A.pl)),
+      kpi("Our pick, $10 a bet", usdS(A.pl), `ROI ${roiTxt(A.roi)} on ${A.priced} priced ${A.priced===1?"pick":"picks"}`, usdCls(A.pl)),
       kpi("Value side", V.n ? wlp(V) : "—", V.n ? `${pct1(V.hit)} won · our chances averaged ${pct1(V.avg_p)}` : "No value sides graded yet"),
-      kpi("Value side, $10 a bet", V.n ? usd(V.pl) : "—", V.n ? `ROI ${roiTxt(V.roi)} on ${V.n} ${V.n===1?"bet":"bets"}` : "Needs captured moneylines", usdCls(V.pl))
+      kpi("Value side, $10 a bet", V.n ? usdS(V.pl) : "—", V.n ? `ROI ${roiTxt(V.roi)} on ${V.n} ${V.n===1?"bet":"bets"}` : "Needs captured moneylines", usdCls(V.pl))
     ].join("");
   } else {
     const U = T.ats.unanimous;
-    $("#tk-lede").innerHTML = `Every graded game with a DraftKings spread: the side our blended margin likes, graded against that spread. Money is $10 a bet at DraftKings' spread price. Prices are captured from today on; earlier games assume −110 (${A.real} of ${A.n} bets have the real price). At −110 the break-even rate is 52.4%.`;
+    $("#tk-lede").innerHTML = `Every graded game with a DraftKings spread: the side our blended margin likes, graded against that spread. Money is $10 a bet at DraftKings' spread price. Older games use DraftKings prices recovered from the board's saved snapshots; −110 is assumed where none was found (${A.real} of ${A.n} bets have the real price). At −110 the break-even rate is 52.4%.`;
     $("#tk-tiles").innerHTML = [
       kpi("Against the spread", wlp(A), `${pct1(A.hit)} covered · our cover chances averaged ${pct1(A.avg_p)}`),
-      kpi("$10 a game", usd(A.pl), `ROI ${roiTxt(A.roi)} on ${A.n} ${A.n===1?"bet":"bets"}`, usdCls(A.pl)),
-      kpi("Every source agrees", U.n ? wlp(U) : "—", U.n ? `${pct1(U.hit)} covered · ${usd(U.pl)} at $10 each` : "3 or more sources, all on the same side"),
+      kpi("$10 a game", usdS(A.pl), `ROI ${roiTxt(A.roi)} on ${A.n} ${A.n===1?"bet":"bets"}`, usdCls(A.pl)),
+      kpi("Every source agrees", U.n ? wlp(U) : "—", U.n ? `${pct1(U.hit)} covered · ${usdS(U.pl)} at $10 each` : "3 or more sources, all on the same side"),
       kpi("Hammer of the Day", recATS(H), H.w+H.l ? `${pct1(H.w/(H.w+H.l))} covered` : "Graded against the spread")
     ].join("");
   }
@@ -1453,8 +1734,8 @@ function renderTrack(){
     i => ml ? `Picks ${wlp(D[i].ml)} · value ${D[i].val.n ? wlp(D[i].val) : "none"}` : `${wlp(D[i].ats)} against the spread`);
   else $("#tk-chart").innerHTML = "";
   $("#tk-cap").textContent = ml
-    ? "Moneyline money only moves on days with captured DraftKings moneylines, so flat stretches are days without prices, not days without picks."
-    : "Days before prices were captured are scored at −110.";
+    ? "Moneyline money counts only picks with a captured DraftKings moneyline. Lopsided games usually have none, so they count in the record but not the money."
+    : "Bets without a captured spread price are scored at −110.";
   // breakdowns
   const roiCell = b => b.priced ? `<span class="${roiCls(b.roi)}">${roiTxt(b.roi)}</span>` : "—";
   if (ml){
@@ -1473,76 +1754,13 @@ function renderTrack(){
     $("#tk-b2-note").textContent = "The Hammer skips spreads above 20 because early-season mismatches are the hardest to read.";
   }
   $("#tk-days").innerHTML = `<thead><tr><th>Day</th>${ml ? `<th class="r">Our pick</th><th class="r">Priced</th><th class="r">$10 each</th><th class="r">Value side</th><th class="r">$10 each</th>` : `<th class="r">ATS</th><th class="r">Covered</th><th class="r">$10 each</th>`}</tr></thead><tbody>${D.slice().reverse().map(d => `<tr><td>${esc(fmtDay(d.date))}</td>${ml
-      ? `<td class="r">${wlp(d.ml)}</td><td class="r">${d.ml.priced}</td><td class="r ${usdCls(d.ml.pl)}">${d.ml.priced ? usd(d.ml.pl) : "—"}</td><td class="r">${d.val.n ? wlp(d.val) : "—"}</td><td class="r ${usdCls(d.val.pl)}">${d.val.n ? usd(d.val.pl) : "—"}</td>`
-      : `<td class="r">${wlp(d.ats)}</td><td class="r">${pct1(d.ats.hit)}</td><td class="r ${usdCls(d.ats.pl)}">${usd(d.ats.pl)}</td>`}</tr>`).join("")}</tbody>`;
+      ? `<td class="r">${wlp(d.ml)}</td><td class="r">${d.ml.priced}</td><td class="r ${usdCls(d.ml.pl)}">${d.ml.priced ? usdS(d.ml.pl) : "—"}</td><td class="r">${d.val.n ? wlp(d.val) : "—"}</td><td class="r ${usdCls(d.val.pl)}">${d.val.n ? usdS(d.val.pl) : "—"}</td>`
+      : `<td class="r">${wlp(d.ats)}</td><td class="r">${pct1(d.ats.hit)}</td><td class="r ${usdCls(d.ats.pl)}">${usdS(d.ats.pl)}</td>`}</tr>`).join("")}</tbody>`;
 }
 // redraw the chart whenever its box changes width (rotation, resize, fonts arriving late)
 let tkW = 0;
 try { new ResizeObserver(es => { const w = Math.round(es[0].contentRect.width); if (w && Math.abs(w - tkW) > 4){ tkW = w; if (VIEW==="track" && STATE) renderTrack(); } }).observe($("#tk-fig")); }
 catch(e) { window.addEventListener("resize", () => { if (VIEW==="track" && STATE) renderTrack(); }); }
-
-/* ---------- Long shots ---------- */
-let LSD = null, LST = "1000";
-try { const t = localStorage.getItem("ballgorithm:lstarget"); if (["500","1000","2000"].includes(t)) LST = t; } catch(e) {}
-$("#ls-target").addEventListener("click", e => {
-  const b = e.target.closest("[data-v]"); if (!b) return;
-  LST = b.dataset.v;
-  try { localStorage.setItem("ballgorithm:lstarget", LST); } catch(err) {}
-  renderLongshots();
-});
-$("#ls-dates").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (!b) return; LSD = b.dataset.v; renderLongshots(); });
-const LEGRES = {w:["cov","Hit"], l:["nocov","Miss"], p:["","Push"]};
-const legBet = l => l.kind==="ml" ? "ML" : spr(l.line);
-function lsCard(el, title, scope, row, nCands){
-  const head = (price, sub) => `<div class="ls-top"><div><span class="ls-kicker">${title}</span><span class="ls-scope">${scope}</span></div><div class="ls-price"><b>${price}</b><span>${sub}</span></div></div>`;
-  if (!row){
-    el.innerHTML = head("—", nCands!=null ? `${nCands} qualifying ${nCands===1?"leg":"legs"}` : "") + `<div class="ls-none">Not enough legs priced better than our chance to reach +${LST} on this slate.</div>`;
-    return;
-  }
-  const legs = row.legs, res = row.leg_res || [];
-  const won = row.result==="won", paidAm = row.paid_dec ? amOf(row.paid_dec) : null;
-  const foot = row.result==="pending" ? `<span class="badge">Pending</span><span>Grades when the last leg goes final.</span>`
-    : row.result==="won" ? `<span class="badge cov">Hit</span><span>Paid <b>${odds(paidAm)}</b> · <b class="tk-pos">${usd(10*(row.paid_dec-1))}</b> on $10${paidAm!==row.odds ? " (a push dropped out)" : ""}</span>`
-    : row.result==="lost" ? `<span class="badge nocov">Missed</span><span>${res.filter(r=>r==="w").length} of ${legs.length} legs hit · <b class="tk-neg">−$10</b></span>`
-    : `<span class="badge">Void</span><span>Every leg pushed or was postponed.</span>`;
-  el.innerHTML = head(odds(row.odds), `${legs.length}-leg parlay`)
-    + `<div class="ls-stats"><div><span class="lbl">Our chance</span><span class="num">${pct1(row.p)}</span></div><div><span class="lbl">Price implies</span><span class="num">${pct1(row.implied)}</span></div><div><span class="lbl">$10 pays</span><span class="num">${usd(10*(row.dec-1))}</span></div></div>`
-    + `<ol class="ls-legs">${legs.map((l,i) => { const r = LEGRES[res[i]];
-        return `<li class="ls-leg"><div style="min-width:0"><div class="ls-team"><b>${teamLink(l.team)}</b>${dawgTag(l.team)}<span class="ls-bet">${esc(legBet(l))}</span><span class="ls-odds">${odds(l.odds)}${l.priced ? "" : " assumed"}</span></div>
-          <div class="ls-sub">${l.site==="home" ? "vs" : "at"} ${esc(l.opp)} · ${l.kind==="ml" ? "moneyline" : "spread"}</div></div>
-          <div class="ls-p"><span class="num">${pct(l.p)}</span><span class="lbl">Our chance</span></div>
-          <div class="ls-why"><span class="t">Price implies ${pct(impOf(l.odds))}</span><span class="t">${l.agree} of ${l.n} sources ${l.kind==="ml" ? "pick them to win" : "say they cover"}</span>${r ? `<span class="badge ${r[0]}">${r[1]}</span>` : ""}</div></li>`; }).join("")}</ol>`
-    + `<div class="ls-foot">${row.backtest ? `<span class="badge bt">Backtest</span>` : ""}${foot}</div>`;
-}
-function renderLongshots(){
-  const F = STATE.track && STATE.track.finder;
-  $("#ls-target").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.v===LST)));
-  if (!F){ $("#ls-spread").innerHTML = `<div class="ls-none">The finder starts on the next data run.</div>`; $("#ls-mix").innerHTML = ""; return; }
-  const dates = [...new Set(F.rows.map(r => r.date).concat(IDX.latest))].sort().reverse();
-  if (!LSD || !dates.includes(LSD)) LSD = dates[0];
-  $("#ls-dates").innerHTML = dates.map(d => `<button type="button" class="chip" data-v="${d}" aria-pressed="${d===LSD}">${esc(fmtDay(d))}</button>`).join("");
-  const rows = F.rows.filter(r => r.date===LSD && String(r.target)===LST);
-  const sl = cache[LSD], n = k => sl && sl.longshots && sl.longshots[k] ? sl.longshots[k].n : null;
-  lsCard($("#ls-spread"), "Spreads", "DraftKings spreads only", rows.find(r => r.scope==="spread"), n("spread"));
-  lsCard($("#ls-mix"), "Spreads + moneylines", "Any mix of spreads and moneylines", rows.find(r => r.scope==="mix"), n("mix"));
-  const bt = rows.some(r => r.backtest);
-  $("#ls-note").textContent = (bt ? `This day is a backtest: the finder launched ${F.launch ? fmtDay(F.launch) : "after it"}, so these are the parlays it would have built from that slate's numbers. Spread prices that weren't captured are assumed at −110. ` : "")
-    + "Chances multiply the legs as if they were independent. Confirm prices at DraftKings before betting; lines move after the board's last refresh.";
-  // record for this target
-  const S = F.summary, T = Number(LST);
-  $("#lsr-h").textContent = `Finder record at +${LST}`;
-  $("#ls-rec").innerHTML = `<thead><tr><th>Parlay</th><th class="r">Hit</th><th class="r">Expected</th><th class="r">$10 each</th><th class="r">Legs hit</th><th class="r">Our leg chance</th></tr></thead><tbody>${[["spread","Spreads"],["mix","Spreads + moneylines"]].map(([k,lab]) => { const r = S[k][LST];
-      return `<tr><td>${lab}</td><td class="r">${r.won} of ${r.n}</td><td class="r">${r.exp.toFixed(1)}</td><td class="r ${usdCls(r.pl)}">${r.n ? usd(r.pl) : "—"}</td><td class="r">${r.legs ? `${r.legs_won} of ${r.legs} (${pct1(r.legs_won/r.legs)})` : "—"}</td><td class="r">${pct1(r.legs_exp)}</td></tr>`; }).join("")}</tbody>`;
-  const live = S.spread[LST].live_n + S.mix[LST].live_n;
-  $("#ls-rec-note").textContent = `Expected is the sum of our chances on every graded parlay, so a well-calibrated finder hits about that many. ${live ? `${live} graded ${live===1?"parlay is":"parlays are"} live; the rest are backtests.` : "Every graded parlay so far is a backtest from before the finder launched."} The Track record tab shows how our chances have held up against DraftKings' prices game by game.`;
-  // day by day
-  const byDay = {};
-  for (const r of F.rows.filter(r => String(r.target)===LST)) (byDay[r.date] = byDay[r.date] || {})[r.scope] = r;
-  const cell = r => { if (!r) return `<span class="ls-sub">No parlay</span>`;
-    const st = r.result==="won" ? `<b class="tk-pos">Hit ${usd(10*(r.paid_dec-1))}</b>` : r.result==="lost" ? `<span class="tk-neg">Missed</span>` : esc(r.result[0].toUpperCase()+r.result.slice(1));
-    return `${odds(r.odds)} · ${st}${r.backtest ? ` <span class="badge bt">BT</span>` : ""}<div class="chips">${r.legs.map((l,i) => `<span class="${(r.leg_res||[])[i]||""}">${esc(short(l.team))} ${esc(legBet(l))}</span>`).join("")}</div>`; };
-  $("#ls-days").innerHTML = `<thead><tr><th>Day</th><th>Spreads</th><th>Spreads + moneylines</th></tr></thead><tbody>${Object.keys(byDay).sort().reverse().map(d => `<tr><td>${esc(fmtDay(d))}</td><td class="cell-r">${cell(byDay[d].spread)}</td><td class="cell-r">${cell(byDay[d].mix)}</td></tr>`).join("")}</tbody>`;
-}
 
 /* ---------- Boot ---------- */
 (async function boot(){
@@ -1557,6 +1775,7 @@ function renderLongshots(){
   }
   renderToday(); renderSeason(); renderSources(); renderDawgs();
   showView(location.hash.slice(1));
+  try { await renderLongshots(); } catch(e) { $("#ls-combos").innerHTML = `<p class="err">The long shots didn't load. Reopen the page.</p>`; }
   try { MOM = await getJSON("data/momentum.json"); } catch(e) { MOM = null; }   // separate, so a missing file can't break the board
   renderMomentum();
   if (VIEW==="teams" && TIDX) renderTeamsTab();   // picks up the team's Momentum tag

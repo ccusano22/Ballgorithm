@@ -2,6 +2,7 @@
 
 Reads   data/raw/<date>/   (written by collect/collect.py)
 Writes  site/data/state.json, site/data/slate-<date>.json, site/data/index.json, site/data/teams.json
+        (the long-shot finder also writes a one-time backtest onto slates from before it went live)
 
 Safe to run more than once a day: games that have already tipped keep the numbers they had, everything
 else is re-blended with the newest sources and lines, and the Hammer is re-picked only among games that
@@ -11,7 +12,6 @@ import datetime, json, os, re, statistics, sys, zoneinfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine as E
 import names as N
-import track
 
 ET = zoneinfo.ZoneInfo("America/New_York")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -80,19 +80,30 @@ def parse_odds(o, home_abbr, away_abbr):
     if sh is None:
         return None
     out = {"spread_home": sh, "total": o.get("overUnder"), "book": (o.get("provider") or {}).get("name") or "DraftKings"}
-    # American prices for the track record and the long-shot finder (DraftKings posts "OFF" on lopsided moneylines)
-    for mk, key in (("moneyline", "ml"), ("pointSpread", "sp")):
+    # DraftKings prices for the long-shot finder. Moneylines go up as posted ("OFF" on lopsided games is skipped);
+    # spread prices only when they belong to the same spread as spread_home.
+    ml, ps = o.get("moneyline") or {}, o.get("pointSpread") or {}
+    for side in ("home", "away"):
+        v = american(((ml.get(side) or {}).get("close") or {}).get("odds"))
+        if v is not None:
+            out[f"ml_{side}"] = v
+    close = {s: (ps.get(s) or {}).get("close") or {} for s in ("home", "away")}
+    try:
+        same = float(close["home"].get("line")) == sh
+    except (TypeError, ValueError):
+        same = False
+    if same:
         for side in ("home", "away"):
-            v = american(((((o.get(mk) or {}).get(side) or {}).get("close") or {}).get("odds")))
+            v = american(close[side].get("odds"))
             if v is not None:
-                out[f"{key}_{side}"] = v
+                out[f"sp_{side}"] = v
     return out
 
 
 def american(x):
     """'-250' / '+180' / 'EVEN' -> int; 'OFF', blanks and nonsense -> None."""
     s = str(x or "").strip().upper()
-    if s in ("EVEN", "EV", "PK"):
+    if s in ("EVEN", "EV"):
         return 100
     try:
         v = int(float(s.replace("+", "")))
@@ -132,12 +143,6 @@ def espn_games(sb, unmatched):
 
 def game_id(day_iso, away, home):
     return f"{day_iso}-" + re.sub(r"[^a-z0-9]+", "-", f"{away}-{home}".lower()).strip("-")
-
-
-def raw_markets(day_iso):
-    """{game_id: market} from that day's saved ESPN scoreboard (the last DraftKings snapshot the collector took)."""
-    sb = jload(os.path.join(RAW, day_iso, "espn_scoreboard.json"))
-    return {game_id(day_iso, g["away"], g["home"]): g["market"] for g in espn_games(sb, set()) if g.get("market")}
 
 
 def tip(g, day):
@@ -488,9 +493,10 @@ def build_today(state, now, momentum=None):
                 pg["hammer"] = None
     else:
         E.set_hammer(slate, state, eligible={x["id"] for x in games})
-    try:          # long-shot finder: display only, a failure here leaves the slate as it was
-        slate["longshots"] = track.slate_longshots(slate["games"], {x["id"] for x in games},
-                                                   (old or {}).get("longshots"), locked_ids)
+    try:          # long-shot finder + parlay builder: display only, so a failure here leaves the slate as it was
+        import longshots as LS
+        slate["longshots"] = LS.for_slate(slate["games"], {x["id"] for x in games}, (old or {}).get("longshots"),
+                                          locked_ids, LS.calibrate(SITE, today.isoformat()))
     except Exception as e:
         print("long shots failed:", type(e).__name__, str(e)[:300])
     slate["unmatched"] = sorted(unmatched)
@@ -522,8 +528,20 @@ def main():
     slate = build_today(state, now, mom)
     state["updated"] = now.isoformat(timespec="seconds")
     E.refresh_display(state)
-    try:          # track record + long-shot record, rebuilt from the slate files
-        state["track"] = track.build(SITE, raw_markets, state["updated"])
+    try:          # long-shot record: grades each day's picks, backtests days from before the finder went live
+        import longshots as LS
+        ls = LS.refresh(SITE, state, now.date().isoformat())
+        tr = ls["trust"]
+        print(f"long shots: trust in our number {tr['w']:.2f} (learned {tr['w_raw']}, {tr['n']} games), "
+              f"{sum(not d['backtest'] for d in ls['days'].values())} live days, {len(ls['days'])} in all")
+    except Exception as e:
+        print("long shots record failed:", type(e).__name__, str(e)[:300])
+    try:          # Track record tab: moneyline and against the spread, rebuilt from the slate files
+        import track
+        state["track"] = track.build(SITE, jload(os.path.join(ROOT, "data", "odds_backfill.json"), {}), state["updated"])
+        t = state["track"]
+        print(f"track record: straight up {t['ml']['all']['w']}-{t['ml']['all']['l']}, "
+              f"ATS {t['ats']['all']['w']}-{t['ats']['all']['l']}-{t['ats']['all']['p']}")
     except Exception as e:
         print("track record failed:", type(e).__name__, str(e)[:300])
     jsave(os.path.join(SITE, "state.json"), state)
