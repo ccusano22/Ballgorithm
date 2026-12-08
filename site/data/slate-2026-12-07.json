@@ -2,6 +2,7 @@
  "date": "2026-12-07",
  "generated_at": "2026-12-07T19:03:27-05:00",
  "notes": [
+  "GRADED: 5-0 picking winners (100%), average margin miss 5.8. Hammer Texas A&M Corpus Chris -4.5: win.",
   "5 D1 games on the board. Coverage: Torvik 0, Haslametrics 4, ESPN 5, DRatings 4, Massey 3, CBBD 2, DraftKings lines 5.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "6 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -147,7 +148,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 41, 16.6 better our number",
+    "tags": [],
+    "score": [
+     45,
+     86
+    ],
+    "model_err": 16.57,
+    "src_err": {
+     "market": 16.5,
+     "hasla": 21.73,
+     "espn": 15.2,
+     "dratings": 17.1,
+     "massey": 10.5
+    },
+    "src_tot_err": {
+     "hasla": 8.8,
+     "dratings": 13.5,
+     "massey": 16.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 13.0
+   }
   },
   {
    "id": "2026-12-07-william-mary-mississippi",
@@ -289,7 +313,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 21, 0.6 short of our number",
+    "tags": [],
+    "score": [
+     72,
+     93
+    ],
+    "model_err": 0.64,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 4.6,
+     "espn": 2.25,
+     "dratings": 4.1,
+     "massey": 0.5
+    },
+    "src_tot_err": {
+     "hasla": 9.9,
+     "dratings": 5.7,
+     "massey": 8.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 7.9
+   }
   },
   {
    "id": "2026-12-07-incarnate-word-mcneese",
@@ -433,7 +480,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±4%)",
-   "result": null
+   "result": {
+    "label": "Won by 6, 10.2 short of our number",
+    "tags": [],
+    "score": [
+     64,
+     70
+    ],
+    "model_err": 10.21,
+    "src_err": {
+     "market": 11.5,
+     "hasla": 16.15,
+     "espn": 9.96,
+     "dratings": 7.3,
+     "massey": 7.5,
+     "cbbd": 10.14
+    },
+    "src_tot_err": {
+     "hasla": 11.3,
+     "dratings": 7.7,
+     "massey": 15.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 11.3
+   }
   },
   {
    "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
@@ -566,7 +637,23 @@
    },
    "tier": "Mid",
    "tier_reason": "only 1 of 6 sources have a number",
-   "result": null,
+   "result": {
+    "label": "Won by 9, 0.5 better our number",
+    "tags": [],
+    "score": [
+     86,
+     77
+    ],
+    "model_err": 0.51,
+    "src_err": {
+     "market": 4.5,
+     "espn": 0.51
+    },
+    "src_tot_err": {},
+    "won": true,
+    "hammer": "win",
+    "total_err": null
+   },
    "hammer": {
     "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
     "team": "Texas A&M Corpus Chris",
@@ -719,7 +806,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±8%)",
-   "result": null
+   "result": {
+    "label": "Won by 4, 1.3 short of our number",
+    "tags": [],
+    "score": [
+     69,
+     73
+    ],
+    "model_err": 1.29,
+    "src_err": {
+     "market": 2.5,
+     "hasla": 1.38,
+     "espn": 3.69,
+     "dratings": 3.8,
+     "cbbd": 2.01
+    },
+    "src_tot_err": {
+     "hasla": 7.9,
+     "dratings": 5.8
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 6.8
+   }
   }
  ],
  "waiting": [],
@@ -734,7 +843,7 @@
   "agree": 1,
   "n": 1
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
