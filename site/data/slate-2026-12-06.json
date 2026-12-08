@@ -2,6 +2,7 @@
  "date": "2026-12-06",
  "generated_at": "2026-12-06T20:57:13-05:00",
  "notes": [
+  "GRADED: 17-6 picking winners (74%), average margin miss 11.8. Hammer Quinnipiac +4.5: loss.",
   "23 D1 games on the board (23 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "7 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -1796,7 +1797,31 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±8%)",
-   "result": null
+   "result": {
+    "label": "Won by 17, 5.8 better our number",
+    "tags": [],
+    "score": [
+     87,
+     70
+    ],
+    "model_err": 5.83,
+    "src_err": {
+     "market": 7.5,
+     "hasla": 5.46,
+     "espn": 5.36,
+     "dratings": 8.0,
+     "massey": 10.5,
+     "cbbd": 3.02
+    },
+    "src_tot_err": {
+     "hasla": 7.5,
+     "dratings": 4.4,
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.7
+   }
   },
   {
    "id": "2026-12-06-tulsa-missouri-st",
@@ -1941,7 +1966,31 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±11%)",
-   "result": null
+   "result": {
+    "label": "Won by 25, 16.4 better our number",
+    "tags": [],
+    "score": [
+     75,
+     50
+    ],
+    "model_err": 16.4,
+    "src_err": {
+     "market": 14.5,
+     "hasla": 11.9,
+     "espn": 12.72,
+     "dratings": 15.0,
+     "massey": 20.5,
+     "cbbd": 22.67
+    },
+    "src_tot_err": {
+     "hasla": 18.1,
+     "dratings": 17.8,
+     "massey": 23.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 19.7
+   }
   },
   {
    "id": "2026-12-06-louisiana-tulane",
@@ -3760,7 +3809,29 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Lost by 1",
+    "tags": [],
+    "score": [
+     79,
+     78
+    ],
+    "model_err": 4.65,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 3.7,
+     "espn": 6.66,
+     "dratings": 5.8,
+     "cbbd": 1.65
+    },
+    "src_tot_err": {
+     "hasla": 16.6,
+     "dratings": 9.6
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 13.0
+   }
   }
  ],
  "waiting": [],
@@ -3775,7 +3846,7 @@
   "agree": 3,
   "n": 5
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {

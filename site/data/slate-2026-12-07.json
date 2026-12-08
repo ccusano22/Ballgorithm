@@ -1,0 +1,1848 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T19:03:27-05:00",
+ "notes": [
+  "5 D1 games on the board. Coverage: Torvik 0, Haslametrics 4, ESPN 5, DRatings 4, Massey 3, CBBD 2, DraftKings lines 5.",
+  "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
+  "6 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
+ ],
+ "games": [
+  {
+   "id": "2026-12-07-alabama-st-oklahoma",
+   "away": "Alabama St.",
+   "home": "Oklahoma",
+   "away_conf": "SWAC",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Oklahoma",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "SEC Network",
+   "sources": {
+    "hasla": {
+     "margin": 19.27,
+     "total": 139.8,
+     "note": "Published projection: Alabama St. 60.2, Oklahoma 79.5."
+    },
+    "dratings": {
+     "margin": 23.9,
+     "total": 144.5,
+     "note": "Published projection: Alabama St. 60.3, Oklahoma 84.2."
+    },
+    "massey": {
+     "margin": 30.5,
+     "total": 147.5,
+     "note": "Published median margin: Oklahoma by 30.5, total 147.5."
+    },
+    "espn": {
+     "margin": 25.8,
+     "derived": true,
+     "note": "BPI matchup predictor: Oklahoma 99.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -24.5,
+    "total": 139.5,
+    "book": "Draft Kings",
+    "ml_home": -9000,
+    "ml_away": 2500,
+    "sp_home": -112,
+    "sp_away": -108
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.204,
+      "espn": 0.139,
+      "dratings": 0.182,
+      "massey": 0.141,
+      "cbbd": 0.169
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.179,
+      "espn": 0.164,
+      "dratings": 0.184,
+      "massey": 0.148,
+      "cbbd": 0.159
+     }
+    },
+    "used": {
+     "hasla": 0.286,
+     "espn": 0.226,
+     "dratings": 0.273,
+     "massey": 0.216
+    },
+    "used_total": {
+     "hasla": 0.318,
+     "dratings": 0.34,
+     "massey": 0.342
+    }
+   },
+   "blend": {
+    "margin": 24.43,
+    "src_sd": 4.03,
+    "model_sd": 12.13,
+    "sd": 12.78,
+    "p_home": 0.972,
+    "p_sd": 0.0187,
+    "total": 144.0,
+    "total_sd": 16.8,
+    "baseline_total": 143.0,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Oklahoma",
+    "dog": "Alabama St.",
+    "p": 0.972,
+    "margin": 24.43,
+    "lock": true
+   },
+   "momentum": {
+    "Alabama St.": {
+     "n": 4,
+     "avg": -2.6,
+     "last": [
+      0.1,
+      19.2,
+      -3.2,
+      -26.4
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.09,
+     "tag": "Steady"
+    },
+    "Oklahoma": {
+     "n": 5,
+     "avg": -9.9,
+     "last": [
+      -14.5,
+      -10.4,
+      -10.5,
+      -9.1,
+      -5.3
+     ],
+     "flag": null,
+     "index": 0.05,
+     "sd": 0.21,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-07-william-mary-mississippi",
+   "away": "William & Mary",
+   "home": "Mississippi",
+   "away_conf": "CAA",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Mississippi",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "SECN+",
+   "sources": {
+    "hasla": {
+     "margin": 25.6,
+     "total": 155.1,
+     "note": "Published projection: William & Mary 64.7, Mississippi 90.3."
+    },
+    "dratings": {
+     "margin": 16.9,
+     "total": 159.3,
+     "note": "Published projection: William & Mary 71.2, Mississippi 88.1."
+    },
+    "massey": {
+     "margin": 21.5,
+     "total": 156.5,
+     "note": "Published median margin: Mississippi by 21.5, total 156.5."
+    },
+    "espn": {
+     "margin": 23.25,
+     "derived": true,
+     "note": "BPI matchup predictor: Mississippi 98.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -21.5,
+    "total": 157.5,
+    "book": "Draft Kings",
+    "ml_home": -6500,
+    "ml_away": 2000,
+    "sp_home": -110,
+    "sp_away": -110
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.162,
+      "espn": 0.173,
+      "dratings": 0.208,
+      "massey": 0.155,
+      "cbbd": 0.137
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.179,
+      "espn": 0.164,
+      "dratings": 0.184,
+      "massey": 0.148,
+      "cbbd": 0.159
+     }
+    },
+    "used": {
+     "hasla": 0.248,
+     "espn": 0.245,
+     "dratings": 0.285,
+     "massey": 0.221
+    },
+    "used_total": {
+     "hasla": 0.318,
+     "dratings": 0.37,
+     "massey": 0.313
+    }
+   },
+   "blend": {
+    "margin": 21.64,
+    "src_sd": 3.19,
+    "model_sd": 12.13,
+    "sd": 12.54,
+    "p_home": 0.9577,
+    "p_sd": 0.0245,
+    "total": 157.1,
+    "total_sd": 16.8,
+    "baseline_total": 154.3,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Mississippi",
+    "dog": "William & Mary",
+    "p": 0.9577,
+    "margin": 21.64,
+    "lock": true
+   },
+   "momentum": {
+    "William & Mary": {
+     "n": 5,
+     "avg": 2.1,
+     "last": [
+      4.8,
+      -16.0,
+      2.9,
+      14.2,
+      4.8
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.13,
+     "tag": "Steady"
+    },
+    "Mississippi": {
+     "n": 4,
+     "avg": 11.4,
+     "last": [
+      14.7,
+      17.7,
+      9.2,
+      4.1
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.18,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-07-incarnate-word-mcneese",
+   "away": "Incarnate Word",
+   "home": "McNeese",
+   "away_conf": "Slnd",
+   "home_conf": "Slnd",
+   "short": {},
+   "neutral": false,
+   "site": "at McNeese",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 22.15,
+     "total": 145.3,
+     "note": "Published projection: Incarnate Word 61.6, McNeese 83.7."
+    },
+    "dratings": {
+     "margin": 13.3,
+     "total": 141.7,
+     "note": "Published projection: Incarnate Word 64.2, McNeese 77.5."
+    },
+    "massey": {
+     "margin": 13.5,
+     "total": 149.5,
+     "note": "Published median margin: McNeese by 13.5, total 149.5."
+    },
+    "espn": {
+     "margin": 15.96,
+     "derived": true,
+     "note": "BPI matchup predictor: McNeese 92.5% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 16.14,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 70.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -17.5,
+    "total": 144.5,
+    "book": "Draft Kings",
+    "ml_home": -1800,
+    "ml_away": 1000,
+    "sp_home": -103,
+    "sp_away": -117
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.163,
+      "espn": 0.195,
+      "dratings": 0.156,
+      "massey": 0.169,
+      "cbbd": 0.15
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.163,
+      "espn": 0.195,
+      "dratings": 0.156,
+      "massey": 0.169,
+      "cbbd": 0.15
+     }
+    },
+    "used": {
+     "hasla": 0.196,
+     "espn": 0.234,
+     "dratings": 0.187,
+     "massey": 0.202,
+     "cbbd": 0.18
+    },
+    "used_total": {
+     "hasla": 0.323,
+     "dratings": 0.367,
+     "massey": 0.31
+    }
+   },
+   "blend": {
+    "margin": 16.21,
+    "src_sd": 3.2,
+    "model_sd": 12.13,
+    "sd": 12.54,
+    "p_home": 0.9018,
+    "p_sd": 0.037,
+    "total": 145.3,
+    "total_sd": 16.8,
+    "baseline_total": 143.4,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "McNeese",
+    "dog": "Incarnate Word",
+    "p": 0.9018,
+    "margin": 16.21,
+    "lock": true
+   },
+   "momentum": {
+    "Incarnate Word": {
+     "n": 5,
+     "avg": -1.1,
+     "last": [
+      -1.6,
+      -17.4,
+      10.7,
+      3.1,
+      -0.5
+     ],
+     "flag": null,
+     "index": 0.07,
+     "sd": 0.19,
+     "tag": "Steady"
+    },
+    "McNeese": {
+     "n": 4,
+     "avg": -6.2,
+     "last": [
+      -8.4,
+      -24.1,
+      -2.5,
+      10.3
+     ],
+     "flag": null,
+     "index": 0.0,
+     "sd": 0.13,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±4%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+   "away": "Texas A&M Corpus Chris",
+   "home": "LSU New Orleans",
+   "away_conf": "Slnd",
+   "home_conf": "Slnd",
+   "short": {},
+   "neutral": false,
+   "site": "at LSU New Orleans",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "ESPN+",
+   "sources": {
+    "espn": {
+     "margin": -8.49,
+     "derived": true,
+     "note": "BPI matchup predictor: LSU New Orleans 22.2% to win, converted to points at ±11.09."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "hasla": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 4.5,
+    "total": 146.5,
+    "book": "Draft Kings",
+    "ml_home": 154,
+    "ml_away": -185,
+    "sp_home": -117,
+    "sp_away": -104
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.163,
+      "espn": 0.195,
+      "dratings": 0.156,
+      "massey": 0.169,
+      "cbbd": 0.15
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.163,
+      "espn": 0.195,
+      "dratings": 0.156,
+      "massey": 0.169,
+      "cbbd": 0.15
+     }
+    },
+    "used": {
+     "espn": 1.0
+    },
+    "used_total": {}
+   },
+   "blend": {
+    "margin": -8.49,
+    "src_sd": 0.0,
+    "model_sd": 12.13,
+    "sd": 12.13,
+    "p_home": 0.242,
+    "p_sd": 0.0,
+    "total": null,
+    "total_sd": 16.8,
+    "baseline_total": 151.6,
+    "lean": null,
+    "n_sources": 1
+   },
+   "pick": {
+    "team": "Texas A&M Corpus Chris",
+    "dog": "LSU New Orleans",
+    "p": 0.758,
+    "margin": 8.49,
+    "lock": false
+   },
+   "momentum": {
+    "Texas A&M Corpus Chris": {
+     "n": 5,
+     "avg": -0.2,
+     "last": [
+      -7.2,
+      -4.9,
+      -2.0,
+      -3.4,
+      16.6
+     ],
+     "flag": null,
+     "index": 0.03,
+     "sd": 0.16,
+     "tag": "Steady"
+    },
+    "LSU New Orleans": {
+     "n": 5,
+     "avg": 0.5,
+     "last": [
+      9.3,
+      1.1,
+      -4.0,
+      -3.5,
+      -0.6
+     ],
+     "flag": null,
+     "index": 0.05,
+     "sd": 0.15,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "only 1 of 6 sources have a number",
+   "result": null,
+   "hammer": {
+    "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+    "team": "Texas A&M Corpus Chris",
+    "side": "away",
+    "spread": -4.5,
+    "spread_home": 4.5,
+    "edge": 3.99,
+    "cover_p": 0.6289,
+    "agree": 1,
+    "n": 1
+   }
+  },
+  {
+   "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+   "away": "Florida Gulf Coast",
+   "home": "Loyola Marymount",
+   "away_conf": "ASun",
+   "home_conf": "WCC",
+   "short": {},
+   "neutral": false,
+   "site": "at Loyola Marymount",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 2.62,
+     "total": 149.9,
+     "note": "Published projection: Florida Gulf Coast 73.6, Loyola Marymount 76.2."
+    },
+    "dratings": {
+     "margin": 7.8,
+     "total": 147.8,
+     "note": "Published projection: Florida Gulf Coast 70.0, Loyola Marymount 77.8."
+    },
+    "espn": {
+     "margin": 7.69,
+     "derived": true,
+     "note": "BPI matchup predictor: Loyola Marymount 75.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 1.99,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 67.1 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -6.5,
+    "total": 147.5,
+    "book": "Draft Kings",
+    "ml_home": -310,
+    "ml_away": 250,
+    "sp_home": -112,
+    "sp_away": -108
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.184,
+      "espn": 0.18,
+      "dratings": 0.173,
+      "massey": 0.188,
+      "cbbd": 0.112
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.173,
+      "espn": 0.162,
+      "dratings": 0.184,
+      "massey": 0.2,
+      "cbbd": 0.118
+     }
+    },
+    "used": {
+     "hasla": 0.278,
+     "espn": 0.265,
+     "dratings": 0.278,
+     "cbbd": 0.179
+    },
+    "used_total": {
+     "hasla": 0.469,
+     "dratings": 0.531
+    }
+   },
+   "blend": {
+    "margin": 5.29,
+    "src_sd": 2.73,
+    "model_sd": 12.13,
+    "sd": 12.43,
+    "p_home": 0.6648,
+    "p_sd": 0.0819,
+    "total": 148.8,
+    "total_sd": 16.8,
+    "baseline_total": 151.6,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Loyola Marymount",
+    "dog": "Florida Gulf Coast",
+    "p": 0.6648,
+    "margin": 5.29,
+    "lock": false
+   },
+   "momentum": {
+    "Florida Gulf Coast": {
+     "n": 5,
+     "avg": -0.5,
+     "last": [
+      -10.0,
+      -1.6,
+      7.1,
+      4.0,
+      -2.0
+     ],
+     "flag": null,
+     "index": -0.03,
+     "sd": 0.18,
+     "tag": "Steady"
+    },
+    "Loyola Marymount": {
+     "n": 5,
+     "avg": -2.2,
+     "last": [
+      -3.7,
+      6.4,
+      3.0,
+      -6.8,
+      -9.7
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.16,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±8%)",
+   "result": null
+  }
+ ],
+ "waiting": [],
+ "hammer": {
+  "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+  "team": "Texas A&M Corpus Chris",
+  "side": "away",
+  "spread": -4.5,
+  "spread_home": 4.5,
+  "edge": 3.99,
+  "cover_p": 0.6289,
+  "agree": 1,
+  "n": 1
+ },
+ "graded": false,
+ "longshots": {
+  "v": 1,
+  "trust": {
+   "n": 1317,
+   "w": 0.0,
+   "w_raw": -0.1204,
+   "se": 0.105,
+   "sigma": 11.74,
+   "mae_ours": 9.73,
+   "mae_dk": 9.4
+  },
+  "legs": 12,
+  "games": 3,
+  "targets": {
+   "500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Loyola Marymount",
+       "opp": "Florida Gulf Coast",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -310,
+       "priced": true,
+       "p": 0.7402,
+       "q": 0.7402,
+       "blend_p": 0.6648,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-07-incarnate-word-mcneese",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Incarnate Word",
+       "opp": "McNeese",
+       "site": "away",
+       "kind": "spread",
+       "line": 17.5,
+       "odds": -117,
+       "priced": true,
+       "p": 0.5163,
+       "q": 0.5163,
+       "blend_p": 0.541,
+       "agree": 4,
+       "n": 5
+      },
+      {
+       "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "LSU New Orleans",
+       "opp": "Texas A&M Corpus Chris",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": 154,
+       "priced": true,
+       "p": 0.3696,
+       "q": 0.3696,
+       "blend_p": 0.242,
+       "agree": 0,
+       "n": 1
+      }
+     ],
+     "odds": 523,
+     "dec": 6.231,
+     "p": 0.14125,
+     "ev": -0.1199,
+     "fair": 608,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Incarnate Word",
+        "opp": "McNeese",
+        "site": "away",
+        "kind": "spread",
+        "line": 17.5,
+        "odds": -117,
+        "priced": true,
+        "p": 0.5163,
+        "q": 0.5163,
+        "blend_p": 0.541,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "LSU New Orleans",
+        "opp": "Texas A&M Corpus Chris",
+        "site": "home",
+        "kind": "spread",
+        "line": 4.5,
+        "odds": -117,
+        "priced": true,
+        "p": 0.515,
+        "q": 0.515,
+        "blend_p": 0.3711,
+        "agree": 0,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Loyola Marymount",
+        "opp": "Florida Gulf Coast",
+        "site": "home",
+        "kind": "spread",
+        "line": -6.5,
+        "odds": -112,
+        "priced": true,
+        "p": 0.5046,
+        "q": 0.5046,
+        "blend_p": 0.4612,
+        "agree": 2,
+        "n": 4
+       }
+      ],
+      "odds": 551,
+      "dec": 6.511,
+      "p": 0.13417,
+      "ev": -0.1264,
+      "fair": 645,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Incarnate Word",
+        "opp": "McNeese",
+        "site": "away",
+        "kind": "spread",
+        "line": 17.5,
+        "odds": -117,
+        "priced": true,
+        "p": 0.5163,
+        "q": 0.5163,
+        "blend_p": 0.541,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Florida Gulf Coast",
+        "opp": "Loyola Marymount",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 250,
+        "priced": true,
+        "p": 0.2598,
+        "q": 0.2598,
+        "blend_p": 0.3352,
+        "agree": 0,
+        "n": 4
+       }
+      ],
+      "odds": 549,
+      "dec": 6.491,
+      "p": 0.13413,
+      "ev": -0.1293,
+      "fair": 646,
+      "priced": true
+     }
+    ]
+   },
+   "1000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-07-incarnate-word-mcneese",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Incarnate Word",
+       "opp": "McNeese",
+       "site": "away",
+       "kind": "spread",
+       "line": 17.5,
+       "odds": -117,
+       "priced": true,
+       "p": 0.5163,
+       "q": 0.5163,
+       "blend_p": 0.541,
+       "agree": 4,
+       "n": 5
+      },
+      {
+       "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "LSU New Orleans",
+       "opp": "Texas A&M Corpus Chris",
+       "site": "home",
+       "kind": "spread",
+       "line": 4.5,
+       "odds": -117,
+       "priced": true,
+       "p": 0.515,
+       "q": 0.515,
+       "blend_p": 0.3711,
+       "agree": 0,
+       "n": 1
+      },
+      {
+       "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Florida Gulf Coast",
+       "opp": "Loyola Marymount",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": 250,
+       "priced": true,
+       "p": 0.2598,
+       "q": 0.2598,
+       "blend_p": 0.3352,
+       "agree": 0,
+       "n": 4
+      }
+     ],
+     "odds": 1104,
+     "dec": 12.04,
+     "p": 0.06908,
+     "ev": -0.1683,
+     "fair": 1348,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Incarnate Word",
+        "opp": "McNeese",
+        "site": "away",
+        "kind": "spread",
+        "line": 17.5,
+        "odds": -117,
+        "priced": true,
+        "p": 0.5163,
+        "q": 0.5163,
+        "blend_p": 0.541,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Texas A&M Corpus Chris",
+        "opp": "LSU New Orleans",
+        "site": "away",
+        "kind": "spread",
+        "line": -4.5,
+        "odds": -104,
+        "priced": true,
+        "p": 0.485,
+        "q": 0.485,
+        "blend_p": 0.6289,
+        "agree": 1,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Florida Gulf Coast",
+        "opp": "Loyola Marymount",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 250,
+        "priced": true,
+        "p": 0.2598,
+        "q": 0.2598,
+        "blend_p": 0.3352,
+        "agree": 0,
+        "n": 4
+       }
+      ],
+      "odds": 1173,
+      "dec": 12.733,
+      "p": 0.06506,
+      "ev": -0.1716,
+      "fair": 1437,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "LSU New Orleans",
+        "opp": "Texas A&M Corpus Chris",
+        "site": "home",
+        "kind": "spread",
+        "line": 4.5,
+        "odds": -117,
+        "priced": true,
+        "p": 0.515,
+        "q": 0.515,
+        "blend_p": 0.3711,
+        "agree": 0,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "McNeese",
+        "opp": "Incarnate Word",
+        "site": "home",
+        "kind": "spread",
+        "line": -17.5,
+        "odds": -103,
+        "priced": true,
+        "p": 0.4837,
+        "q": 0.4837,
+        "blend_p": 0.459,
+        "agree": 1,
+        "n": 5
+       },
+       {
+        "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Florida Gulf Coast",
+        "opp": "Loyola Marymount",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 250,
+        "priced": true,
+        "p": 0.2598,
+        "q": 0.2598,
+        "blend_p": 0.3352,
+        "agree": 0,
+        "n": 4
+       }
+      ],
+      "odds": 1179,
+      "dec": 12.794,
+      "p": 0.06472,
+      "ev": -0.172,
+      "fair": 1445,
+      "priced": true
+     }
+    ]
+   },
+   "1500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-07-incarnate-word-mcneese",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Incarnate Word",
+       "opp": "McNeese",
+       "site": "away",
+       "kind": "spread",
+       "line": 17.5,
+       "odds": -117,
+       "priced": true,
+       "p": 0.5163,
+       "q": 0.5163,
+       "blend_p": 0.541,
+       "agree": 4,
+       "n": 5
+      },
+      {
+       "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "LSU New Orleans",
+       "opp": "Texas A&M Corpus Chris",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": 154,
+       "priced": true,
+       "p": 0.3696,
+       "q": 0.3696,
+       "blend_p": 0.242,
+       "agree": 0,
+       "n": 1
+      },
+      {
+       "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Florida Gulf Coast",
+       "opp": "Loyola Marymount",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": 250,
+       "priced": true,
+       "p": 0.2598,
+       "q": 0.2598,
+       "blend_p": 0.3352,
+       "agree": 0,
+       "n": 4
+      }
+     ],
+     "odds": 1549,
+     "dec": 16.488,
+     "p": 0.04958,
+     "ev": -0.1826,
+     "fair": 1917,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "McNeese",
+        "opp": "Incarnate Word",
+        "site": "home",
+        "kind": "spread",
+        "line": -17.5,
+        "odds": -103,
+        "priced": true,
+        "p": 0.4837,
+        "q": 0.4837,
+        "blend_p": 0.459,
+        "agree": 1,
+        "n": 5
+       },
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "LSU New Orleans",
+        "opp": "Texas A&M Corpus Chris",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": 154,
+        "priced": true,
+        "p": 0.3696,
+        "q": 0.3696,
+        "blend_p": 0.242,
+        "agree": 0,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Florida Gulf Coast",
+        "opp": "Loyola Marymount",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 250,
+        "priced": true,
+        "p": 0.2598,
+        "q": 0.2598,
+        "blend_p": 0.3352,
+        "agree": 0,
+        "n": 4
+       }
+      ],
+      "odds": 1652,
+      "dec": 17.521,
+      "p": 0.04645,
+      "ev": -0.1862,
+      "fair": 2053,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Texas A&M Corpus Chris",
+        "opp": "LSU New Orleans",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -185,
+        "priced": true,
+        "p": 0.6304,
+        "q": 0.6304,
+        "blend_p": 0.758,
+        "agree": 1,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Incarnate Word",
+        "opp": "McNeese",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 1000,
+        "priced": true,
+        "p": 0.0611,
+        "q": 0.0611,
+        "blend_p": 0.0982,
+        "agree": 0,
+        "n": 5
+       }
+      ],
+      "odds": 1595,
+      "dec": 16.946,
+      "p": 0.03852,
+      "ev": -0.3473,
+      "fair": 2496,
+      "priced": true
+     }
+    ]
+   },
+   "2000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Florida Gulf Coast",
+       "opp": "Loyola Marymount",
+       "site": "away",
+       "kind": "spread",
+       "line": 6.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4954,
+       "q": 0.4954,
+       "blend_p": 0.5388,
+       "agree": 2,
+       "n": 4
+      },
+      {
+       "id": "2026-12-07-incarnate-word-mcneese",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Incarnate Word",
+       "opp": "McNeese",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": 1000,
+       "priced": true,
+       "p": 0.0611,
+       "q": 0.0611,
+       "blend_p": 0.0982,
+       "agree": 0,
+       "n": 5
+      }
+     ],
+     "odds": 2019,
+     "dec": 21.185,
+     "p": 0.03027,
+     "ev": -0.3587,
+     "fair": 3204,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Texas A&M Corpus Chris",
+        "opp": "LSU New Orleans",
+        "site": "away",
+        "kind": "spread",
+        "line": -4.5,
+        "odds": -104,
+        "priced": true,
+        "p": 0.485,
+        "q": 0.485,
+        "blend_p": 0.6289,
+        "agree": 1,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Incarnate Word",
+        "opp": "McNeese",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 1000,
+        "priced": true,
+        "p": 0.0611,
+        "q": 0.0611,
+        "blend_p": 0.0982,
+        "agree": 0,
+        "n": 5
+       }
+      ],
+      "odds": 2058,
+      "dec": 21.577,
+      "p": 0.02963,
+      "ev": -0.3606,
+      "fair": 3275,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Loyola Marymount",
+        "opp": "Florida Gulf Coast",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -310,
+        "priced": true,
+        "p": 0.7402,
+        "q": 0.7402,
+        "blend_p": 0.6648,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Texas A&M Corpus Chris",
+        "opp": "LSU New Orleans",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -185,
+        "priced": true,
+        "p": 0.6304,
+        "q": 0.6304,
+        "blend_p": 0.758,
+        "agree": 1,
+        "n": 1
+       },
+       {
+        "id": "2026-12-07-incarnate-word-mcneese",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Incarnate Word",
+        "opp": "McNeese",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 1000,
+        "priced": true,
+        "p": 0.0611,
+        "q": 0.0611,
+        "blend_p": 0.0982,
+        "agree": 0,
+        "n": 5
+       }
+      ],
+      "odds": 2141,
+      "dec": 22.412,
+      "p": 0.02851,
+      "ev": -0.361,
+      "fair": 3407,
+      "priced": true
+     }
+    ]
+   }
+  },
+  "menu": [
+   {
+    "id": "2026-12-07-alabama-st-oklahoma",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Oklahoma",
+    "opp": "Alabama St.",
+    "site": "home",
+    "kind": "spread",
+    "line": -24.5,
+    "odds": -112,
+    "priced": true,
+    "p": 0.5046,
+    "q": 0.5046,
+    "blend_p": 0.4978,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-alabama-st-oklahoma",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Oklahoma",
+    "opp": "Alabama St.",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -9000,
+    "priced": true,
+    "p": 0.9857,
+    "q": 0.9857,
+    "blend_p": 0.972,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-alabama-st-oklahoma",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Alabama St.",
+    "opp": "Oklahoma",
+    "site": "away",
+    "kind": "spread",
+    "line": 24.5,
+    "odds": -108,
+    "priced": true,
+    "p": 0.4954,
+    "q": 0.4954,
+    "blend_p": 0.5022,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-alabama-st-oklahoma",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Alabama St.",
+    "opp": "Oklahoma",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 2500,
+    "priced": true,
+    "p": 0.0143,
+    "q": 0.0143,
+    "blend_p": 0.028,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-william-mary-mississippi",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "Mississippi",
+    "opp": "William & Mary",
+    "site": "home",
+    "kind": "spread",
+    "line": -21.5,
+    "odds": -110,
+    "priced": true,
+    "p": 0.5,
+    "q": 0.5,
+    "blend_p": 0.5045,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-william-mary-mississippi",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "Mississippi",
+    "opp": "William & Mary",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -6500,
+    "priced": true,
+    "p": 0.9805,
+    "q": 0.9805,
+    "blend_p": 0.9577,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-william-mary-mississippi",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "William & Mary",
+    "opp": "Mississippi",
+    "site": "away",
+    "kind": "spread",
+    "line": 21.5,
+    "odds": -110,
+    "priced": true,
+    "p": 0.5,
+    "q": 0.5,
+    "blend_p": 0.4955,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-william-mary-mississippi",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "William & Mary",
+    "opp": "Mississippi",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 2000,
+    "priced": true,
+    "p": 0.0195,
+    "q": 0.0195,
+    "blend_p": 0.0423,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-incarnate-word-mcneese",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "McNeese",
+    "opp": "Incarnate Word",
+    "site": "home",
+    "kind": "spread",
+    "line": -17.5,
+    "odds": -103,
+    "priced": true,
+    "p": 0.4837,
+    "q": 0.4837,
+    "blend_p": 0.459,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2026-12-07-incarnate-word-mcneese",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "McNeese",
+    "opp": "Incarnate Word",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -1800,
+    "priced": true,
+    "p": 0.9389,
+    "q": 0.9389,
+    "blend_p": 0.9018,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2026-12-07-incarnate-word-mcneese",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Incarnate Word",
+    "opp": "McNeese",
+    "site": "away",
+    "kind": "spread",
+    "line": 17.5,
+    "odds": -117,
+    "priced": true,
+    "p": 0.5163,
+    "q": 0.5163,
+    "blend_p": 0.541,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2026-12-07-incarnate-word-mcneese",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Incarnate Word",
+    "opp": "McNeese",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 1000,
+    "priced": true,
+    "p": 0.0611,
+    "q": 0.0611,
+    "blend_p": 0.0982,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "LSU New Orleans",
+    "opp": "Texas A&M Corpus Chris",
+    "site": "home",
+    "kind": "spread",
+    "line": 4.5,
+    "odds": -117,
+    "priced": true,
+    "p": 0.515,
+    "q": 0.515,
+    "blend_p": 0.3711,
+    "agree": 0,
+    "n": 1
+   },
+   {
+    "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "LSU New Orleans",
+    "opp": "Texas A&M Corpus Chris",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": 154,
+    "priced": true,
+    "p": 0.3696,
+    "q": 0.3696,
+    "blend_p": 0.242,
+    "agree": 0,
+    "n": 1
+   },
+   {
+    "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Texas A&M Corpus Chris",
+    "opp": "LSU New Orleans",
+    "site": "away",
+    "kind": "spread",
+    "line": -4.5,
+    "odds": -104,
+    "priced": true,
+    "p": 0.485,
+    "q": 0.485,
+    "blend_p": 0.6289,
+    "agree": 1,
+    "n": 1
+   },
+   {
+    "id": "2026-12-07-texas-a-m-corpus-chris-lsu-new-orleans",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Texas A&M Corpus Chris",
+    "opp": "LSU New Orleans",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -185,
+    "priced": true,
+    "p": 0.6304,
+    "q": 0.6304,
+    "blend_p": 0.758,
+    "agree": 1,
+    "n": 1
+   },
+   {
+    "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Loyola Marymount",
+    "opp": "Florida Gulf Coast",
+    "site": "home",
+    "kind": "spread",
+    "line": -6.5,
+    "odds": -112,
+    "priced": true,
+    "p": 0.5046,
+    "q": 0.5046,
+    "blend_p": 0.4612,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Loyola Marymount",
+    "opp": "Florida Gulf Coast",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -310,
+    "priced": true,
+    "p": 0.7402,
+    "q": 0.7402,
+    "blend_p": 0.6648,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Florida Gulf Coast",
+    "opp": "Loyola Marymount",
+    "site": "away",
+    "kind": "spread",
+    "line": 6.5,
+    "odds": -108,
+    "priced": true,
+    "p": 0.4954,
+    "q": 0.4954,
+    "blend_p": 0.5388,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-07-florida-gulf-coast-loyola-marymount",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Florida Gulf Coast",
+    "opp": "Loyola Marymount",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 250,
+    "priced": true,
+    "p": 0.2598,
+    "q": 0.2598,
+    "blend_p": 0.3352,
+    "agree": 0,
+    "n": 4
+   }
+  ]
+ },
+ "unmatched": [
+  "Christendom Crusaders",
+  "Southern Virginia Knights",
+  "Warren Wilson Owls",
+  "Welch Flames",
+  "West Coast Baptist Eagles",
+  "York (NY) Cardinals"
+ ]
+}
