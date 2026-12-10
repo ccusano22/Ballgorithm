@@ -1,0 +1,3200 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T20:07:43-05:00",
+ "notes": [
+  "10 D1 games on the board. Coverage: Torvik 0, Haslametrics 7, ESPN 10, DRatings 0, Massey 7, CBBD 9, DraftKings lines 10.",
+  "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
+  "16 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
+ ],
+ "games": [
+  {
+   "id": "2026-12-09-incarnate-word-gonzaga",
+   "away": "Incarnate Word",
+   "home": "Gonzaga",
+   "away_conf": "Slnd",
+   "home_conf": "P12",
+   "short": {},
+   "neutral": false,
+   "site": "at Gonzaga",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "CW",
+   "sources": {
+    "hasla": {
+     "margin": 37.36,
+     "total": 148.6,
+     "note": "Published projection: Incarnate Word 55.6, Gonzaga 93.0."
+    },
+    "massey": {
+     "margin": 35.5,
+     "total": 153.5,
+     "note": "Published median margin: Gonzaga by 35.5, total 153.5."
+    },
+    "espn": {
+     "margin": 26.71,
+     "derived": true,
+     "note": "BPI matchup predictor: Gonzaga 99.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 25.39,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 71.8 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -35.5,
+    "total": 150.5,
+    "book": "Draft Kings",
+    "sp_home": -114,
+    "sp_away": -106
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.154,
+      "espn": 0.197,
+      "dratings": 0.155,
+      "massey": 0.176,
+      "cbbd": 0.152
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.171,
+      "espn": 0.163,
+      "dratings": 0.169,
+      "massey": 0.14,
+      "cbbd": 0.192
+     }
+    },
+    "used": {
+     "hasla": 0.241,
+     "espn": 0.268,
+     "massey": 0.235,
+     "cbbd": 0.256
+    },
+    "used_total": {
+     "hasla": 0.527,
+     "massey": 0.473
+    }
+   },
+   "blend": {
+    "margin": 31.01,
+    "src_sd": 5.25,
+    "model_sd": 12.07,
+    "sd": 13.16,
+    "p_home": 0.9908,
+    "p_sd": 0.0073,
+    "total": 150.9,
+    "total_sd": 16.8,
+    "baseline_total": 151.5,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Gonzaga",
+    "dog": "Incarnate Word",
+    "p": 0.9908,
+    "margin": 31.01,
+    "lock": true
+   },
+   "momentum": {
+    "Incarnate Word": {
+     "n": 5,
+     "avg": 1.2,
+     "last": [
+      -17.4,
+      10.7,
+      3.1,
+      -0.5,
+      10.2
+     ],
+     "flag": null,
+     "index": 0.14,
+     "sd": 0.22,
+     "tag": "Steady"
+    },
+    "Gonzaga": {
+     "n": 5,
+     "avg": 1.7,
+     "last": [
+      -8.2,
+      29.9,
+      5.5,
+      -12.4,
+      -6.3
+     ],
+     "flag": null,
+     "index": -0.05,
+     "sd": 0.18,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-new-mexico-st-saint-mary-s",
+   "away": "New Mexico St.",
+   "home": "Saint Mary's",
+   "away_conf": "CUSA",
+   "home_conf": "WCC",
+   "short": {},
+   "neutral": false,
+   "site": "at Saint Mary's",
+   "tip": "10 PM ET",
+   "tip_sort": 1320,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 18.99,
+     "total": 150.2,
+     "note": "Published projection: New Mexico St. 65.6, Saint Mary's 84.6."
+    },
+    "massey": {
+     "margin": 18.5,
+     "total": 144.5,
+     "note": "Published median margin: Saint Mary's by 18.5, total 144.5."
+    },
+    "espn": {
+     "margin": 18.24,
+     "derived": true,
+     "note": "BPI matchup predictor: Saint Mary's 95.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 17.19,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 59.1 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -17.5,
+    "total": 145.5,
+    "book": "Draft Kings",
+    "ml_home": -2100,
+    "ml_away": 1220,
+    "sp_home": -111,
+    "sp_away": -109
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.154,
+      "espn": 0.192,
+      "dratings": 0.169,
+      "massey": 0.173,
+      "cbbd": 0.147
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.171,
+      "espn": 0.16,
+      "dratings": 0.183,
+      "massey": 0.195,
+      "cbbd": 0.127
+     }
+    },
+    "used": {
+     "hasla": 0.246,
+     "espn": 0.267,
+     "massey": 0.279,
+     "cbbd": 0.208
+    },
+    "used_total": {
+     "hasla": 0.52,
+     "massey": 0.48
+    }
+   },
+   "blend": {
+    "margin": 18.28,
+    "src_sd": 0.66,
+    "model_sd": 12.07,
+    "sd": 12.09,
+    "p_home": 0.9348,
+    "p_sd": 0.0071,
+    "total": 147.5,
+    "total_sd": 16.8,
+    "baseline_total": 152.0,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Saint Mary's",
+    "dog": "New Mexico St.",
+    "p": 0.9348,
+    "margin": 18.28,
+    "lock": true
+   },
+   "momentum": {
+    "New Mexico St.": {
+     "n": 5,
+     "avg": -2.8,
+     "last": [
+      -1.0,
+      -20.0,
+      -7.0,
+      6.6,
+      7.6
+     ],
+     "flag": null,
+     "index": 0.09,
+     "sd": 0.16,
+     "tag": "Steady"
+    },
+    "Saint Mary's": {
+     "n": 5,
+     "avg": 2.0,
+     "last": [
+      13.8,
+      22.3,
+      2.7,
+      -10.0,
+      -18.9
+     ],
+     "flag": null,
+     "index": -0.02,
+     "sd": 0.2,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-loyola-marymount-nevada",
+   "away": "Loyola Marymount",
+   "home": "Nevada",
+   "away_conf": "WCC",
+   "home_conf": "MWC",
+   "short": {},
+   "neutral": false,
+   "site": "at Nevada",
+   "tip": "10 PM ET",
+   "tip_sort": 1320,
+   "tv": "MW+",
+   "sources": {
+    "hasla": {
+     "margin": 19.36,
+     "total": 145.6,
+     "note": "Published projection: Loyola Marymount 63.1, Nevada 82.5."
+    },
+    "espn": {
+     "margin": 12.6,
+     "derived": true,
+     "note": "BPI matchup predictor: Nevada 87.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 12.26,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 68.6 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -13.5,
+    "total": 149.5,
+    "book": "Draft Kings",
+    "ml_home": -950,
+    "ml_away": 670,
+    "sp_home": -107,
+    "sp_away": -113
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.171,
+      "espn": 0.16,
+      "dratings": 0.183,
+      "massey": 0.195,
+      "cbbd": 0.127
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.167,
+      "hasla": 0.173,
+      "espn": 0.166,
+      "dratings": 0.167,
+      "massey": 0.172,
+      "cbbd": 0.155
+     }
+    },
+    "used": {
+     "hasla": 0.361,
+     "espn": 0.343,
+     "cbbd": 0.296
+    },
+    "used_total": {
+     "hasla": 1.0
+    }
+   },
+   "blend": {
+    "margin": 14.94,
+    "src_sd": 3.27,
+    "model_sd": 12.07,
+    "sd": 12.51,
+    "p_home": 0.8839,
+    "p_sd": 0.0459,
+    "total": 145.6,
+    "total_sd": 16.8,
+    "baseline_total": 149.7,
+    "lean": "near",
+    "n_sources": 3
+   },
+   "pick": {
+    "team": "Nevada",
+    "dog": "Loyola Marymount",
+    "p": 0.8839,
+    "margin": 14.94,
+    "lock": false
+   },
+   "momentum": {
+    "Loyola Marymount": {
+     "n": 5,
+     "avg": -1.7,
+     "last": [
+      6.4,
+      3.0,
+      -6.8,
+      -9.7,
+      -1.3
+     ],
+     "flag": null,
+     "index": -0.05,
+     "sd": 0.19,
+     "tag": "Steady"
+    },
+    "Nevada": {
+     "n": 5,
+     "avg": -1.7,
+     "last": [
+      -17.0,
+      -12.9,
+      0.3,
+      18.8,
+      2.1
+     ],
+     "flag": null,
+     "index": 0.02,
+     "sd": 0.17,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "2 core systems agree (win chance ±5%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-northeastern-boston-college",
+   "away": "Northeastern",
+   "home": "Boston College",
+   "away_conf": "CAA",
+   "home_conf": "ACC",
+   "short": {},
+   "neutral": false,
+   "site": "at Boston College",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "ACC Network",
+   "sources": {
+    "hasla": {
+     "margin": 11.96,
+     "total": 144.1,
+     "note": "Published projection: Northeastern 66.1, Boston College 78.0."
+    },
+    "massey": {
+     "margin": 13.5,
+     "total": 147.5,
+     "note": "Published median margin: Boston College by 13.5, total 147.5."
+    },
+    "espn": {
+     "margin": 14.8,
+     "derived": true,
+     "note": "BPI matchup predictor: Boston College 90.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 11.48,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 61.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -14.5,
+    "total": 141.5,
+    "book": "Draft Kings",
+    "ml_home": -1420,
+    "ml_away": 930,
+    "sp_home": -118,
+    "sp_away": -103
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.164,
+      "espn": 0.172,
+      "dratings": 0.206,
+      "massey": 0.161,
+      "cbbd": 0.132
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.159,
+      "hasla": 0.187,
+      "espn": 0.169,
+      "dratings": 0.178,
+      "massey": 0.206,
+      "cbbd": 0.1
+     }
+    },
+    "used": {
+     "hasla": 0.272,
+     "espn": 0.264,
+     "massey": 0.284,
+     "cbbd": 0.18
+    },
+    "used_total": {
+     "hasla": 0.489,
+     "massey": 0.511
+    }
+   },
+   "blend": {
+    "margin": 13.06,
+    "src_sd": 1.31,
+    "model_sd": 12.07,
+    "sd": 12.14,
+    "p_home": 0.859,
+    "p_sd": 0.024,
+    "total": 145.8,
+    "total_sd": 16.8,
+    "baseline_total": 142.4,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Boston College",
+    "dog": "Northeastern",
+    "p": 0.859,
+    "margin": 13.06,
+    "lock": false
+   },
+   "momentum": {
+    "Northeastern": {
+     "n": 5,
+     "avg": 0.9,
+     "last": [
+      9.4,
+      -20.9,
+      -16.9,
+      10.9,
+      21.9
+     ],
+     "flag": null,
+     "index": 0.06,
+     "sd": 0.22,
+     "tag": "Steady"
+    },
+    "Boston College": {
+     "n": 5,
+     "avg": -0.4,
+     "last": [
+      0.2,
+      -3.1,
+      -3.0,
+      1.3,
+      2.7
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.22,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-prairie-view-a-m-pepperdine",
+   "away": "Prairie View A&M",
+   "home": "Pepperdine",
+   "away_conf": "SWAC",
+   "home_conf": "WCC",
+   "short": {},
+   "neutral": false,
+   "site": "at Pepperdine",
+   "tip": "9:30 PM ET",
+   "tip_sort": 1290,
+   "tv": "ESPN+",
+   "sources": {
+    "massey": {
+     "margin": 12.5,
+     "total": 152.5,
+     "note": "Published median margin: Pepperdine by 12.5, total 152.5."
+    },
+    "espn": {
+     "margin": 15.51,
+     "derived": true,
+     "note": "BPI matchup predictor: Pepperdine 91.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 11.23,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 71.6 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "hasla": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -18.5,
+    "total": 144.5,
+    "book": "Draft Kings",
+    "ml_home": -2200,
+    "ml_away": 1280,
+    "sp_home": -115,
+    "sp_away": -105
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.203,
+      "espn": 0.14,
+      "dratings": 0.182,
+      "massey": 0.146,
+      "cbbd": 0.165
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.171,
+      "espn": 0.16,
+      "dratings": 0.183,
+      "massey": 0.195,
+      "cbbd": 0.127
+     }
+    },
+    "used": {
+     "espn": 0.321,
+     "massey": 0.366,
+     "cbbd": 0.313
+    },
+    "used_total": {
+     "massey": 1.0
+    }
+   },
+   "blend": {
+    "margin": 13.07,
+    "src_sd": 1.79,
+    "model_sd": 12.07,
+    "sd": 12.2,
+    "p_home": 0.8579,
+    "p_sd": 0.0319,
+    "total": 152.5,
+    "total_sd": 16.8,
+    "baseline_total": 144.9,
+    "lean": "over",
+    "n_sources": 3
+   },
+   "pick": {
+    "team": "Pepperdine",
+    "dog": "Prairie View A&M",
+    "p": 0.8579,
+    "margin": 13.07,
+    "lock": false
+   },
+   "momentum": {
+    "Prairie View A&M": {
+     "n": 5,
+     "avg": -1.9,
+     "last": [
+      -11.5,
+      6.0,
+      2.7,
+      7.3,
+      -13.7
+     ],
+     "flag": null,
+     "index": -0.03,
+     "sd": 0.12,
+     "tag": "Steady"
+    },
+    "Pepperdine": {
+     "n": 5,
+     "avg": -0.8,
+     "last": [
+      -5.8,
+      19.6,
+      -7.0,
+      -12.7,
+      2.0
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.17,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "2 core systems agree (win chance ±3%)",
+   "result": null,
+   "hammer": {
+    "id": "2026-12-09-prairie-view-a-m-pepperdine",
+    "team": "Prairie View A&M",
+    "side": "away",
+    "spread": 18.5,
+    "spread_home": -18.5,
+    "edge": 5.43,
+    "cover_p": 0.6719,
+    "agree": 3,
+    "n": 3
+   }
+  },
+  {
+   "id": "2026-12-09-california-utah",
+   "away": "California",
+   "home": "Utah",
+   "away_conf": "ACC",
+   "home_conf": "B12",
+   "short": {},
+   "neutral": false,
+   "site": "at Utah",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "ESPN+",
+   "sources": {
+    "espn": {
+     "margin": 13.96,
+     "derived": true,
+     "note": "BPI matchup predictor: Utah 89.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 10.29,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 65.7 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "hasla": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -13.5,
+    "total": 136.5,
+    "book": "Draft Kings",
+    "ml_home": -990,
+    "ml_away": 700,
+    "sp_home": -104,
+    "sp_away": -116
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.159,
+      "hasla": 0.208,
+      "espn": 0.139,
+      "dratings": 0.157,
+      "massey": 0.23,
+      "cbbd": 0.107
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.165,
+      "espn": 0.153,
+      "dratings": 0.173,
+      "massey": 0.164,
+      "cbbd": 0.178
+     }
+    },
+    "used": {
+     "espn": 0.505,
+     "cbbd": 0.495
+    },
+    "used_total": {}
+   },
+   "blend": {
+    "margin": 12.14,
+    "src_sd": 1.84,
+    "model_sd": 12.07,
+    "sd": 12.21,
+    "p_home": 0.8401,
+    "p_sd": 0.0366,
+    "total": null,
+    "total_sd": 16.8,
+    "baseline_total": 141.4,
+    "lean": null,
+    "n_sources": 2
+   },
+   "pick": {
+    "team": "Utah",
+    "dog": "California",
+    "p": 0.8401,
+    "margin": 12.14,
+    "lock": false
+   },
+   "momentum": {
+    "California": {
+     "n": 5,
+     "avg": 8.3,
+     "last": [
+      19.5,
+      3.9,
+      9.2,
+      14.8,
+      -5.8
+     ],
+     "flag": null,
+     "index": 0.61,
+     "sd": 0.35,
+     "tag": "Warming"
+    },
+    "Utah": {
+     "n": 5,
+     "avg": -5.4,
+     "last": [
+      -15.1,
+      -15.1,
+      -4.3,
+      -3.9,
+      11.5
+     ],
+     "flag": null,
+     "index": 0.0,
+     "sd": 0.19,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "only 2 of 6 sources have a number; they agree within 3.7 pts",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-duquesne-robert-morris",
+   "away": "Duquesne",
+   "home": "Robert Morris",
+   "away_conf": "A10",
+   "home_conf": "Horz",
+   "short": {},
+   "neutral": true,
+   "site": "Neutral site, Pittsburgh",
+   "tip": "8:30 PM ET",
+   "tip_sort": 1230,
+   "tv": "SportsNet PIT",
+   "sources": {
+    "hasla": {
+     "margin": -10.39,
+     "total": 135.7,
+     "note": "Published projection: Duquesne 73.1, Robert Morris 62.7."
+    },
+    "espn": {
+     "margin": -4.67,
+     "derived": true,
+     "note": "BPI matchup predictor: Robert Morris 33.7% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -9.23,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 63.2 possessions."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 9.5,
+    "total": 132.5,
+    "book": "Draft Kings",
+    "ml_home": 427,
+    "ml_away": -558,
+    "sp_home": -105,
+    "sp_away": -115
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.173,
+      "espn": 0.172,
+      "dratings": 0.18,
+      "massey": 0.162,
+      "cbbd": 0.146
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.17,
+      "espn": 0.158,
+      "dratings": 0.146,
+      "massey": 0.147,
+      "cbbd": 0.215
+     }
+    },
+    "used": {
+     "hasla": 0.332,
+     "espn": 0.319,
+     "cbbd": 0.349
+    },
+    "used_total": {
+     "hasla": 1.0
+    }
+   },
+   "blend": {
+    "margin": -8.16,
+    "src_sd": 2.47,
+    "model_sd": 12.07,
+    "sd": 12.32,
+    "p_home": 0.2539,
+    "p_sd": 0.0674,
+    "total": 135.7,
+    "total_sd": 16.8,
+    "baseline_total": 141.3,
+    "lean": "near",
+    "n_sources": 3
+   },
+   "pick": {
+    "team": "Duquesne",
+    "dog": "Robert Morris",
+    "p": 0.7461,
+    "margin": 8.16,
+    "lock": false
+   },
+   "momentum": {
+    "Duquesne": {
+     "n": 5,
+     "avg": -1.2,
+     "last": [
+      0.9,
+      -12.8,
+      5.2,
+      12.5,
+      -11.9
+     ],
+     "flag": null,
+     "index": 0.02,
+     "sd": 0.17,
+     "tag": "Steady"
+    },
+    "Robert Morris": {
+     "n": 5,
+     "avg": -5.0,
+     "last": [
+      0.3,
+      7.0,
+      -21.1,
+      -0.4,
+      -10.9
+     ],
+     "flag": null,
+     "index": 0.03,
+     "sd": 0.2,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-csun-fresno-st",
+   "away": "CSUN",
+   "home": "Fresno St.",
+   "away_conf": "BW",
+   "home_conf": "P12",
+   "short": {},
+   "neutral": false,
+   "site": "at Fresno St.",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "YouTube",
+   "sources": {
+    "massey": {
+     "margin": 6.5,
+     "total": 161.5,
+     "note": "Published median margin: Fresno St. by 6.5, total 161.5."
+    },
+    "espn": {
+     "margin": 1.84,
+     "derived": true,
+     "note": "BPI matchup predictor: Fresno St. 56.6% to win, converted to points at ±11.09."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "hasla": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -2.5,
+    "total": 165.5,
+    "book": "Draft Kings",
+    "ml_home": -138,
+    "ml_away": 114,
+    "sp_home": -107,
+    "sp_away": -113
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.146,
+      "espn": 0.159,
+      "dratings": 0.213,
+      "massey": 0.171,
+      "cbbd": 0.147
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.171,
+      "espn": 0.163,
+      "dratings": 0.169,
+      "massey": 0.14,
+      "cbbd": 0.192
+     }
+    },
+    "used": {
+     "espn": 0.509,
+     "massey": 0.491
+    },
+    "used_total": {
+     "massey": 1.0
+    }
+   },
+   "blend": {
+    "margin": 4.13,
+    "src_sd": 2.33,
+    "model_sd": 12.07,
+    "sd": 12.29,
+    "p_home": 0.6316,
+    "p_sd": 0.0722,
+    "total": 161.5,
+    "total_sd": 16.8,
+    "baseline_total": 170.4,
+    "lean": "under",
+    "n_sources": 2
+   },
+   "pick": {
+    "team": "Fresno St.",
+    "dog": "CSUN",
+    "p": 0.6316,
+    "margin": 4.13,
+    "lock": false
+   },
+   "momentum": {
+    "CSUN": {
+     "n": 5,
+     "avg": 1.5,
+     "last": [
+      -5.9,
+      -9.8,
+      19.6,
+      -1.0,
+      4.7
+     ],
+     "flag": null,
+     "index": 0.08,
+     "sd": 0.14,
+     "tag": "Steady"
+    },
+    "Fresno St.": {
+     "n": 5,
+     "avg": -0.2,
+     "last": [
+      -1.7,
+      3.2,
+      2.3,
+      -12.8,
+      8.0
+     ],
+     "flag": null,
+     "index": 0.05,
+     "sd": 0.2,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±7%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-michigan-st-maryland",
+   "away": "Michigan St.",
+   "home": "Maryland",
+   "away_conf": "B10",
+   "home_conf": "B10",
+   "short": {},
+   "neutral": false,
+   "site": "at Maryland",
+   "tip": "8:30 PM ET",
+   "tip_sort": 1230,
+   "tv": "BTN",
+   "sources": {
+    "hasla": {
+     "margin": -3.65,
+     "total": 147.6,
+     "note": "Published projection: Michigan St. 75.6, Maryland 72.0."
+    },
+    "massey": {
+     "margin": -5.5,
+     "total": 146.5,
+     "note": "Published median margin: Michigan St. by 5.5, total 146.5."
+    },
+    "espn": {
+     "margin": -4.82,
+     "derived": true,
+     "note": "BPI matchup predictor: Maryland 33.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -2.02,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 67.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 3.5,
+    "total": 143.5,
+    "book": "Draft Kings",
+    "ml_home": 148,
+    "ml_away": -180,
+    "sp_home": -106,
+    "sp_away": -115
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.18,
+      "espn": 0.163,
+      "dratings": 0.191,
+      "massey": 0.163,
+      "cbbd": 0.137
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.18,
+      "espn": 0.163,
+      "dratings": 0.191,
+      "massey": 0.163,
+      "cbbd": 0.137
+     }
+    },
+    "used": {
+     "hasla": 0.28,
+     "espn": 0.253,
+     "massey": 0.254,
+     "cbbd": 0.213
+    },
+    "used_total": {
+     "hasla": 0.542,
+     "massey": 0.458
+    }
+   },
+   "blend": {
+    "margin": -4.07,
+    "src_sd": 1.32,
+    "model_sd": 12.07,
+    "sd": 12.14,
+    "p_home": 0.3688,
+    "p_sd": 0.0415,
+    "total": 147.1,
+    "total_sd": 16.8,
+    "baseline_total": 150.9,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Michigan St.",
+    "dog": "Maryland",
+    "p": 0.6312,
+    "margin": 4.07,
+    "lock": false
+   },
+   "momentum": {
+    "Michigan St.": {
+     "n": 5,
+     "avg": -1.4,
+     "last": [
+      12.8,
+      -14.8,
+      -1.1,
+      5.9,
+      -9.5
+     ],
+     "flag": null,
+     "index": -0.14,
+     "sd": 0.21,
+     "tag": "Steady"
+    },
+    "Maryland": {
+     "n": 5,
+     "avg": 0.4,
+     "last": [
+      0.4,
+      32.8,
+      -9.7,
+      -15.8,
+      -5.8
+     ],
+     "flag": null,
+     "index": -0.05,
+     "sd": 0.22,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2026-12-09-utah-st-byu",
+   "away": "Utah St.",
+   "home": "BYU",
+   "away_conf": "P12",
+   "home_conf": "B12",
+   "short": {},
+   "neutral": false,
+   "site": "at BYU",
+   "tip": "10 PM ET",
+   "tip_sort": 1320,
+   "tv": "FS1",
+   "sources": {
+    "hasla": {
+     "margin": -3.4,
+     "total": 164.9,
+     "note": "Published projection: Utah St. 84.2, BYU 80.8."
+    },
+    "massey": {
+     "margin": 3.5,
+     "total": 159.5,
+     "note": "Published median margin: BYU by 3.5, total 159.5."
+    },
+    "espn": {
+     "margin": 4.94,
+     "derived": true,
+     "note": "BPI matchup predictor: BYU 67.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -3.18,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 73.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 163.5,
+    "book": "Draft Kings",
+    "ml_home": -229,
+    "ml_away": 187,
+    "sp_home": -102,
+    "sp_away": -118
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.171,
+      "espn": 0.163,
+      "dratings": 0.169,
+      "massey": 0.14,
+      "cbbd": 0.192
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.165,
+      "espn": 0.153,
+      "dratings": 0.173,
+      "massey": 0.164,
+      "cbbd": 0.178
+     }
+    },
+    "used": {
+     "hasla": 0.253,
+     "espn": 0.238,
+     "massey": 0.229,
+     "cbbd": 0.279
+    },
+    "used_total": {
+     "hasla": 0.482,
+     "massey": 0.518
+    }
+   },
+   "blend": {
+    "margin": 0.23,
+    "src_sd": 3.79,
+    "model_sd": 12.07,
+    "sd": 12.65,
+    "p_home": 0.5072,
+    "p_sd": 0.123,
+    "total": 162.1,
+    "total_sd": 16.8,
+    "baseline_total": 164.1,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "BYU",
+    "dog": "Utah St.",
+    "p": 0.5072,
+    "margin": 0.23,
+    "lock": false
+   },
+   "momentum": {
+    "Utah St.": {
+     "n": 5,
+     "avg": 11.8,
+     "last": [
+      4.7,
+      31.9,
+      5.7,
+      -10.7,
+      27.5
+     ],
+     "flag": null,
+     "index": 0.02,
+     "sd": 0.2,
+     "tag": "Steady"
+    },
+    "BYU": {
+     "n": 5,
+     "avg": 5.1,
+     "last": [
+      -11.2,
+      -5.0,
+      23.2,
+      -2.7,
+      21.2
+     ],
+     "flag": null,
+     "index": -0.01,
+     "sd": 0.2,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±12%)",
+   "result": null
+  }
+ ],
+ "waiting": [],
+ "hammer": {
+  "id": "2026-12-09-prairie-view-a-m-pepperdine",
+  "team": "Prairie View A&M",
+  "side": "away",
+  "spread": 18.5,
+  "spread_home": -18.5,
+  "edge": 5.43,
+  "cover_p": 0.6719,
+  "agree": 3,
+  "n": 3
+ },
+ "graded": false,
+ "longshots": {
+  "v": 1,
+  "trust": {
+   "n": 1365,
+   "w": 0.0,
+   "w_raw": -0.108,
+   "se": 0.1035,
+   "sigma": 11.72,
+   "mae_ours": 9.68,
+   "mae_dk": 9.36
+  },
+  "legs": 36,
+  "games": 9,
+  "targets": {
+   "500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-09-duquesne-robert-morris",
+       "tip": "8:30 PM ET",
+       "tip_sort": 1230,
+       "neutral": true,
+       "big": false,
+       "team": "Duquesne",
+       "opp": "Robert Morris",
+       "site": "away",
+       "kind": "spread",
+       "line": -9.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.4567,
+       "agree": 1,
+       "n": 3
+      },
+      {
+       "id": "2026-12-09-csun-fresno-st",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "Fresno St.",
+       "opp": "CSUN",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -138,
+       "priced": true,
+       "p": 0.5576,
+       "q": 0.5576,
+       "blend_p": 0.6316,
+       "agree": 2,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-prairie-view-a-m-pepperdine",
+       "tip": "9:30 PM ET",
+       "tip_sort": 1290,
+       "neutral": false,
+       "big": false,
+       "team": "Pepperdine",
+       "opp": "Prairie View A&M",
+       "site": "home",
+       "kind": "spread",
+       "line": -18.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.3281,
+       "agree": 0,
+       "n": 3
+      }
+     ],
+     "odds": 503,
+     "dec": 6.028,
+     "p": 0.14594,
+     "ev": -0.1202,
+     "fair": 585,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-michigan-st-maryland",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": false,
+        "big": false,
+        "team": "Michigan St.",
+        "opp": "Maryland",
+        "site": "away",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5104,
+        "q": 0.5104,
+        "blend_p": 0.5187,
+        "agree": 3,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-prairie-view-a-m-pepperdine",
+        "tip": "9:30 PM ET",
+        "tip_sort": 1290,
+        "neutral": false,
+        "big": false,
+        "team": "Pepperdine",
+        "opp": "Prairie View A&M",
+        "site": "home",
+        "kind": "spread",
+        "line": -18.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.3281,
+        "agree": 0,
+        "n": 3
+       }
+      ],
+      "odds": 503,
+      "dec": 6.028,
+      "p": 0.1456,
+      "ev": -0.1223,
+      "fair": 587,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-duquesne-robert-morris",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": true,
+        "big": false,
+        "team": "Duquesne",
+        "opp": "Robert Morris",
+        "site": "away",
+        "kind": "spread",
+        "line": -9.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.4567,
+        "agree": 1,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-michigan-st-maryland",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": false,
+        "big": false,
+        "team": "Michigan St.",
+        "opp": "Maryland",
+        "site": "away",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5104,
+        "q": 0.5104,
+        "blend_p": 0.5187,
+        "agree": 3,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       }
+      ],
+      "odds": 503,
+      "dec": 6.028,
+      "p": 0.1456,
+      "ev": -0.1223,
+      "fair": 587,
+      "priced": true
+     }
+    ]
+   },
+   "1000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-09-csun-fresno-st",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "Fresno St.",
+       "opp": "CSUN",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -138,
+       "priced": true,
+       "p": 0.5576,
+       "q": 0.5576,
+       "blend_p": 0.6316,
+       "agree": 2,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-california-utah",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "California",
+       "opp": "Utah",
+       "site": "away",
+       "kind": "spread",
+       "line": 13.5,
+       "odds": -116,
+       "priced": true,
+       "p": 0.5139,
+       "q": 0.5139,
+       "blend_p": 0.5443,
+       "agree": 1,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-prairie-view-a-m-pepperdine",
+       "tip": "9:30 PM ET",
+       "tip_sort": 1290,
+       "neutral": false,
+       "big": false,
+       "team": "Pepperdine",
+       "opp": "Prairie View A&M",
+       "site": "home",
+       "kind": "spread",
+       "line": -18.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.3281,
+       "agree": 0,
+       "n": 3
+      },
+      {
+       "id": "2026-12-09-utah-st-byu",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "Utah St.",
+       "opp": "BYU",
+       "site": "away",
+       "kind": "spread",
+       "line": 5.5,
+       "odds": -118,
+       "priced": true,
+       "p": 0.5186,
+       "q": 0.5186,
+       "blend_p": 0.6615,
+       "agree": 4,
+       "n": 4
+      }
+     ],
+     "odds": 1009,
+     "dec": 11.092,
+     "p": 0.07603,
+     "ev": -0.1567,
+     "fair": 1215,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-duquesne-robert-morris",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": true,
+        "big": false,
+        "team": "Duquesne",
+        "opp": "Robert Morris",
+        "site": "away",
+        "kind": "spread",
+        "line": -9.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.4567,
+        "agree": 1,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-california-utah",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "California",
+        "opp": "Utah",
+        "site": "away",
+        "kind": "spread",
+        "line": 13.5,
+        "odds": -116,
+        "priced": true,
+        "p": 0.5139,
+        "q": 0.5139,
+        "blend_p": 0.5443,
+        "agree": 1,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-utah-st-byu",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Utah St.",
+        "opp": "BYU",
+        "site": "away",
+        "kind": "spread",
+        "line": 5.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5186,
+        "q": 0.5186,
+        "blend_p": 0.6615,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 1009,
+      "dec": 11.092,
+      "p": 0.07603,
+      "ev": -0.1567,
+      "fair": 1215,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-northeastern-boston-college",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Boston College",
+        "opp": "Northeastern",
+        "site": "home",
+        "kind": "spread",
+        "line": -14.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5174,
+        "q": 0.5174,
+        "blend_p": 0.4528,
+        "agree": 1,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-california-utah",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "California",
+        "opp": "Utah",
+        "site": "away",
+        "kind": "spread",
+        "line": 13.5,
+        "odds": -116,
+        "priced": true,
+        "p": 0.5139,
+        "q": 0.5139,
+        "blend_p": 0.5443,
+        "agree": 1,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-prairie-view-a-m-pepperdine",
+        "tip": "9:30 PM ET",
+        "tip_sort": 1290,
+        "neutral": false,
+        "big": false,
+        "team": "Pepperdine",
+        "opp": "Prairie View A&M",
+        "site": "home",
+        "kind": "spread",
+        "line": -18.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.3281,
+        "agree": 0,
+        "n": 3
+       }
+      ],
+      "odds": 1009,
+      "dec": 11.092,
+      "p": 0.07585,
+      "ev": -0.1587,
+      "fair": 1218,
+      "priced": true
+     }
+    ]
+   },
+   "1500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-09-duquesne-robert-morris",
+       "tip": "8:30 PM ET",
+       "tip_sort": 1230,
+       "neutral": true,
+       "big": false,
+       "team": "Duquesne",
+       "opp": "Robert Morris",
+       "site": "away",
+       "kind": "spread",
+       "line": -9.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.4567,
+       "agree": 1,
+       "n": 3
+      },
+      {
+       "id": "2026-12-09-csun-fresno-st",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "Fresno St.",
+       "opp": "CSUN",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -138,
+       "priced": true,
+       "p": 0.5576,
+       "q": 0.5576,
+       "blend_p": 0.6316,
+       "agree": 2,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-california-utah",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "California",
+       "opp": "Utah",
+       "site": "away",
+       "kind": "spread",
+       "line": 13.5,
+       "odds": -116,
+       "priced": true,
+       "p": 0.5139,
+       "q": 0.5139,
+       "blend_p": 0.5443,
+       "agree": 1,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-prairie-view-a-m-pepperdine",
+       "tip": "9:30 PM ET",
+       "tip_sort": 1290,
+       "neutral": false,
+       "big": false,
+       "team": "Pepperdine",
+       "opp": "Prairie View A&M",
+       "site": "home",
+       "kind": "spread",
+       "line": -18.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.3281,
+       "agree": 0,
+       "n": 3
+      },
+      {
+       "id": "2026-12-09-utah-st-byu",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "BYU",
+       "opp": "Utah St.",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -229,
+       "priced": true,
+       "p": 0.6777,
+       "q": 0.6777,
+       "blend_p": 0.5072,
+       "agree": 2,
+       "n": 4
+      }
+     ],
+     "odds": 1513,
+     "dec": 16.126,
+     "p": 0.05083,
+     "ev": -0.1803,
+     "fair": 1867,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-duquesne-robert-morris",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": true,
+        "big": false,
+        "team": "Duquesne",
+        "opp": "Robert Morris",
+        "site": "away",
+        "kind": "spread",
+        "line": -9.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.4567,
+        "agree": 1,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-michigan-st-maryland",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": false,
+        "big": false,
+        "team": "Maryland",
+        "opp": "Michigan St.",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": 148,
+        "priced": true,
+        "p": 0.3775,
+        "q": 0.3775,
+        "blend_p": 0.3688,
+        "agree": 0,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-california-utah",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "California",
+        "opp": "Utah",
+        "site": "away",
+        "kind": "spread",
+        "line": 13.5,
+        "odds": -116,
+        "priced": true,
+        "p": 0.5139,
+        "q": 0.5139,
+        "blend_p": 0.5443,
+        "agree": 1,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-prairie-view-a-m-pepperdine",
+        "tip": "9:30 PM ET",
+        "tip_sort": 1290,
+        "neutral": false,
+        "big": false,
+        "team": "Pepperdine",
+        "opp": "Prairie View A&M",
+        "site": "home",
+        "kind": "spread",
+        "line": -18.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.3281,
+        "agree": 0,
+        "n": 3
+       }
+      ],
+      "odds": 1514,
+      "dec": 16.141,
+      "p": 0.05078,
+      "ev": -0.1804,
+      "fair": 1869,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-michigan-st-maryland",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": false,
+        "big": false,
+        "team": "Michigan St.",
+        "opp": "Maryland",
+        "site": "away",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5104,
+        "q": 0.5104,
+        "blend_p": 0.5187,
+        "agree": 3,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-california-utah",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "California",
+        "opp": "Utah",
+        "site": "away",
+        "kind": "spread",
+        "line": 13.5,
+        "odds": -116,
+        "priced": true,
+        "p": 0.5139,
+        "q": 0.5139,
+        "blend_p": 0.5443,
+        "agree": 1,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-prairie-view-a-m-pepperdine",
+        "tip": "9:30 PM ET",
+        "tip_sort": 1290,
+        "neutral": false,
+        "big": false,
+        "team": "Pepperdine",
+        "opp": "Prairie View A&M",
+        "site": "home",
+        "kind": "spread",
+        "line": -18.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.3281,
+        "agree": 0,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-utah-st-byu",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "BYU",
+        "opp": "Utah St.",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -229,
+        "priced": true,
+        "p": 0.6777,
+        "q": 0.6777,
+        "blend_p": 0.5072,
+        "agree": 2,
+        "n": 4
+       }
+      ],
+      "odds": 1513,
+      "dec": 16.126,
+      "p": 0.05071,
+      "ev": -0.1823,
+      "fair": 1872,
+      "priced": true
+     }
+    ]
+   },
+   "2000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-09-duquesne-robert-morris",
+       "tip": "8:30 PM ET",
+       "tip_sort": 1230,
+       "neutral": true,
+       "big": false,
+       "team": "Duquesne",
+       "opp": "Robert Morris",
+       "site": "away",
+       "kind": "spread",
+       "line": -9.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.4567,
+       "agree": 1,
+       "n": 3
+      },
+      {
+       "id": "2026-12-09-csun-fresno-st",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "Fresno St.",
+       "opp": "CSUN",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -138,
+       "priced": true,
+       "p": 0.5576,
+       "q": 0.5576,
+       "blend_p": 0.6316,
+       "agree": 2,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-california-utah",
+       "tip": "9 PM ET",
+       "tip_sort": 1260,
+       "neutral": false,
+       "big": false,
+       "team": "California",
+       "opp": "Utah",
+       "site": "away",
+       "kind": "spread",
+       "line": 13.5,
+       "odds": -116,
+       "priced": true,
+       "p": 0.5139,
+       "q": 0.5139,
+       "blend_p": 0.5443,
+       "agree": 1,
+       "n": 2
+      },
+      {
+       "id": "2026-12-09-prairie-view-a-m-pepperdine",
+       "tip": "9:30 PM ET",
+       "tip_sort": 1290,
+       "neutral": false,
+       "big": false,
+       "team": "Pepperdine",
+       "opp": "Prairie View A&M",
+       "site": "home",
+       "kind": "spread",
+       "line": -18.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.3281,
+       "agree": 0,
+       "n": 3
+      },
+      {
+       "id": "2026-12-09-loyola-marymount-nevada",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "Loyola Marymount",
+       "opp": "Nevada",
+       "site": "away",
+       "kind": "spread",
+       "line": 13.5,
+       "odds": -113,
+       "priced": true,
+       "p": 0.507,
+       "q": 0.507,
+       "blend_p": 0.4542,
+       "agree": 2,
+       "n": 3
+      }
+     ],
+     "odds": 2016,
+     "dec": 21.158,
+     "p": 0.03803,
+     "ev": -0.1955,
+     "fair": 2530,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-duquesne-robert-morris",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": true,
+        "big": false,
+        "team": "Duquesne",
+        "opp": "Robert Morris",
+        "site": "away",
+        "kind": "spread",
+        "line": -9.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.4567,
+        "agree": 1,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-prairie-view-a-m-pepperdine",
+        "tip": "9:30 PM ET",
+        "tip_sort": 1290,
+        "neutral": false,
+        "big": false,
+        "team": "Pepperdine",
+        "opp": "Prairie View A&M",
+        "site": "home",
+        "kind": "spread",
+        "line": -18.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.3281,
+        "agree": 0,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-utah-st-byu",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Utah St.",
+        "opp": "BYU",
+        "site": "away",
+        "kind": "spread",
+        "line": 5.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5186,
+        "q": 0.5186,
+        "blend_p": 0.6615,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-new-mexico-st-saint-mary-s",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Saint Mary's",
+        "opp": "New Mexico St.",
+        "site": "home",
+        "kind": "spread",
+        "line": -17.5,
+        "odds": -111,
+        "priced": true,
+        "p": 0.5023,
+        "q": 0.5023,
+        "blend_p": 0.5257,
+        "agree": 3,
+        "n": 4
+       }
+      ],
+      "odds": 2017,
+      "dec": 21.17,
+      "p": 0.03802,
+      "ev": -0.1952,
+      "fair": 2530,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-09-michigan-st-maryland",
+        "tip": "8:30 PM ET",
+        "tip_sort": 1230,
+        "neutral": false,
+        "big": false,
+        "team": "Michigan St.",
+        "opp": "Maryland",
+        "site": "away",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5104,
+        "q": 0.5104,
+        "blend_p": 0.5187,
+        "agree": 3,
+        "n": 4
+       },
+       {
+        "id": "2026-12-09-csun-fresno-st",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "Fresno St.",
+        "opp": "CSUN",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -138,
+        "priced": true,
+        "p": 0.5576,
+        "q": 0.5576,
+        "blend_p": 0.6316,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-california-utah",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "California",
+        "opp": "Utah",
+        "site": "away",
+        "kind": "spread",
+        "line": 13.5,
+        "odds": -116,
+        "priced": true,
+        "p": 0.5139,
+        "q": 0.5139,
+        "blend_p": 0.5443,
+        "agree": 1,
+        "n": 2
+       },
+       {
+        "id": "2026-12-09-prairie-view-a-m-pepperdine",
+        "tip": "9:30 PM ET",
+        "tip_sort": 1290,
+        "neutral": false,
+        "big": false,
+        "team": "Pepperdine",
+        "opp": "Prairie View A&M",
+        "site": "home",
+        "kind": "spread",
+        "line": -18.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.3281,
+        "agree": 0,
+        "n": 3
+       },
+       {
+        "id": "2026-12-09-loyola-marymount-nevada",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Loyola Marymount",
+        "opp": "Nevada",
+        "site": "away",
+        "kind": "spread",
+        "line": 13.5,
+        "odds": -113,
+        "priced": true,
+        "p": 0.507,
+        "q": 0.507,
+        "blend_p": 0.4542,
+        "agree": 2,
+        "n": 3
+       }
+      ],
+      "odds": 2016,
+      "dec": 21.158,
+      "p": 0.03794,
+      "ev": -0.1973,
+      "fair": 2536,
+      "priced": true
+     }
+    ]
+   }
+  },
+  "menu": [
+   {
+    "id": "2026-12-09-incarnate-word-gonzaga",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Gonzaga",
+    "opp": "Incarnate Word",
+    "site": "home",
+    "kind": "spread",
+    "line": -35.5,
+    "odds": -114,
+    "priced": true,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.3665,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-incarnate-word-gonzaga",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Incarnate Word",
+    "opp": "Gonzaga",
+    "site": "away",
+    "kind": "spread",
+    "line": 35.5,
+    "odds": -106,
+    "priced": true,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.6335,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-new-mexico-st-saint-mary-s",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Saint Mary's",
+    "opp": "New Mexico St.",
+    "site": "home",
+    "kind": "spread",
+    "line": -17.5,
+    "odds": -111,
+    "priced": true,
+    "p": 0.5023,
+    "q": 0.5023,
+    "blend_p": 0.5257,
+    "agree": 3,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-new-mexico-st-saint-mary-s",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Saint Mary's",
+    "opp": "New Mexico St.",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -2100,
+    "priced": true,
+    "p": 0.9481,
+    "q": 0.9481,
+    "blend_p": 0.9348,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-new-mexico-st-saint-mary-s",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "New Mexico St.",
+    "opp": "Saint Mary's",
+    "site": "away",
+    "kind": "spread",
+    "line": 17.5,
+    "odds": -109,
+    "priced": true,
+    "p": 0.4977,
+    "q": 0.4977,
+    "blend_p": 0.4743,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-new-mexico-st-saint-mary-s",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "New Mexico St.",
+    "opp": "Saint Mary's",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 1220,
+    "priced": true,
+    "p": 0.0519,
+    "q": 0.0519,
+    "blend_p": 0.0652,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-loyola-marymount-nevada",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Nevada",
+    "opp": "Loyola Marymount",
+    "site": "home",
+    "kind": "spread",
+    "line": -13.5,
+    "odds": -107,
+    "priced": true,
+    "p": 0.493,
+    "q": 0.493,
+    "blend_p": 0.5458,
+    "agree": 1,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-loyola-marymount-nevada",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Nevada",
+    "opp": "Loyola Marymount",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -950,
+    "priced": true,
+    "p": 0.8953,
+    "q": 0.8953,
+    "blend_p": 0.8839,
+    "agree": 3,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-loyola-marymount-nevada",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Loyola Marymount",
+    "opp": "Nevada",
+    "site": "away",
+    "kind": "spread",
+    "line": 13.5,
+    "odds": -113,
+    "priced": true,
+    "p": 0.507,
+    "q": 0.507,
+    "blend_p": 0.4542,
+    "agree": 2,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-loyola-marymount-nevada",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Loyola Marymount",
+    "opp": "Nevada",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 670,
+    "priced": true,
+    "p": 0.1047,
+    "q": 0.1047,
+    "blend_p": 0.1161,
+    "agree": 0,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-northeastern-boston-college",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Boston College",
+    "opp": "Northeastern",
+    "site": "home",
+    "kind": "spread",
+    "line": -14.5,
+    "odds": -118,
+    "priced": true,
+    "p": 0.5174,
+    "q": 0.5174,
+    "blend_p": 0.4528,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-northeastern-boston-college",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Boston College",
+    "opp": "Northeastern",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -1420,
+    "priced": true,
+    "p": 0.9266,
+    "q": 0.9266,
+    "blend_p": 0.859,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-northeastern-boston-college",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Northeastern",
+    "opp": "Boston College",
+    "site": "away",
+    "kind": "spread",
+    "line": 14.5,
+    "odds": -103,
+    "priced": true,
+    "p": 0.4826,
+    "q": 0.4826,
+    "blend_p": 0.5472,
+    "agree": 3,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-northeastern-boston-college",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Northeastern",
+    "opp": "Boston College",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 930,
+    "priced": true,
+    "p": 0.0734,
+    "q": 0.0734,
+    "blend_p": 0.141,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-prairie-view-a-m-pepperdine",
+    "tip_sort": 1290,
+    "big": false,
+    "team": "Pepperdine",
+    "opp": "Prairie View A&M",
+    "site": "home",
+    "kind": "spread",
+    "line": -18.5,
+    "odds": -115,
+    "priced": true,
+    "p": 0.5116,
+    "q": 0.5116,
+    "blend_p": 0.3281,
+    "agree": 0,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-prairie-view-a-m-pepperdine",
+    "tip_sort": 1290,
+    "big": false,
+    "team": "Pepperdine",
+    "opp": "Prairie View A&M",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -2200,
+    "priced": true,
+    "p": 0.9504,
+    "q": 0.9504,
+    "blend_p": 0.8579,
+    "agree": 3,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-prairie-view-a-m-pepperdine",
+    "tip_sort": 1290,
+    "big": false,
+    "team": "Prairie View A&M",
+    "opp": "Pepperdine",
+    "site": "away",
+    "kind": "spread",
+    "line": 18.5,
+    "odds": -105,
+    "priced": true,
+    "p": 0.4884,
+    "q": 0.4884,
+    "blend_p": 0.6719,
+    "agree": 3,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-prairie-view-a-m-pepperdine",
+    "tip_sort": 1290,
+    "big": false,
+    "team": "Prairie View A&M",
+    "opp": "Pepperdine",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 1280,
+    "priced": true,
+    "p": 0.0496,
+    "q": 0.0496,
+    "blend_p": 0.1421,
+    "agree": 0,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-california-utah",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Utah",
+    "opp": "California",
+    "site": "home",
+    "kind": "spread",
+    "line": -13.5,
+    "odds": -104,
+    "priced": true,
+    "p": 0.4861,
+    "q": 0.4861,
+    "blend_p": 0.4557,
+    "agree": 1,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-california-utah",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Utah",
+    "opp": "California",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -990,
+    "priced": true,
+    "p": 0.8992,
+    "q": 0.8992,
+    "blend_p": 0.8401,
+    "agree": 2,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-california-utah",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "California",
+    "opp": "Utah",
+    "site": "away",
+    "kind": "spread",
+    "line": 13.5,
+    "odds": -116,
+    "priced": true,
+    "p": 0.5139,
+    "q": 0.5139,
+    "blend_p": 0.5443,
+    "agree": 1,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-california-utah",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "California",
+    "opp": "Utah",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 700,
+    "priced": true,
+    "p": 0.1008,
+    "q": 0.1008,
+    "blend_p": 0.1599,
+    "agree": 0,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-duquesne-robert-morris",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Robert Morris",
+    "opp": "Duquesne",
+    "site": "home",
+    "kind": "spread",
+    "line": 9.5,
+    "odds": -105,
+    "priced": true,
+    "p": 0.4884,
+    "q": 0.4884,
+    "blend_p": 0.5433,
+    "agree": 2,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-duquesne-robert-morris",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Robert Morris",
+    "opp": "Duquesne",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": 427,
+    "priced": true,
+    "p": 0.1641,
+    "q": 0.1641,
+    "blend_p": 0.2539,
+    "agree": 0,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-duquesne-robert-morris",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Duquesne",
+    "opp": "Robert Morris",
+    "site": "away",
+    "kind": "spread",
+    "line": -9.5,
+    "odds": -115,
+    "priced": true,
+    "p": 0.5116,
+    "q": 0.5116,
+    "blend_p": 0.4567,
+    "agree": 1,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-duquesne-robert-morris",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Duquesne",
+    "opp": "Robert Morris",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -558,
+    "priced": true,
+    "p": 0.8359,
+    "q": 0.8359,
+    "blend_p": 0.7461,
+    "agree": 3,
+    "n": 3
+   },
+   {
+    "id": "2026-12-09-csun-fresno-st",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Fresno St.",
+    "opp": "CSUN",
+    "site": "home",
+    "kind": "spread",
+    "line": -2.5,
+    "odds": -107,
+    "priced": true,
+    "p": 0.493,
+    "q": 0.493,
+    "blend_p": 0.5528,
+    "agree": 1,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-csun-fresno-st",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "Fresno St.",
+    "opp": "CSUN",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -138,
+    "priced": true,
+    "p": 0.5576,
+    "q": 0.5576,
+    "blend_p": 0.6316,
+    "agree": 2,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-csun-fresno-st",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "CSUN",
+    "opp": "Fresno St.",
+    "site": "away",
+    "kind": "spread",
+    "line": 2.5,
+    "odds": -113,
+    "priced": true,
+    "p": 0.507,
+    "q": 0.507,
+    "blend_p": 0.4472,
+    "agree": 1,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-csun-fresno-st",
+    "tip_sort": 1260,
+    "big": false,
+    "team": "CSUN",
+    "opp": "Fresno St.",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 114,
+    "priced": true,
+    "p": 0.4424,
+    "q": 0.4424,
+    "blend_p": 0.3684,
+    "agree": 0,
+    "n": 2
+   },
+   {
+    "id": "2026-12-09-michigan-st-maryland",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Maryland",
+    "opp": "Michigan St.",
+    "site": "home",
+    "kind": "spread",
+    "line": 3.5,
+    "odds": -106,
+    "priced": true,
+    "p": 0.4896,
+    "q": 0.4896,
+    "blend_p": 0.4813,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-michigan-st-maryland",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Maryland",
+    "opp": "Michigan St.",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": 148,
+    "priced": true,
+    "p": 0.3775,
+    "q": 0.3775,
+    "blend_p": 0.3688,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-michigan-st-maryland",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Michigan St.",
+    "opp": "Maryland",
+    "site": "away",
+    "kind": "spread",
+    "line": -3.5,
+    "odds": -115,
+    "priced": true,
+    "p": 0.5104,
+    "q": 0.5104,
+    "blend_p": 0.5187,
+    "agree": 3,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-michigan-st-maryland",
+    "tip_sort": 1230,
+    "big": false,
+    "team": "Michigan St.",
+    "opp": "Maryland",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -180,
+    "priced": true,
+    "p": 0.6225,
+    "q": 0.6225,
+    "blend_p": 0.6312,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-utah-st-byu",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "BYU",
+    "opp": "Utah St.",
+    "site": "home",
+    "kind": "spread",
+    "line": -5.5,
+    "odds": -102,
+    "priced": true,
+    "p": 0.4814,
+    "q": 0.4814,
+    "blend_p": 0.3385,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-utah-st-byu",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "BYU",
+    "opp": "Utah St.",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -229,
+    "priced": true,
+    "p": 0.6777,
+    "q": 0.6777,
+    "blend_p": 0.5072,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-utah-st-byu",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Utah St.",
+    "opp": "BYU",
+    "site": "away",
+    "kind": "spread",
+    "line": 5.5,
+    "odds": -118,
+    "priced": true,
+    "p": 0.5186,
+    "q": 0.5186,
+    "blend_p": 0.6615,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-09-utah-st-byu",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Utah St.",
+    "opp": "BYU",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 187,
+    "priced": true,
+    "p": 0.3223,
+    "q": 0.3223,
+    "blend_p": 0.4928,
+    "agree": 2,
+    "n": 4
+   }
+  ]
+ },
+ "unmatched": [
+  "Apprentice School Builders",
+  "Arkansas Baptist Buffaloes",
+  "Barry Buccaneers",
+  "Bethesda Flames",
+  "Bryant & Stratton-Syracuse Bobcats",
+  "Cheyney (PA) Wolves",
+  "Cornerstone CORNERSTNE",
+  "Dillard Blue Devils",
+  "Hardin Simmons Cowboys",
+  "Hawaiʻi Hilo Vulcans",
+  "Jarvis Christian Bulldogs",
+  "Oakwood Ambassadors",
+  "Rhode Island College Anchormen",
+  "Voorhees Tigers",
+  "Western Oregon Wolves",
+  "Wheaton (MA) WHEATON (MA)"
+ ]
+}

@@ -2,6 +2,7 @@
  "date": "2026-12-08",
  "generated_at": "2026-12-08T23:54:00-05:00",
  "notes": [
+  "GRADED: 33-10 picking winners (77%), average margin miss 8.5. Hammer Mercer +19.5: loss.",
   "43 D1 games on the board (43 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "13 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -2301,7 +2302,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 24, 6.8 better our number",
+    "tags": [],
+    "score": [
+     63,
+     87
+    ],
+    "model_err": 6.82,
+    "src_err": {
+     "market": 4.5,
+     "hasla": 6.16,
+     "espn": 7.8,
+     "dratings": 7.0,
+     "massey": 6.5
+    },
+    "src_tot_err": {
+     "hasla": 0.5,
+     "dratings": 2.2,
+     "massey": 3.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.8
+   }
   },
   {
    "id": "2026-12-08-fairfield-providence",
@@ -2615,7 +2639,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±5%)",
-   "result": null,
+   "result": {
+    "label": "Won by 25, 10.2 better our number",
+    "tags": [],
+    "score": [
+     63,
+     88
+    ],
+    "model_err": 10.24,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 8.8,
+     "espn": 9.04,
+     "dratings": 8.7,
+     "massey": 9.5,
+     "cbbd": 15.17
+    },
+    "src_tot_err": {
+     "hasla": 3.1,
+     "dratings": 2.9,
+     "massey": 3.5
+    },
+    "won": true,
+    "hammer": "loss",
+    "total_err": 1.4
+   },
    "hammer": {
     "id": "2026-12-08-mercer-arizona-st",
     "team": "Mercer",
@@ -4751,7 +4799,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 9, 2.2 better our number",
+    "tags": [],
+    "score": [
+     71,
+     80
+    ],
+    "model_err": 2.23,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 3.86,
+     "espn": 2.47,
+     "dratings": 0.4,
+     "massey": 2.5,
+     "cbbd": 3.28
+    },
+    "src_tot_err": {
+     "hasla": 2.2,
+     "dratings": 3.2,
+     "massey": 1.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.1
+   }
   },
   {
    "id": "2026-12-08-loyola-md-manhattan",
@@ -7107,7 +7179,7 @@
   "agree": 5,
   "n": 5
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
