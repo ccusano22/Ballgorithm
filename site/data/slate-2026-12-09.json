@@ -2,6 +2,7 @@
  "date": "2026-12-09",
  "generated_at": "2026-12-09T20:07:43-05:00",
  "notes": [
+  "GRADED: 8-2 picking winners (80%), average margin miss 9.5. Hammer Prairie View A&M +18.5: win.",
   "10 D1 games on the board. Coverage: Torvik 0, Haslametrics 7, ESPN 10, DRatings 0, Massey 7, CBBD 9, DraftKings lines 10.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "16 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -145,7 +146,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 33, 2.0 better our number",
+    "tags": [],
+    "score": [
+     55,
+     88
+    ],
+    "model_err": 1.99,
+    "src_err": {
+     "market": 2.5,
+     "hasla": 4.36,
+     "espn": 6.29,
+     "massey": 2.5,
+     "cbbd": 7.61
+    },
+    "src_tot_err": {
+     "hasla": 5.6,
+     "massey": 10.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 7.9
+   }
   },
   {
    "id": "2026-12-09-new-mexico-st-saint-mary-s",
@@ -287,7 +310,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 4, 14.3 short of our number",
+    "tags": [],
+    "score": [
+     73,
+     77
+    ],
+    "model_err": 14.28,
+    "src_err": {
+     "market": 13.5,
+     "hasla": 14.99,
+     "espn": 14.24,
+     "massey": 14.5,
+     "cbbd": 13.19
+    },
+    "src_tot_err": {
+     "hasla": 0.2,
+     "massey": 5.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.5
+   }
   },
   {
    "id": "2026-12-09-loyola-marymount-nevada",
@@ -426,7 +471,27 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±5%)",
-   "result": null
+   "result": {
+    "label": "Won by 10, 4.9 short of our number",
+    "tags": [],
+    "score": [
+     68,
+     78
+    ],
+    "model_err": 4.94,
+    "src_err": {
+     "market": 3.5,
+     "hasla": 9.36,
+     "espn": 2.6,
+     "cbbd": 2.26
+    },
+    "src_tot_err": {
+     "hasla": 0.4
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.4
+   }
   },
   {
    "id": "2026-12-09-northeastern-boston-college",
@@ -568,7 +633,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 22, 8.9 better our number",
+    "tags": [],
+    "score": [
+     58,
+     80
+    ],
+    "model_err": 8.94,
+    "src_err": {
+     "market": 7.5,
+     "hasla": 10.04,
+     "espn": 7.2,
+     "massey": 8.5,
+     "cbbd": 10.52
+    },
+    "src_tot_err": {
+     "hasla": 6.1,
+     "massey": 9.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 7.8
+   }
   },
   {
    "id": "2026-12-09-prairie-view-a-m-pepperdine",
@@ -707,7 +794,27 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±3%)",
-   "result": null,
+   "result": {
+    "label": "Won by 7, 6.1 short of our number",
+    "tags": [],
+    "score": [
+     68,
+     75
+    ],
+    "model_err": 6.07,
+    "src_err": {
+     "market": 11.5,
+     "espn": 8.51,
+     "massey": 5.5,
+     "cbbd": 4.23
+    },
+    "src_tot_err": {
+     "massey": 9.5
+    },
+    "won": true,
+    "hammer": "win",
+    "total_err": 9.5
+   },
    "hammer": {
     "id": "2026-12-09-prairie-view-a-m-pepperdine",
     "team": "Prairie View A&M",
@@ -853,7 +960,24 @@
    },
    "tier": "Mid",
    "tier_reason": "only 2 of 6 sources have a number; they agree within 3.7 pts",
-   "result": null
+   "result": {
+    "label": "Lost by 3",
+    "tags": [],
+    "score": [
+     80,
+     77
+    ],
+    "model_err": 15.14,
+    "src_err": {
+     "market": 16.5,
+     "espn": 16.96,
+     "cbbd": 13.29
+    },
+    "src_tot_err": {},
+    "won": false,
+    "hammer": null,
+    "total_err": null
+   }
   },
   {
    "id": "2026-12-09-duquesne-robert-morris",
@@ -992,7 +1116,27 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 23, 14.8 better our number",
+    "tags": [],
+    "score": [
+     66,
+     43
+    ],
+    "model_err": 14.84,
+    "src_err": {
+     "market": 13.5,
+     "hasla": 12.61,
+     "espn": 18.33,
+     "cbbd": 13.77
+    },
+    "src_tot_err": {
+     "hasla": 26.7
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 26.7
+   }
   },
   {
    "id": "2026-12-09-csun-fresno-st",
@@ -1129,7 +1273,26 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±7%)",
-   "result": null
+   "result": {
+    "label": "Won by 14, 9.9 better our number",
+    "tags": [],
+    "score": [
+     75,
+     89
+    ],
+    "model_err": 9.87,
+    "src_err": {
+     "market": 11.5,
+     "espn": 12.16,
+     "massey": 7.5
+    },
+    "src_tot_err": {
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.5
+   }
   },
   {
    "id": "2026-12-09-michigan-st-maryland",
@@ -1271,7 +1434,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 10, 5.9 better our number",
+    "tags": [],
+    "score": [
+     76,
+     66
+    ],
+    "model_err": 5.93,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 6.35,
+     "espn": 5.18,
+     "massey": 4.5,
+     "cbbd": 7.98
+    },
+    "src_tot_err": {
+     "hasla": 5.6,
+     "massey": 4.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 5.1
+   }
   },
   {
    "id": "2026-12-09-utah-st-byu",
@@ -1413,7 +1598,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±12%)",
-   "result": null
+   "result": {
+    "label": "Lost by 13",
+    "tags": [],
+    "score": [
+     95,
+     82
+    ],
+    "model_err": 13.23,
+    "src_err": {
+     "market": 18.5,
+     "hasla": 9.6,
+     "espn": 17.94,
+     "massey": 16.5,
+     "cbbd": 9.82
+    },
+    "src_tot_err": {
+     "hasla": 12.1,
+     "massey": 17.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 14.9
+   }
   }
  ],
  "waiting": [],
@@ -1428,7 +1635,7 @@
   "agree": 3,
   "n": 3
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
