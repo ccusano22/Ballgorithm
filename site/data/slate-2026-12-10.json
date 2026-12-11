@@ -2,6 +2,7 @@
  "date": "2026-12-10",
  "generated_at": "2026-12-10T22:51:53-05:00",
  "notes": [
+  "GRADED: 12-3 picking winners (80%), average margin miss 9.3. Hammer Delaware +2.5: win.",
   "15 D1 games on the board (15 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "4 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -1405,7 +1406,27 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±9%)",
-   "result": null
+   "result": {
+    "label": "Won by 30, 28.2 better our number",
+    "tags": [],
+    "score": [
+     81,
+     51
+    ],
+    "model_err": 28.22,
+    "src_err": {
+     "market": 28.5,
+     "espn": 31.09,
+     "dratings": 24.9,
+     "cbbd": 29.65
+    },
+    "src_tot_err": {
+     "dratings": 31.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 31.5
+   }
   },
   {
    "id": "2026-12-10-mount-st-mary-s-coppin-st",
@@ -1862,7 +1883,27 @@
    },
    "tier": "Weak",
    "tier_reason": "sources split on the winner's chances (±18%)",
-   "result": null
+   "result": {
+    "label": "Won by 15, 1.6 better our number",
+    "tags": [],
+    "score": [
+     62,
+     77
+    ],
+    "model_err": 1.58,
+    "src_err": {
+     "market": 5.5,
+     "espn": 2.15,
+     "dratings": 4.5,
+     "cbbd": 13.57
+    },
+    "src_tot_err": {
+     "dratings": 4.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.5
+   }
   },
   {
    "id": "2026-12-10-unc-asheville-st-thomas",
@@ -2352,7 +2393,7 @@
   "agree": 3,
   "n": 3
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
