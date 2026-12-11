@@ -1,9 +1,9 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T03:55:43-05:00",
+ "generated_at": "2026-12-10T22:51:53-05:00",
  "notes": [
-  "15 D1 games on the board. Coverage: Torvik 0, Haslametrics 0, ESPN 15, DRatings 14, Massey 0, CBBD 12, DraftKings lines 15.",
-  "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
+  "15 D1 games on the board (15 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
+  "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "4 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
  ],
  "games": [
@@ -142,7 +142,26 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 17, 3.1 better our number",
+    "tags": [],
+    "score": [
+     60,
+     77
+    ],
+    "model_err": 3.13,
+    "src_err": {
+     "market": 4.5,
+     "espn": 2.27,
+     "dratings": 4.0
+    },
+    "src_tot_err": {
+     "dratings": 0.2
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.2
+   }
   },
   {
    "id": "2026-12-10-nicholls-rice",
@@ -279,7 +298,27 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±3%)",
-   "result": null
+   "result": {
+    "label": "Won by 29, 17.2 better our number",
+    "tags": [],
+    "score": [
+     59,
+     88
+    ],
+    "model_err": 17.25,
+    "src_err": {
+     "market": 17.5,
+     "espn": 17.69,
+     "dratings": 18.9,
+     "cbbd": 14.77
+    },
+    "src_tot_err": {
+     "dratings": 1.3
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.3
+   }
   },
   {
    "id": "2026-12-10-southern-miss-mcneese",
@@ -416,7 +455,27 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 15, 4.2 better our number",
+    "tags": [],
+    "score": [
+     68,
+     83
+    ],
+    "model_err": 4.25,
+    "src_err": {
+     "market": 3.5,
+     "espn": 3.79,
+     "dratings": 4.0,
+     "cbbd": 5.16
+    },
+    "src_tot_err": {
+     "dratings": 8.0
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 8.0
+   }
   },
   {
    "id": "2026-12-10-maryland-eastern-shore-virginia-tech",
@@ -549,7 +608,24 @@
    },
    "tier": "Mid",
    "tier_reason": "only 2 of 6 sources have a number; they agree within 7.3 pts",
-   "result": null
+   "result": {
+    "label": "Won by 32, 7.0 better our number",
+    "tags": [],
+    "score": [
+     51,
+     83
+    ],
+    "model_err": 7.01,
+    "src_err": {
+     "market": 4.5,
+     "espn": 4.14,
+     "cbbd": 11.41
+    },
+    "src_tot_err": {},
+    "won": true,
+    "hammer": null,
+    "total_err": null
+   }
   },
   {
    "id": "2026-12-10-air-force-austin-peay",
@@ -688,7 +764,27 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 8, 2.1 better our number",
+    "tags": [],
+    "score": [
+     68,
+     76
+    ],
+    "model_err": 2.07,
+    "src_err": {
+     "market": 0.5,
+     "espn": 0.52,
+     "dratings": 3.4,
+     "cbbd": 2.25
+    },
+    "src_tot_err": {
+     "dratings": 15.0
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 15.0
+   }
   },
   {
    "id": "2026-12-10-vermont-merrimack",
@@ -825,7 +921,26 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 10",
+    "tags": [],
+    "score": [
+     84,
+     74
+    ],
+    "model_err": 15.8,
+    "src_err": {
+     "market": 14.5,
+     "espn": 16.01,
+     "dratings": 15.6
+    },
+    "src_tot_err": {
+     "dratings": 29.6
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 29.6
+   }
   },
   {
    "id": "2026-12-10-william-mary-delaware",
@@ -964,7 +1079,27 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±9%)",
-   "result": null,
+   "result": {
+    "label": "Won by 15, 11.6 better our number",
+    "tags": [],
+    "score": [
+     69,
+     84
+    ],
+    "model_err": 11.62,
+    "src_err": {
+     "market": 17.5,
+     "espn": 7.97,
+     "dratings": 14.6,
+     "cbbd": 12.36
+    },
+    "src_tot_err": {
+     "dratings": 4.2
+    },
+    "won": true,
+    "hammer": "win",
+    "total_err": 4.2
+   },
    "hammer": {
     "id": "2026-12-10-william-mary-delaware",
     "team": "Delaware",
@@ -1112,7 +1247,26 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 10, 8.0 better our number",
+    "tags": [],
+    "score": [
+     71,
+     61
+    ],
+    "model_err": 7.98,
+    "src_err": {
+     "market": 8.5,
+     "espn": 9.5,
+     "dratings": 6.6
+    },
+    "src_tot_err": {
+     "dratings": 12.6
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 12.6
+   }
   },
   {
    "id": "2026-12-10-cal-st-fullerton-idaho-st",
@@ -1390,7 +1544,27 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±12%)",
-   "result": null
+   "result": {
+    "label": "Won by 3, 1.9 better our number",
+    "tags": [],
+    "score": [
+     60,
+     63
+    ],
+    "model_err": 1.86,
+    "src_err": {
+     "market": 4.5,
+     "espn": 0.89,
+     "dratings": 6.5,
+     "cbbd": 1.49
+    },
+    "src_tot_err": {
+     "dratings": 15.1
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 15.1
+   }
   },
   {
    "id": "2026-12-10-iowa-st-iowa",
@@ -1529,7 +1703,27 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±12%)",
-   "result": null
+   "result": {
+    "label": "Lost by 12",
+    "tags": [],
+    "score": [
+     73,
+     61
+    ],
+    "model_err": 12.36,
+    "src_err": {
+     "market": 10.5,
+     "espn": 12.31,
+     "dratings": 8.3,
+     "cbbd": 17.02
+    },
+    "src_tot_err": {
+     "dratings": 8.1
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 8.1
+   }
   },
   {
    "id": "2026-12-10-southeastern-louisiana-california",
@@ -1805,7 +1999,27 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Won by 7, 4.3 short of our number",
+    "tags": [],
+    "score": [
+     75,
+     82
+    ],
+    "model_err": 4.26,
+    "src_err": {
+     "market": 4.5,
+     "espn": 3.89,
+     "dratings": 6.3,
+     "cbbd": 1.73
+    },
+    "src_tot_err": {
+     "dratings": 0.1
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.1
+   }
   },
   {
    "id": "2026-12-10-long-beach-st-illinois-st",
@@ -1944,7 +2158,27 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Won by 24, 12.9 better our number",
+    "tags": [],
+    "score": [
+     54,
+     78
+    ],
+    "model_err": 12.89,
+    "src_err": {
+     "market": 9.5,
+     "espn": 10.1,
+     "dratings": 13.5,
+     "cbbd": 15.21
+    },
+    "src_tot_err": {
+     "dratings": 15.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 15.5
+   }
   },
   {
    "id": "2026-12-10-lamar-portland",
@@ -2083,7 +2317,27 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Lost by 9",
+    "tags": [],
+    "score": [
+     79,
+     88
+    ],
+    "model_err": 9.75,
+    "src_err": {
+     "market": 7.5,
+     "espn": 8.53,
+     "dratings": 7.5,
+     "cbbd": 13.9
+    },
+    "src_tot_err": {
+     "dratings": 15.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 15.5
+   }
   }
  ],
  "waiting": [],
@@ -2110,8 +2364,8 @@
    "mae_ours": 9.68,
    "mae_dk": 9.37
   },
-  "legs": 46,
-  "games": 13,
+  "legs": 0,
+  "games": 0,
   "targets": {
    "500": {
     "pick": {
@@ -3105,892 +3359,7 @@
     ]
    }
   },
-  "menu": [
-   {
-    "id": "2026-12-10-bryant-fordham",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Fordham",
-    "opp": "Bryant",
-    "site": "home",
-    "kind": "spread",
-    "line": -12.5,
-    "odds": -112,
-    "priced": true,
-    "p": 0.5058,
-    "q": 0.5058,
-    "blend_p": 0.5451,
-    "agree": 2,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-bryant-fordham",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Fordham",
-    "opp": "Bryant",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -960,
-    "priced": true,
-    "p": 0.8964,
-    "q": 0.8964,
-    "blend_p": 0.8744,
-    "agree": 2,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-bryant-fordham",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Bryant",
-    "opp": "Fordham",
-    "site": "away",
-    "kind": "spread",
-    "line": 12.5,
-    "odds": -107,
-    "priced": true,
-    "p": 0.4942,
-    "q": 0.4942,
-    "blend_p": 0.4549,
-    "agree": 0,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-bryant-fordham",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Bryant",
-    "opp": "Fordham",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 680,
-    "priced": true,
-    "p": 0.1036,
-    "q": 0.1036,
-    "blend_p": 0.1256,
-    "agree": 0,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-nicholls-rice",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Rice",
-    "opp": "Nicholls",
-    "site": "home",
-    "kind": "spread",
-    "line": -11.5,
-    "odds": -108,
-    "priced": true,
-    "p": 0.4954,
-    "q": 0.4954,
-    "blend_p": 0.5082,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-nicholls-rice",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Nicholls",
-    "opp": "Rice",
-    "site": "away",
-    "kind": "spread",
-    "line": 11.5,
-    "odds": -112,
-    "priced": true,
-    "p": 0.5046,
-    "q": 0.5046,
-    "blend_p": 0.4918,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-southern-miss-mcneese",
-    "tip_sort": 1170,
-    "big": false,
-    "team": "McNeese",
-    "opp": "Southern Miss",
-    "site": "home",
-    "kind": "spread",
-    "line": -11.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5,
-    "q": 0.5,
-    "blend_p": 0.4752,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-southern-miss-mcneese",
-    "tip_sort": 1170,
-    "big": false,
-    "team": "Southern Miss",
-    "opp": "McNeese",
-    "site": "away",
-    "kind": "spread",
-    "line": 11.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5,
-    "q": 0.5,
-    "blend_p": 0.5248,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-maryland-eastern-shore-virginia-tech",
-    "tip_sort": 1140,
-    "big": true,
-    "team": "Virginia Tech",
-    "opp": "Maryland Eastern Shore",
-    "site": "home",
-    "kind": "spread",
-    "line": -36.5,
-    "odds": -108,
-    "priced": true,
-    "p": 0.4965,
-    "q": 0.4965,
-    "blend_p": 0.1805,
-    "agree": 0,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-maryland-eastern-shore-virginia-tech",
-    "tip_sort": 1140,
-    "big": true,
-    "team": "Maryland Eastern Shore",
-    "opp": "Virginia Tech",
-    "site": "away",
-    "kind": "spread",
-    "line": 36.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5035,
-    "q": 0.5035,
-    "blend_p": 0.8195,
-    "agree": 2,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-air-force-austin-peay",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Austin Peay",
-    "opp": "Air Force",
-    "site": "home",
-    "kind": "spread",
-    "line": -7.5,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4977,
-    "q": 0.4977,
-    "blend_p": 0.4485,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-air-force-austin-peay",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Austin Peay",
-    "opp": "Air Force",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -308,
-    "priced": true,
-    "p": 0.7388,
-    "q": 0.7388,
-    "blend_p": 0.6878,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-air-force-austin-peay",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Air Force",
-    "opp": "Austin Peay",
-    "site": "away",
-    "kind": "spread",
-    "line": 7.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5023,
-    "q": 0.5023,
-    "blend_p": 0.5515,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-air-force-austin-peay",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Air Force",
-    "opp": "Austin Peay",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 248,
-    "priced": true,
-    "p": 0.2612,
-    "q": 0.2612,
-    "blend_p": 0.3122,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-vermont-merrimack",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Merrimack",
-    "opp": "Vermont",
-    "site": "home",
-    "kind": "spread",
-    "line": -4.5,
-    "odds": -106,
-    "priced": true,
-    "p": 0.4907,
-    "q": 0.4907,
-    "blend_p": 0.5429,
-    "agree": 2,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-vermont-merrimack",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Merrimack",
-    "opp": "Vermont",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -189,
-    "priced": true,
-    "p": 0.6346,
-    "q": 0.6346,
-    "blend_p": 0.6847,
-    "agree": 2,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-vermont-merrimack",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Vermont",
-    "opp": "Merrimack",
-    "site": "away",
-    "kind": "spread",
-    "line": 4.5,
-    "odds": -114,
-    "priced": true,
-    "p": 0.5093,
-    "q": 0.5093,
-    "blend_p": 0.4571,
-    "agree": 0,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-vermont-merrimack",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Vermont",
-    "opp": "Merrimack",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 156,
-    "priced": true,
-    "p": 0.3654,
-    "q": 0.3654,
-    "blend_p": 0.3153,
-    "agree": 0,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-william-mary-delaware",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Delaware",
-    "opp": "William & Mary",
-    "site": "home",
-    "kind": "spread",
-    "line": 2.5,
-    "odds": -121,
-    "priced": true,
-    "p": 0.5243,
-    "q": 0.5243,
-    "blend_p": 0.6827,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-william-mary-delaware",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Delaware",
-    "opp": "William & Mary",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 112,
-    "priced": true,
-    "p": 0.4475,
-    "q": 0.4475,
-    "blend_p": 0.6077,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-william-mary-delaware",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "William & Mary",
-    "opp": "Delaware",
-    "site": "away",
-    "kind": "spread",
-    "line": -2.5,
-    "odds": 100,
-    "priced": true,
-    "p": 0.4757,
-    "q": 0.4757,
-    "blend_p": 0.3173,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-william-mary-delaware",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "William & Mary",
-    "opp": "Delaware",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -135,
-    "priced": true,
-    "p": 0.5525,
-    "q": 0.5525,
-    "blend_p": 0.3923,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-loyola-chicago-howard",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Howard",
-    "opp": "Loyola Chicago",
-    "site": "home",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -108,
-    "priced": true,
-    "p": 0.4965,
-    "q": 0.4965,
-    "blend_p": 0.4829,
-    "agree": 1,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-loyola-chicago-howard",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Howard",
-    "opp": "Loyola Chicago",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 109,
-    "priced": true,
-    "p": 0.4547,
-    "q": 0.4547,
-    "blend_p": 0.4339,
-    "agree": 0,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-loyola-chicago-howard",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Loyola Chicago",
-    "opp": "Howard",
-    "site": "away",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5035,
-    "q": 0.5035,
-    "blend_p": 0.5171,
-    "agree": 1,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-loyola-chicago-howard",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "Loyola Chicago",
-    "opp": "Howard",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -131,
-    "priced": true,
-    "p": 0.5453,
-    "q": 0.5453,
-    "blend_p": 0.5661,
-    "agree": 2,
-    "n": 2
-   },
-   {
-    "id": "2026-12-10-cal-st-fullerton-idaho-st",
-    "tip_sort": 1260,
-    "big": false,
-    "team": "Idaho St.",
-    "opp": "Cal St. Fullerton",
-    "site": "home",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -106,
-    "priced": true,
-    "p": 0.4907,
-    "q": 0.4907,
-    "blend_p": 0.491,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-cal-st-fullerton-idaho-st",
-    "tip_sort": 1260,
-    "big": false,
-    "team": "Idaho St.",
-    "opp": "Cal St. Fullerton",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 105,
-    "priced": true,
-    "p": 0.4633,
-    "q": 0.4633,
-    "blend_p": 0.4427,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-cal-st-fullerton-idaho-st",
-    "tip_sort": 1260,
-    "big": false,
-    "team": "Cal St. Fullerton",
-    "opp": "Idaho St.",
-    "site": "away",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -114,
-    "priced": true,
-    "p": 0.5093,
-    "q": 0.5093,
-    "blend_p": 0.509,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-cal-st-fullerton-idaho-st",
-    "tip_sort": 1260,
-    "big": false,
-    "team": "Cal St. Fullerton",
-    "opp": "Idaho St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -127,
-    "priced": true,
-    "p": 0.5367,
-    "q": 0.5367,
-    "blend_p": 0.5573,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-mount-st-mary-s-coppin-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Coppin St.",
-    "opp": "Mount St. Mary's",
-    "site": "home",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -116,
-    "priced": true,
-    "p": 0.5139,
-    "q": 0.5139,
-    "blend_p": 0.583,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-mount-st-mary-s-coppin-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Coppin St.",
-    "opp": "Mount St. Mary's",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -102,
-    "priced": true,
-    "p": 0.4814,
-    "q": 0.4814,
-    "blend_p": 0.536,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-mount-st-mary-s-coppin-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Mount St. Mary's",
-    "opp": "Coppin St.",
-    "site": "away",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -104,
-    "priced": true,
-    "p": 0.4861,
-    "q": 0.4861,
-    "blend_p": 0.417,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-mount-st-mary-s-coppin-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Mount St. Mary's",
-    "opp": "Coppin St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -118,
-    "priced": true,
-    "p": 0.5186,
-    "q": 0.5186,
-    "blend_p": 0.464,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-iowa-st-iowa",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Iowa",
-    "opp": "Iowa St.",
-    "site": "home",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4977,
-    "q": 0.4977,
-    "blend_p": 0.5588,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-iowa-st-iowa",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Iowa",
-    "opp": "Iowa St.",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 102,
-    "priced": true,
-    "p": 0.4711,
-    "q": 0.4711,
-    "blend_p": 0.5113,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-iowa-st-iowa",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Iowa St.",
-    "opp": "Iowa",
-    "site": "away",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5023,
-    "q": 0.5023,
-    "blend_p": 0.4412,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-iowa-st-iowa",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Iowa St.",
-    "opp": "Iowa",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -123,
-    "priced": true,
-    "p": 0.5289,
-    "q": 0.5289,
-    "blend_p": 0.4887,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-southeastern-louisiana-california",
-    "tip_sort": 1320,
-    "big": true,
-    "team": "California",
-    "opp": "Southeastern Louisiana",
-    "site": "home",
-    "kind": "spread",
-    "line": -20.5,
-    "odds": -114,
-    "priced": true,
-    "p": 0.5093,
-    "q": 0.5093,
-    "blend_p": 0.3124,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-southeastern-louisiana-california",
-    "tip_sort": 1320,
-    "big": true,
-    "team": "California",
-    "opp": "Southeastern Louisiana",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -3200,
-    "priced": true,
-    "p": 0.9647,
-    "q": 0.9647,
-    "blend_p": 0.8229,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-southeastern-louisiana-california",
-    "tip_sort": 1320,
-    "big": true,
-    "team": "Southeastern Louisiana",
-    "opp": "California",
-    "site": "away",
-    "kind": "spread",
-    "line": 20.5,
-    "odds": -106,
-    "priced": true,
-    "p": 0.4907,
-    "q": 0.4907,
-    "blend_p": 0.6876,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-southeastern-louisiana-california",
-    "tip_sort": 1320,
-    "big": true,
-    "team": "Southeastern Louisiana",
-    "opp": "California",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 1660,
-    "priced": true,
-    "p": 0.0353,
-    "q": 0.0353,
-    "blend_p": 0.1771,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-unc-asheville-st-thomas",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "St. Thomas",
-    "opp": "UNC Asheville",
-    "site": "home",
-    "kind": "spread",
-    "line": -11.5,
-    "odds": -115,
-    "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
-    "blend_p": 0.4922,
-    "agree": 1,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-unc-asheville-st-thomas",
-    "tip_sort": 1200,
-    "big": false,
-    "team": "UNC Asheville",
-    "opp": "St. Thomas",
-    "site": "away",
-    "kind": "spread",
-    "line": 11.5,
-    "odds": -105,
-    "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
-    "blend_p": 0.5078,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-long-beach-st-illinois-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Illinois St.",
-    "opp": "Long Beach St.",
-    "site": "home",
-    "kind": "spread",
-    "line": -14.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5035,
-    "q": 0.5035,
-    "blend_p": 0.391,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-long-beach-st-illinois-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Illinois St.",
-    "opp": "Long Beach St.",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -1280,
-    "priced": true,
-    "p": 0.9193,
-    "q": 0.9193,
-    "blend_p": 0.8178,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-long-beach-st-illinois-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Long Beach St.",
-    "opp": "Illinois St.",
-    "site": "away",
-    "kind": "spread",
-    "line": 14.5,
-    "odds": -108,
-    "priced": true,
-    "p": 0.4965,
-    "q": 0.4965,
-    "blend_p": 0.609,
-    "agree": 3,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-long-beach-st-illinois-st",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Long Beach St.",
-    "opp": "Illinois St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 850,
-    "priced": true,
-    "p": 0.0807,
-    "q": 0.0807,
-    "blend_p": 0.1822,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-lamar-portland",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Portland",
-    "opp": "Lamar",
-    "site": "home",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4977,
-    "q": 0.4977,
-    "blend_p": 0.4279,
-    "agree": 0,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-lamar-portland",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Portland",
-    "opp": "Lamar",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5012,
-    "q": 0.5012,
-    "blend_p": 0.4758,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-lamar-portland",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Lamar",
-    "opp": "Portland",
-    "site": "away",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5023,
-    "q": 0.5023,
-    "blend_p": 0.5721,
-    "agree": 2,
-    "n": 3
-   },
-   {
-    "id": "2026-12-10-lamar-portland",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Lamar",
-    "opp": "Portland",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4988,
-    "q": 0.4988,
-    "blend_p": 0.5242,
-    "agree": 1,
-    "n": 3
-   }
-  ]
+  "menu": []
  },
  "unmatched": [
   "Bluefield Ramblin' Rams",
