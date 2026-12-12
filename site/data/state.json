@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-11T22:44:15-05:00",
+ "updated": "2026-12-12T05:38:37-05:00",
  "artifact_url": "https://claude.ai/artifact/AN8JdyqWML4JjQM7vBZYwr",
  "constants": {
   "MAE_PRIOR": 8.85,
@@ -24,25 +24,25 @@
  },
  "records": {
   "su": {
-   "w": 1041,
-   "l": 361,
+   "w": 1045,
+   "l": 362,
    "since": "2026-11-05"
   },
   "hammer": {
    "w": 16,
-   "l": 20,
+   "l": 21,
    "p": 0,
    "since": "2026-11-05"
   }
  },
  "model": {
-  "n": 1402,
-  "mae": 9.672232524964327,
-  "brier_sum": 222.50587661000014,
-  "correct": 1041,
+  "n": 1407,
+  "mae": 9.665671641791036,
+  "brier_sum": 222.99989796000017,
+  "correct": 1045,
   "sigma": 12.05,
-  "tot_n": 1376,
-  "tot_mae": 13.391569767441851
+  "tot_n": 1381,
+  "tot_mae": 13.41252715423605
  },
  "sources": {
   "torvik": {
@@ -54,20 +54,20 @@
    "mae": 9.74701612903227
   },
   "espn": {
-   "n": 1395,
-   "mae": 9.932057347670268
+   "n": 1400,
+   "mae": 9.926328571428588
   },
   "dratings": {
-   "n": 1275,
-   "mae": 9.654039215686257
+   "n": 1280,
+   "mae": 9.644843749999986
   },
   "massey": {
-   "n": 987,
-   "mae": 9.914893617021267
+   "n": 992,
+   "mae": 9.906754032258053
   },
   "cbbd": {
-   "n": 597,
-   "mae": 10.742998324958124
+   "n": 602,
+   "mae": 10.732940199335548
   }
  },
  "sources_tot": {
@@ -84,12 +84,12 @@
    "mae": 0.0
   },
   "dratings": {
-   "n": 1275,
-   "mae": 13.154588235294124
+   "n": 1280,
+   "mae": 13.177500000000007
   },
   "massey": {
-   "n": 987,
-   "mae": 13.938196555217823
+   "n": 992,
+   "mae": 13.966229838709669
   },
   "cbbd": {
    "n": 0,
@@ -98,8 +98,8 @@
  },
  "bench": {
   "market": {
-   "n": 1399,
-   "mae": 9.358470335954241
+   "n": 1404,
+   "mae": 9.348290598290587
   }
  },
  "groups": {
@@ -113,20 +113,20 @@
     "mae": 9.837656250000002
    },
    "espn": {
-    "n": 84,
-    "mae": 8.700238095238097
+    "n": 85,
+    "mae": 8.769176470588237
    },
    "dratings": {
-    "n": 66,
-    "mae": 9.815151515151515
+    "n": 67,
+    "mae": 9.859701492537313
    },
    "massey": {
-    "n": 48,
-    "mae": 9.124999999999998
+    "n": 49,
+    "mae": 9.234693877551019
    },
    "cbbd": {
-    "n": 42,
-    "mae": 10.103095238095237
+    "n": 43,
+    "mae": 10.26674418604651
    }
   },
   "Amer": {
@@ -139,20 +139,20 @@
     "mae": 9.082234042553193
    },
    "espn": {
-    "n": 100,
-    "mae": 9.209299999999997
+    "n": 101,
+    "mae": 9.194356435643561
    },
    "dratings": {
-    "n": 97,
-    "mae": 9.369072164948454
+    "n": 98,
+    "mae": 9.394897959183673
    },
    "massey": {
-    "n": 67,
-    "mae": 9.604477611940297
+    "n": 68,
+    "mae": 9.602941176470587
    },
    "cbbd": {
-    "n": 46,
-    "mae": 10.753043478260869
+    "n": 47,
+    "mae": 10.744468085106382
    }
   },
   "BSth": {
@@ -529,20 +529,20 @@
     "mae": 9.667090909090911
    },
    "espn": {
-    "n": 83,
-    "mae": 11.617590361445789
+    "n": 84,
+    "mae": 11.55928571428572
    },
    "dratings": {
-    "n": 61,
-    "mae": 10.211475409836064
+    "n": 62,
+    "mae": 10.1258064516129
    },
    "massey": {
-    "n": 73,
-    "mae": 11.30821917808219
+    "n": 74,
+    "mae": 11.256756756756754
    },
    "cbbd": {
-    "n": 29,
-    "mae": 11.777931034482759
+    "n": 30,
+    "mae": 11.624
    }
   },
   "MEAC": {
@@ -737,20 +737,20 @@
     "mae": 10.851951219512191
    },
    "espn": {
-    "n": 71,
-    "mae": 10.71366197183099
+    "n": 72,
+    "mae": 10.588888888888892
    },
    "dratings": {
-    "n": 69,
-    "mae": 9.272463768115939
+    "n": 70,
+    "mae": 9.155714285714282
    },
    "massey": {
-    "n": 53,
-    "mae": 9.971698113207546
+    "n": 54,
+    "mae": 9.87037037037037
    },
    "cbbd": {
-    "n": 34,
-    "mae": 11.504999999999999
+    "n": 35,
+    "mae": 11.279142857142856
    }
   },
   "MVC": {
@@ -763,20 +763,20 @@
     "mae": 9.801147540983607
    },
    "espn": {
-    "n": 76,
-    "mae": 9.216184210526317
+    "n": 77,
+    "mae": 9.11896103896104
    },
    "dratings": {
-    "n": 71,
-    "mae": 9.666197183098593
+    "n": 72,
+    "mae": 9.547222222222222
    },
    "massey": {
-    "n": 51,
-    "mae": 9.6764705882353
+    "n": 52,
+    "mae": 9.576923076923084
    },
    "cbbd": {
-    "n": 36,
-    "mae": 9.927499999999998
+    "n": 37,
+    "mae": 9.756486486486486
    }
   },
   "BSky": {
@@ -789,20 +789,20 @@
     "mae": 8.824464285714283
    },
    "espn": {
-    "n": 79,
-    "mae": 10.79569620253164
+    "n": 80,
+    "mae": 10.797374999999995
    },
    "dratings": {
-    "n": 75,
-    "mae": 10.058666666666667
+    "n": 76,
+    "mae": 10.00263157894737
    },
    "massey": {
-    "n": 74,
-    "mae": 10.581081081081082
+    "n": 75,
+    "mae": 10.513333333333335
    },
    "cbbd": {
-    "n": 41,
-    "mae": 11.902439024390244
+    "n": 42,
+    "mae": 11.843095238095238
    }
   },
   "OVC": {
@@ -867,20 +867,20 @@
     "mae": 10.273194444444446
    },
    "espn": {
-    "n": 78,
-    "mae": 10.564871794871797
+    "n": 80,
+    "mae": 10.619375000000003
    },
    "dratings": {
-    "n": 69,
-    "mae": 10.279710144927536
+    "n": 71,
+    "mae": 10.252112676056338
    },
    "massey": {
-    "n": 57,
-    "mae": 11.13157894736842
+    "n": 59,
+    "mae": 11.09322033898305
    },
    "cbbd": {
-    "n": 39,
-    "mae": 9.712307692307695
+    "n": 41,
+    "mae": 9.886097560975612
    }
   },
   "MWC": {
@@ -893,20 +893,20 @@
     "mae": 10.349583333333333
    },
    "espn": {
-    "n": 77,
-    "mae": 10.229220779220782
+    "n": 78,
+    "mae": 10.196794871794875
    },
    "dratings": {
-    "n": 70,
-    "mae": 10.334285714285713
+    "n": 71,
+    "mae": 10.356338028169013
    },
    "massey": {
-    "n": 52,
-    "mae": 10.201923076923077
+    "n": 53,
+    "mae": 10.18867924528302
    },
    "cbbd": {
-    "n": 40,
-    "mae": 10.483749999999997
+    "n": 41,
+    "mae": 10.480487804878045
    }
   },
   "WCC": {
@@ -919,20 +919,20 @@
     "mae": 9.954722222222223
    },
    "espn": {
-    "n": 81,
-    "mae": 10.083209876543208
+    "n": 82,
+    "mae": 10.042195121951217
    },
    "dratings": {
-    "n": 76,
-    "mae": 9.584210526315786
+    "n": 77,
+    "mae": 9.52337662337662
    },
    "massey": {
-    "n": 47,
-    "mae": 9.223404255319151
+    "n": 48,
+    "mae": 9.187500000000002
    },
    "cbbd": {
-    "n": 41,
-    "mae": 11.013414634146345
+    "n": 42,
+    "mae": 10.92166666666667
    }
   }
  },
@@ -951,12 +951,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 66,
-    "mae": 11.887878787878789
+    "n": 67,
+    "mae": 12.507462686567164
    },
    "massey": {
-    "n": 48,
-    "mae": 13.979166666666668
+    "n": 49,
+    "mae": 14.826530612244898
    },
    "cbbd": {
     "n": 0,
@@ -977,12 +977,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 97,
-    "mae": 12.62886597938144
+    "n": 98,
+    "mae": 12.537755102040812
    },
    "massey": {
-    "n": 67,
-    "mae": 13.380597014925371
+    "n": 68,
+    "mae": 13.29411764705882
    },
    "cbbd": {
     "n": 0,
@@ -1367,12 +1367,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 61,
-    "mae": 13.854098360655737
+    "n": 62,
+    "mae": 13.703225806451613
    },
    "massey": {
-    "n": 73,
-    "mae": 12.924657534246576
+    "n": 74,
+    "mae": 12.824324324324325
    },
    "cbbd": {
     "n": 0,
@@ -1575,12 +1575,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 69,
-    "mae": 14.718840579710143
+    "n": 70,
+    "mae": 14.852857142857141
    },
    "massey": {
-    "n": 53,
-    "mae": 16.17924528301886
+    "n": 54,
+    "mae": 16.33333333333333
    },
    "cbbd": {
     "n": 0,
@@ -1601,12 +1601,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 71,
-    "mae": 13.601408450704227
+    "n": 72,
+    "mae": 13.747222222222224
    },
    "massey": {
-    "n": 51,
-    "mae": 12.990196078431374
+    "n": 52,
+    "mae": 13.211538461538463
    },
    "cbbd": {
     "n": 0,
@@ -1627,12 +1627,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 75,
-    "mae": 11.389333333333337
+    "n": 76,
+    "mae": 11.363157894736846
    },
    "massey": {
-    "n": 74,
-    "mae": 10.945945945945947
+    "n": 75,
+    "mae": 10.860000000000001
    },
    "cbbd": {
     "n": 0,
@@ -1705,12 +1705,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 69,
-    "mae": 13.810144927536234
+    "n": 71,
+    "mae": 14.305633802816903
    },
    "massey": {
-    "n": 57,
-    "mae": 14.8859649122807
+    "n": 59,
+    "mae": 15.398305084745761
    },
    "cbbd": {
     "n": 0,
@@ -1731,12 +1731,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 70,
-    "mae": 12.917142857142855
+    "n": 71,
+    "mae": 12.787323943661969
    },
    "massey": {
-    "n": 52,
-    "mae": 16.874999999999993
+    "n": 53,
+    "mae": 16.698113207547163
    },
    "cbbd": {
     "n": 0,
@@ -1757,12 +1757,12 @@
     "mae": 0.0
    },
    "dratings": {
-    "n": 76,
-    "mae": 12.705263157894734
+    "n": 77,
+    "mae": 12.598701298701297
    },
    "massey": {
-    "n": 47,
-    "mae": 13.542553191489358
+    "n": 48,
+    "mae": 13.374999999999996
    },
    "cbbd": {
     "n": 0,
@@ -1843,11 +1843,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -1857,12 +1857,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -1952,7 +1952,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -1965,10 +1965,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -2164,7 +2164,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -3022,7 +3022,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -3035,10 +3035,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -3233,12 +3233,12 @@
     "avg": 153.0
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -3249,10 +3249,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -3450,7 +3450,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -3557,7 +3557,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -6444,11 +6444,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -6458,12 +6458,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -7192,12 +7192,12 @@
     "avg": 150.5
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -7208,10 +7208,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -7302,7 +7302,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -7315,10 +7315,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -7621,11 +7621,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -7635,12 +7635,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -7728,7 +7728,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -7942,7 +7942,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -8584,7 +8584,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -8905,11 +8905,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -8919,12 +8919,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -9014,7 +9014,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -9027,10 +9027,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -9228,7 +9228,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -9241,10 +9241,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -9977,7 +9977,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -10191,7 +10191,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -10204,10 +10204,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -10402,12 +10402,12 @@
     "avg": 148.0
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -10418,10 +10418,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -10831,11 +10831,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -10846,10 +10846,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -11686,12 +11686,12 @@
     "avg": 158.875
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -11702,10 +11702,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -11901,10 +11901,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -11916,10 +11916,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -12115,11 +12115,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -12130,10 +12130,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -12864,7 +12864,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -13401,7 +13401,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -15855,7 +15855,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -15962,11 +15962,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -15977,10 +15977,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -16711,7 +16711,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -16925,7 +16925,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -17034,7 +17034,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -17047,10 +17047,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -17460,11 +17460,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.153,
-    "espn": 0.203,
-    "dratings": 0.154,
-    "massey": 0.178,
-    "cbbd": 0.145
+    "hasla": 0.156,
+    "espn": 0.205,
+    "dratings": 0.155,
+    "massey": 0.177,
+    "cbbd": 0.143
    },
    "basis": "team",
    "bench": {
@@ -17474,12 +17474,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -17569,7 +17569,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -17582,10 +17582,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -18209,11 +18209,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -18224,10 +18224,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -18316,11 +18316,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -18330,12 +18330,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -18529,12 +18529,12 @@
     "avg": 156.71428571428572
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -18545,10 +18545,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -18637,7 +18637,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -18851,7 +18851,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -19171,12 +19171,12 @@
     "avg": 152.5
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -19187,10 +19187,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -19813,12 +19813,12 @@
     "avg": 147.88888888888889
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -19829,10 +19829,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -19921,7 +19921,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -20028,10 +20028,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -20043,10 +20043,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -20137,8 +20137,8 @@
     "torvik": 0.166,
     "hasla": 0.171,
     "espn": 0.148,
-    "dratings": 0.172,
-    "massey": 0.176,
+    "dratings": 0.171,
+    "massey": 0.177,
     "cbbd": 0.167
    },
    "basis": "team",
@@ -20150,10 +20150,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -20242,11 +20242,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -20257,10 +20257,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -20777,7 +20777,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -21526,10 +21526,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -21541,10 +21541,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -21633,11 +21633,11 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.167,
+    "hasla": 0.168,
     "espn": 0.178,
-    "dratings": 0.214,
-    "massey": 0.12,
-    "cbbd": 0.158
+    "dratings": 0.216,
+    "massey": 0.122,
+    "cbbd": 0.153
    },
    "basis": "team",
    "bench": {
@@ -21648,10 +21648,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.179,
+    "hasla": 0.185,
     "espn": 0.166,
     "dratings": 0.166,
-    "massey": 0.156,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "team",
@@ -21740,10 +21740,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -21755,10 +21755,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -22168,11 +22168,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -22183,10 +22183,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -22489,11 +22489,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -22504,10 +22504,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -22633,13 +22633,13 @@
   },
   "Oregon St.": {
    "conf": "P12",
-   "n": 7,
+   "n": 8,
    "form": [
-    -12.27,
     22.33,
     15.93,
     -5.75,
-    -2.18
+    -2.18,
+    14.77
    ],
    "losses": [
     false,
@@ -22655,20 +22655,20 @@
      "mae": 10.373999999999999
     },
     "espn": {
-     "n": 7,
-     "mae": 10.172857142857145
+     "n": 8,
+     "mae": 10.721250000000001
     },
     "dratings": {
-     "n": 6,
-     "mae": 11.316666666666666
+     "n": 7,
+     "mae": 11.528571428571428
     },
     "massey": {
-     "n": 5,
-     "mae": 10.5
+     "n": 6,
+     "mae": 11.166666666666666
     },
     "cbbd": {
-     "n": 2,
-     "mae": 2.335000000000001
+     "n": 3,
+     "mae": 7.2700000000000005
     }
    },
    "terr": {
@@ -22685,12 +22685,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 6,
-     "mae": 16.783333333333335
+     "n": 7,
+     "mae": 22.014285714285716
     },
     "massey": {
-     "n": 5,
-     "mae": 19.1
+     "n": 6,
+     "mae": 25.166666666666668
     },
     "cbbd": {
      "n": 0,
@@ -22698,38 +22698,38 @@
     }
    },
    "tot": {
-    "n": 7,
-    "avg": 166.57142857142856
+    "n": 8,
+    "avg": 171.625
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 7,
-     "mae": 11.357142857142856
+     "n": 8,
+     "mae": 11.749999999999998
     }
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 7,
-    "sum": 35.88,
-    "beat": 4,
-    "whoop": 2,
+    "n": 8,
+    "sum": 50.65,
+    "beat": 5,
+    "whoop": 3,
     "best": {
      "over": 22.3,
      "margin": 38,
@@ -22847,13 +22847,13 @@
   },
   "San Diego": {
    "conf": "WCC",
-   "n": 10,
+   "n": 11,
    "form": [
-    26.52,
     1.56,
     -5.29,
     7.8,
-    4.93
+    4.93,
+    6.4
    ],
    "losses": [
     false,
@@ -22869,20 +22869,20 @@
      "mae": 8.7025
     },
     "espn": {
-     "n": 10,
-     "mae": 9.219999999999999
+     "n": 11,
+     "mae": 8.992727272727272
     },
     "dratings": {
-     "n": 10,
-     "mae": 5.58
+     "n": 11,
+     "mae": 5.5181818181818185
     },
     "massey": {
-     "n": 7,
-     "mae": 6.071428571428571
+     "n": 8,
+     "mae": 6.25
     },
     "cbbd": {
-     "n": 5,
-     "mae": 10.818000000000001
+     "n": 6,
+     "mae": 10.208333333333334
     }
    },
    "terr": {
@@ -22899,12 +22899,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 10,
-     "mae": 14.799999999999999
+     "n": 11,
+     "mae": 13.863636363636363
     },
     "massey": {
-     "n": 7,
-     "mae": 18.071428571428573
+     "n": 8,
+     "mae": 16.5
     },
     "cbbd": {
      "n": 0,
@@ -22912,37 +22912,37 @@
     }
    },
    "tot": {
-    "n": 10,
-    "avg": 143.3
+    "n": 11,
+    "avg": 144.1818181818182
    },
    "weights": {
     "torvik": 0.16,
-    "hasla": 0.146,
-    "espn": 0.155,
-    "dratings": 0.251,
-    "massey": 0.17,
-    "cbbd": 0.119
+    "hasla": 0.142,
+    "espn": 0.157,
+    "dratings": 0.256,
+    "massey": 0.167,
+    "cbbd": 0.118
    },
    "basis": "team",
    "bench": {
     "market": {
-     "n": 10,
-     "mae": 5.900000000000001
+     "n": 11,
+     "mae": 5.590909090909092
     }
    },
    "tweights": {
     "torvik": 0.167,
-    "hasla": 0.165,
+    "hasla": 0.16,
     "espn": 0.167,
-    "dratings": 0.165,
-    "massey": 0.17,
+    "dratings": 0.172,
+    "massey": 0.169,
     "cbbd": 0.167
    },
    "tbasis": "team",
    "dawg": {
-    "n": 10,
-    "sum": 64.34,
-    "beat": 9,
+    "n": 11,
+    "sum": 70.74,
+    "beat": 10,
     "whoop": 1,
     "best": {
      "over": 26.5,
@@ -23345,11 +23345,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -23360,10 +23360,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -24624,11 +24624,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -24639,10 +24639,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -24947,7 +24947,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -24960,10 +24960,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -24982,16 +24982,16 @@
   },
   "Lamar": {
    "conf": "Slnd",
-   "n": 7,
+   "n": 8,
    "form": [
-    -4.7,
     21.08,
     0.79,
     -11.53,
-    -9.75
+    -9.75,
+    -14.77
    ],
    "losses": [
-    true,
+    false,
     false
    ],
    "err": {
@@ -25004,20 +25004,20 @@
      "mae": 12.758333333333333
     },
     "espn": {
-     "n": 7,
-     "mae": 11.224285714285717
+     "n": 8,
+     "mae": 11.641250000000003
     },
     "dratings": {
-     "n": 7,
-     "mae": 11.2
+     "n": 8,
+     "mae": 11.399999999999999
     },
     "massey": {
-     "n": 1,
-     "mae": 8.5
+     "n": 2,
+     "mae": 11.5
     },
     "cbbd": {
-     "n": 4,
-     "mae": 12.032500000000002
+     "n": 5,
+     "mae": 13.054000000000002
     }
    },
    "terr": {
@@ -25034,12 +25034,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 7,
-     "mae": 11.942857142857145
+     "n": 8,
+     "mae": 17.125000000000004
     },
     "massey": {
-     "n": 1,
-     "mae": 4.5
+     "n": 2,
+     "mae": 30.0
     },
     "cbbd": {
      "n": 0,
@@ -25047,36 +25047,36 @@
     }
    },
    "tot": {
-    "n": 7,
-    "avg": 162.28571428571428
+    "n": 8,
+    "avg": 167.875
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 7,
-     "mae": 11.785714285714286
+     "n": 8,
+     "mae": 12.125
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 7,
-    "sum": 25.9,
+    "n": 8,
+    "sum": 11.13,
     "beat": 3,
     "whoop": 2,
     "best": {
@@ -25266,11 +25266,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -25281,10 +25281,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -25303,13 +25303,13 @@
   },
   "Montana St.": {
    "conf": "BSky",
-   "n": 7,
+   "n": 8,
    "form": [
-    17.96,
     8.2,
     -1.26,
     6.12,
-    -26.47
+    -26.47,
+    -7.89
    ],
    "losses": [
     false,
@@ -25325,20 +25325,20 @@
      "mae": 7.3933333333333335
     },
     "espn": {
-     "n": 7,
-     "mae": 8.054285714285715
+     "n": 8,
+     "mae": 8.41375
     },
     "dratings": {
-     "n": 5,
-     "mae": 9.28
+     "n": 6,
+     "mae": 8.7
     },
     "massey": {
-     "n": 7,
-     "mae": 11.357142857142858
+     "n": 8,
+     "mae": 10.625
     },
     "cbbd": {
-     "n": 3,
-     "mae": 10.993333333333332
+     "n": 4,
+     "mae": 10.5975
     }
    },
    "terr": {
@@ -25355,12 +25355,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 5,
-     "mae": 10.319999999999999
+     "n": 6,
+     "mae": 10.166666666666666
     },
     "massey": {
-     "n": 7,
-     "mae": 9.928571428571429
+     "n": 8,
+     "mae": 9.25
     },
     "cbbd": {
      "n": 0,
@@ -25368,36 +25368,36 @@
     }
    },
    "tot": {
-    "n": 7,
-    "avg": 147.2857142857143
+    "n": 8,
+    "avg": 146.50000000000003
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 7,
-     "mae": 10.5
+     "n": 8,
+     "mae": 10.0
     }
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 7,
-    "sum": 13.23,
+    "n": 8,
+    "sum": 5.34,
     "beat": 5,
     "whoop": 1,
     "best": {
@@ -25731,13 +25731,13 @@
   },
   "Memphis": {
    "conf": "Amer",
-   "n": 7,
+   "n": 8,
    "form": [
-    25.25,
     0.74,
     8.78,
     0.61,
-    -7.21
+    -7.21,
+    -9.84
    ],
    "losses": [
     false,
@@ -25753,20 +25753,20 @@
      "mae": 8.98
     },
     "espn": {
-     "n": 7,
-     "mae": 7.975714285714284
+     "n": 8,
+     "mae": 7.941249999999998
     },
     "dratings": {
-     "n": 6,
-     "mae": 5.6
+     "n": 7,
+     "mae": 6.5
     },
     "massey": {
-     "n": 6,
-     "mae": 7.833333333333334
+     "n": 7,
+     "mae": 8.071428571428571
     },
     "cbbd": {
-     "n": 2,
-     "mae": 10.125
+     "n": 3,
+     "mae": 10.2
     }
    },
    "terr": {
@@ -25783,12 +25783,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 6,
-     "mae": 15.033333333333337
+     "n": 7,
+     "mae": 13.414285714285716
     },
     "massey": {
-     "n": 6,
-     "mae": 18.333333333333336
+     "n": 7,
+     "mae": 16.78571428571429
     },
     "cbbd": {
      "n": 0,
@@ -25796,36 +25796,36 @@
     }
    },
    "tot": {
-    "n": 7,
-    "avg": 163.14285714285714
+    "n": 8,
+    "avg": 163.0
    },
    "weights": {
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 7,
-     "mae": 8.071428571428571
+     "n": 8,
+     "mae": 8.0
     }
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 7,
-    "sum": 18.46,
+    "n": 8,
+    "sum": 8.62,
     "beat": 5,
     "whoop": 1,
     "best": {
@@ -25945,13 +25945,13 @@
   },
   "San Diego St.": {
    "conf": "P12",
-   "n": 7,
+   "n": 8,
    "form": [
-    0.98,
     20.86,
     -4.17,
     4.17,
-    16.41
+    16.41,
+    7.89
    ],
    "losses": [
     false,
@@ -25967,20 +25967,20 @@
      "mae": 8.12
     },
     "espn": {
-     "n": 7,
-     "mae": 9.93
+     "n": 8,
+     "mae": 10.055
     },
     "dratings": {
-     "n": 6,
-     "mae": 9.75
+     "n": 7,
+     "mae": 9.185714285714285
     },
     "massey": {
-     "n": 4,
-     "mae": 12.75
+     "n": 5,
+     "mae": 11.3
     },
     "cbbd": {
-     "n": 2,
-     "mae": 9.325
+     "n": 3,
+     "mae": 9.353333333333333
     }
    },
    "terr": {
@@ -25997,12 +25997,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 6,
-     "mae": 7.416666666666667
+     "n": 7,
+     "mae": 7.700000000000001
     },
     "massey": {
-     "n": 4,
-     "mae": 7.75
+     "n": 5,
+     "mae": 7.1
     },
     "cbbd": {
      "n": 0,
@@ -26010,37 +26010,37 @@
     }
    },
    "tot": {
-    "n": 7,
-    "avg": 148.42857142857144
+    "n": 8,
+    "avg": 147.5
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 7,
-     "mae": 8.642857142857144
+     "n": 8,
+     "mae": 8.375000000000002
     }
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 7,
-    "sum": 42.84,
-    "beat": 5,
+    "n": 8,
+    "sum": 50.73,
+    "beat": 6,
     "whoop": 2,
     "best": {
      "over": 20.9,
@@ -26229,11 +26229,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
@@ -26244,10 +26244,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -26336,11 +26336,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -26351,10 +26351,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -26550,10 +26550,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -26565,10 +26565,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -27192,11 +27192,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
@@ -27207,10 +27207,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -27301,7 +27301,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -27314,10 +27314,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -27336,13 +27336,13 @@
   },
   "Northern Iowa": {
    "conf": "MVC",
-   "n": 6,
+   "n": 7,
    "form": [
-    5.51,
     -12.79,
     -6.19,
     -6.37,
-    1.12
+    1.12,
+    -0.23
    ],
    "losses": [
     false,
@@ -27358,20 +27358,20 @@
      "mae": 9.745000000000001
     },
     "espn": {
-     "n": 6,
-     "mae": 5.953333333333333
+     "n": 7,
+     "mae": 5.35
     },
     "dratings": {
-     "n": 6,
-     "mae": 8.066666666666666
+     "n": 7,
+     "mae": 7.071428571428571
     },
     "massey": {
-     "n": 5,
-     "mae": 9.5
+     "n": 6,
+     "mae": 8.666666666666666
     },
     "cbbd": {
-     "n": 2,
-     "mae": 2.2200000000000006
+     "n": 3,
+     "mae": 2.68
     }
    },
    "terr": {
@@ -27388,12 +27388,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 6,
-     "mae": 16.100000000000005
+     "n": 7,
+     "mae": 17.242857142857147
     },
     "massey": {
-     "n": 5,
-     "mae": 22.1
+     "n": 6,
+     "mae": 22.5
     },
     "cbbd": {
      "n": 0,
@@ -27401,36 +27401,36 @@
     }
    },
    "tot": {
-    "n": 6,
-    "avg": 162.0
+    "n": 7,
+    "avg": 162.85714285714286
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 6,
-     "mae": 7.0
+     "n": 7,
+     "mae": 6.214285714285714
     }
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 6,
-    "sum": -31.67,
+    "n": 7,
+    "sum": -31.9,
     "beat": 2,
     "whoop": 0,
     "best": {
@@ -28262,11 +28262,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
@@ -28277,10 +28277,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -28507,13 +28507,13 @@
   },
   "Prairie View A&M": {
    "conf": "SWAC",
-   "n": 7,
+   "n": 8,
    "form": [
-    5.95,
     2.69,
     7.32,
     -13.7,
-    6.07
+    6.07,
+    -6.4
    ],
    "losses": [
     false,
@@ -28529,20 +28529,20 @@
      "mae": 0.0
     },
     "espn": {
-     "n": 7,
-     "mae": 7.622857142857144
+     "n": 8,
+     "mae": 7.510000000000001
     },
     "dratings": {
-     "n": 5,
-     "mae": 7.84
+     "n": 6,
+     "mae": 7.35
     },
     "massey": {
-     "n": 7,
-     "mae": 7.357142857142858
+     "n": 8,
+     "mae": 7.375
     },
     "cbbd": {
-     "n": 3,
-     "mae": 10.63
+     "n": 4,
+     "mae": 9.762500000000001
     }
    },
    "terr": {
@@ -28559,12 +28559,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 5,
-     "mae": 10.799999999999994
+     "n": 6,
+     "mae": 9.749999999999995
     },
     "massey": {
-     "n": 7,
-     "mae": 13.928571428571429
+     "n": 8,
+     "mae": 12.875
     },
     "cbbd": {
      "n": 0,
@@ -28572,36 +28572,36 @@
     }
    },
    "tot": {
-    "n": 7,
-    "avg": 141.14285714285714
+    "n": 8,
+    "avg": 142.625
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 7,
-     "mae": 8.214285714285715
+     "n": 8,
+     "mae": 7.500000000000001
     }
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 7,
-    "sum": 3.66,
+    "n": 8,
+    "sum": -2.74,
     "beat": 5,
     "whoop": 0,
     "best": {
@@ -28684,11 +28684,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -28698,12 +28698,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -29219,10 +29219,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -29234,10 +29234,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -29326,10 +29326,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -29341,10 +29341,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -29754,11 +29754,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -29768,12 +29768,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -30502,11 +30502,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -30517,10 +30517,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -30609,11 +30609,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -30624,10 +30624,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -30930,11 +30930,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -30945,10 +30945,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -31144,11 +31144,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -31159,10 +31159,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -31251,11 +31251,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -31265,12 +31265,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference",
    "dawg": {
@@ -31395,13 +31395,13 @@
   },
   "Grand Canyon": {
    "conf": "MWC",
-   "n": 8,
+   "n": 9,
    "form": [
-    -0.99,
     -3.12,
     -11.86,
     1.14,
-    -3.47
+    -3.47,
+    9.84
    ],
    "losses": [
     false,
@@ -31417,20 +31417,20 @@
      "mae": 5.746250000000001
     },
     "espn": {
-     "n": 8,
-     "mae": 6.39125
+     "n": 9,
+     "mae": 6.536666666666667
     },
     "dratings": {
-     "n": 8,
-     "mae": 6.375
+     "n": 9,
+     "mae": 6.988888888888889
     },
     "massey": {
-     "n": 5,
-     "mae": 6.9
+     "n": 6,
+     "mae": 7.333333333333334
     },
     "cbbd": {
-     "n": 4,
-     "mae": 4.3525
+     "n": 5,
+     "mae": 5.552
     }
    },
    "terr": {
@@ -31447,12 +31447,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 8,
-     "mae": 14.2
+     "n": 9,
+     "mae": 13.033333333333331
     },
     "massey": {
-     "n": 5,
-     "mae": 13.7
+     "n": 6,
+     "mae": 12.666666666666666
     },
     "cbbd": {
      "n": 0,
@@ -31460,37 +31460,37 @@
     }
    },
    "tot": {
-    "n": 8,
-    "avg": 152.87499999999997
+    "n": 9,
+    "avg": 153.88888888888886
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 8,
-     "mae": 6.75
+     "n": 9,
+     "mae": 6.833333333333333
     }
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 8,
-    "sum": 4.82,
-    "beat": 4,
+    "n": 9,
+    "sum": 14.66,
+    "beat": 5,
     "whoop": 1,
     "best": {
      "over": 11.4,
@@ -31572,11 +31572,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -31587,10 +31587,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -31679,10 +31679,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -31694,10 +31694,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -31786,11 +31786,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
@@ -31801,10 +31801,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -31893,11 +31893,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -31908,10 +31908,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -32000,11 +32000,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -32015,10 +32015,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -32107,11 +32107,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -32122,10 +32122,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -32214,10 +32214,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -32229,10 +32229,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -32321,11 +32321,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -32336,10 +32336,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -32428,10 +32428,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -32443,10 +32443,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -32465,13 +32465,13 @@
   },
   "UC Irvine": {
    "conf": "BW",
-   "n": 6,
+   "n": 7,
    "form": [
-    -8.85,
     -6.38,
     8.14,
     -0.56,
-    10.36
+    10.36,
+    0.23
    ],
    "losses": [
     false,
@@ -32487,20 +32487,20 @@
      "mae": 7.1
     },
     "espn": {
-     "n": 6,
-     "mae": 6.791666666666666
+     "n": 7,
+     "mae": 6.0685714285714285
     },
     "dratings": {
-     "n": 6,
-     "mae": 6.033333333333333
+     "n": 7,
+     "mae": 5.328571428571428
     },
     "massey": {
-     "n": 4,
-     "mae": 6.75
+     "n": 5,
+     "mae": 6.3
     },
     "cbbd": {
-     "n": 4,
-     "mae": 6.175000000000001
+     "n": 5,
+     "mae": 5.66
     }
    },
    "terr": {
@@ -32517,12 +32517,12 @@
      "mae": 0.0
     },
     "dratings": {
-     "n": 6,
-     "mae": 16.36666666666667
+     "n": 7,
+     "mae": 17.471428571428575
     },
     "massey": {
-     "n": 4,
-     "mae": 20.25
+     "n": 5,
+     "mae": 21.1
     },
     "cbbd": {
      "n": 0,
@@ -32530,37 +32530,37 @@
     }
    },
    "tot": {
-    "n": 6,
-    "avg": 143.16666666666666
+    "n": 7,
+    "avg": 146.7142857142857
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
     "market": {
-     "n": 6,
-     "mae": 6.333333333333334
+     "n": 7,
+     "mae": 5.642857142857143
     }
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
    "dawg": {
-    "n": 6,
-    "sum": 7.13,
-    "beat": 3,
+    "n": 7,
+    "sum": 7.36,
+    "beat": 4,
     "whoop": 1,
     "best": {
      "over": 10.4,
@@ -32749,7 +32749,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -33070,7 +33070,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -33392,7 +33392,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -33599,11 +33599,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.17,
+    "hasla": 0.171,
     "espn": 0.16,
-    "dratings": 0.17,
-    "massey": 0.145,
-    "cbbd": 0.19
+    "dratings": 0.172,
+    "massey": 0.147,
+    "cbbd": 0.185
    },
    "basis": "conference",
    "bench": {
@@ -33614,10 +33614,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -33706,11 +33706,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.158,
+    "hasla": 0.155,
     "espn": 0.161,
     "dratings": 0.199,
-    "massey": 0.162,
-    "cbbd": 0.154
+    "massey": 0.163,
+    "cbbd": 0.157
    },
    "basis": "team",
    "bench": {
@@ -33720,12 +33720,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.163,
-    "hasla": 0.122,
-    "espn": 0.163,
+    "torvik": 0.164,
+    "hasla": 0.124,
+    "espn": 0.164,
     "dratings": 0.213,
-    "massey": 0.175,
-    "cbbd": 0.163
+    "massey": 0.172,
+    "cbbd": 0.164
    },
    "tbasis": "team",
    "dawg": {
@@ -34027,10 +34027,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -34042,10 +34042,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -34134,11 +34134,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -34149,10 +34149,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -34241,10 +34241,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -34256,10 +34256,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -34457,7 +34457,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -34470,10 +34470,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -34776,11 +34776,11 @@
    },
    "weights": {
     "torvik": 0.164,
-    "hasla": 0.153,
+    "hasla": 0.149,
     "espn": 0.157,
-    "dratings": 0.209,
+    "dratings": 0.21,
     "massey": 0.181,
-    "cbbd": 0.136
+    "cbbd": 0.138
    },
    "basis": "conference",
    "bench": {
@@ -34791,10 +34791,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.173,
+    "hasla": 0.175,
     "espn": 0.166,
-    "dratings": 0.18,
-    "massey": 0.149,
+    "dratings": 0.179,
+    "massey": 0.148,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -34883,10 +34883,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -34898,10 +34898,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -35206,7 +35206,7 @@
     "torvik": 0.165,
     "hasla": 0.185,
     "espn": 0.18,
-    "dratings": 0.174,
+    "dratings": 0.173,
     "massey": 0.165,
     "cbbd": 0.132
    },
@@ -35219,10 +35219,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.155,
     "espn": 0.166,
-    "dratings": 0.182,
-    "massey": 0.162,
+    "dratings": 0.183,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -35311,10 +35311,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -35326,10 +35326,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference",
@@ -35417,12 +35417,12 @@
     "avg": 152.42857142857144
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -35433,10 +35433,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -35632,7 +35632,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -35741,7 +35741,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -36166,12 +36166,12 @@
     "avg": 142.83333333333331
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -36182,10 +36182,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -36595,11 +36595,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -36610,10 +36610,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -36808,7 +36808,7 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.182,
+    "hasla": 0.181,
     "espn": 0.162,
     "dratings": 0.181,
     "massey": 0.153,
@@ -36914,12 +36914,12 @@
     "avg": 151.66666666666666
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -36930,10 +36930,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -37236,11 +37236,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -37251,10 +37251,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -37345,7 +37345,7 @@
     "torvik": 0.165,
     "hasla": 0.163,
     "espn": 0.179,
-    "dratings": 0.172,
+    "dratings": 0.171,
     "massey": 0.194,
     "cbbd": 0.128
    },
@@ -37557,11 +37557,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.158,
+    "hasla": 0.157,
     "espn": 0.193,
     "dratings": 0.171,
     "massey": 0.184,
-    "cbbd": 0.129
+    "cbbd": 0.13
    },
    "basis": "team",
    "bench": {
@@ -37572,10 +37572,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -38092,11 +38092,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.163,
+    "hasla": 0.164,
     "espn": 0.186,
-    "dratings": 0.163,
-    "massey": 0.139,
-    "cbbd": 0.183
+    "dratings": 0.165,
+    "massey": 0.141,
+    "cbbd": 0.177
    },
    "basis": "team",
    "bench": {
@@ -38107,10 +38107,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.168,
+    "hasla": 0.176,
     "espn": 0.166,
-    "dratings": 0.179,
-    "massey": 0.154,
+    "dratings": 0.174,
+    "massey": 0.15,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -38199,11 +38199,11 @@
    },
    "weights": {
     "torvik": 0.166,
-    "hasla": 0.162,
+    "hasla": 0.158,
     "espn": 0.183,
-    "dratings": 0.166,
+    "dratings": 0.167,
     "massey": 0.166,
-    "cbbd": 0.157
+    "cbbd": 0.16
    },
    "basis": "conference",
    "bench": {
@@ -38214,10 +38214,10 @@
    },
    "tweights": {
     "torvik": 0.165,
-    "hasla": 0.135,
+    "hasla": 0.137,
     "espn": 0.165,
     "dratings": 0.176,
-    "massey": 0.193,
+    "massey": 0.19,
     "cbbd": 0.165
    },
    "tbasis": "conference",
@@ -38306,10 +38306,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -38321,10 +38321,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -38413,10 +38413,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -38428,10 +38428,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference",
@@ -38520,10 +38520,10 @@
    },
    "weights": {
     "torvik": 0.167,
-    "hasla": 0.166,
+    "hasla": 0.165,
     "espn": 0.17,
-    "dratings": 0.166,
-    "massey": 0.17,
+    "dratings": 0.165,
+    "massey": 0.171,
     "cbbd": 0.161
    },
    "basis": "conference",
@@ -38547,10 +38547,10 @@
    },
    "tweights": {
     "torvik": 0.164,
-    "hasla": 0.182,
+    "hasla": 0.179,
     "espn": 0.164,
-    "dratings": 0.207,
-    "massey": 0.121,
+    "dratings": 0.208,
+    "massey": 0.122,
     "cbbd": 0.164
    },
    "tbasis": "conference"
@@ -38948,11 +38948,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -38975,10 +38975,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference"
@@ -39376,11 +39376,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -39402,12 +39402,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference"
   },
@@ -39697,10 +39697,10 @@
    },
    "weights": {
     "torvik": 0.163,
-    "hasla": 0.227,
-    "espn": 0.152,
-    "dratings": 0.175,
-    "massey": 0.158,
+    "hasla": 0.226,
+    "espn": 0.151,
+    "dratings": 0.176,
+    "massey": 0.159,
     "cbbd": 0.125
    },
    "basis": "conference",
@@ -39724,10 +39724,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.15,
+    "hasla": 0.149,
     "espn": 0.166,
     "dratings": 0.168,
-    "massey": 0.182,
+    "massey": 0.184,
     "cbbd": 0.166
    },
    "tbasis": "conference"
@@ -40336,12 +40336,12 @@
     "avg": 143.16666666666666
    },
    "weights": {
-    "torvik": 0.165,
-    "hasla": 0.202,
-    "espn": 0.14,
-    "dratings": 0.181,
-    "massey": 0.148,
-    "cbbd": 0.164
+    "torvik": 0.164,
+    "hasla": 0.207,
+    "espn": 0.145,
+    "dratings": 0.189,
+    "massey": 0.153,
+    "cbbd": 0.143
    },
    "basis": "conference",
    "bench": {
@@ -40364,10 +40364,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.155,
+    "hasla": 0.153,
     "espn": 0.166,
-    "dratings": 0.161,
-    "massey": 0.185,
+    "dratings": 0.163,
+    "massey": 0.186,
     "cbbd": 0.166
    },
    "tbasis": "conference"
@@ -40551,11 +40551,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.155,
+    "hasla": 0.157,
     "espn": 0.198,
-    "dratings": 0.155,
-    "massey": 0.18,
-    "cbbd": 0.147
+    "dratings": 0.157,
+    "massey": 0.178,
+    "cbbd": 0.144
    },
    "basis": "conference",
    "bench": {
@@ -40577,12 +40577,12 @@
     }
    },
    "tweights": {
-    "torvik": 0.166,
-    "hasla": 0.165,
-    "espn": 0.166,
-    "dratings": 0.196,
-    "massey": 0.142,
-    "cbbd": 0.166
+    "torvik": 0.165,
+    "hasla": 0.178,
+    "espn": 0.165,
+    "dratings": 0.191,
+    "massey": 0.136,
+    "cbbd": 0.165
    },
    "tbasis": "conference"
   },
@@ -40658,11 +40658,11 @@
    },
    "weights": {
     "torvik": 0.165,
-    "hasla": 0.166,
-    "espn": 0.162,
-    "dratings": 0.179,
+    "hasla": 0.164,
+    "espn": 0.161,
+    "dratings": 0.18,
     "massey": 0.193,
-    "cbbd": 0.135
+    "cbbd": 0.137
    },
    "basis": "conference",
    "bench": {
@@ -40685,10 +40685,10 @@
    },
    "tweights": {
     "torvik": 0.166,
-    "hasla": 0.156,
+    "hasla": 0.154,
     "espn": 0.166,
-    "dratings": 0.183,
-    "massey": 0.161,
+    "dratings": 0.184,
+    "massey": 0.163,
     "cbbd": 0.166
    },
    "tbasis": "conference"
@@ -40696,7 +40696,7 @@
  },
  "standing_notes": [],
  "pending": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
    {
     "id": "2026-11-15-pepperdine-oregon",
@@ -40720,124 +40720,1782 @@
     "market": 13.5
    },
    {
-    "id": "2026-12-11-prairie-view-a-m-san-diego",
-    "away": "Prairie View A&M",
-    "home": "San Diego",
+    "id": "2026-12-12-west-georgia-vanderbilt",
+    "away": "West Georgia",
+    "home": "Vanderbilt",
     "neutral": false,
-    "margin": 14.6,
-    "p_home": 0.8862,
-    "total": 148.0,
-    "pick": "San Diego",
-    "hammer": {
-     "id": "2026-12-11-prairie-view-a-m-san-diego",
-     "team": "Prairie View A&M",
-     "side": "away",
-     "spread": 18.5,
-     "spread_home": -18.5,
-     "edge": 3.9,
-     "cover_p": 0.6264,
-     "agree": 4,
-     "n": 4
-    },
-    "sources": {
-     "espn": 14.28,
-     "dratings": 16.1,
-     "massey": 13.5,
-     "cbbd": 13.84
-    },
-    "src_totals": {
-     "dratings": 148.5,
-     "massey": 147.5
-    },
-    "market": 18.5
-   },
-   {
-    "id": "2026-12-11-montana-st-san-diego-st",
-    "away": "Montana St.",
-    "home": "San Diego St.",
-    "neutral": false,
-    "margin": 13.11,
-    "p_home": 0.8571,
-    "total": 148.0,
-    "pick": "San Diego St.",
+    "margin": 37.14,
+    "p_home": 0.9961,
+    "total": 152.9,
+    "pick": "Vanderbilt",
     "hammer": null,
     "sources": {
-     "espn": 10.07,
-     "dratings": 15.2,
-     "massey": 15.5,
-     "cbbd": 11.59
+     "hasla": 46.42,
+     "espn": 30.47,
+     "cbbd": 32.61
     },
     "src_totals": {
-     "dratings": 150.4,
-     "massey": 145.5
+     "hasla": 152.9
+    },
+    "market": 42.5
+   },
+   {
+    "id": "2026-12-12-florida-a-m-tulsa",
+    "away": "Florida A&M",
+    "home": "Tulsa",
+    "neutral": false,
+    "margin": 31.76,
+    "p_home": 0.9938,
+    "total": 136.8,
+    "pick": "Tulsa",
+    "hammer": null,
+    "sources": {
+     "hasla": 36.47,
+     "espn": 26.71,
+     "cbbd": 31.02
+    },
+    "src_totals": {
+     "hasla": 136.8
+    },
+    "market": 32.5
+   },
+   {
+    "id": "2026-12-12-winthrop-utah-st",
+    "away": "Winthrop",
+    "home": "Utah St.",
+    "neutral": false,
+    "margin": 32.32,
+    "p_home": 0.9927,
+    "total": 173.0,
+    "pick": "Utah St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 37.92,
+     "espn": 25.03,
+     "cbbd": 34.46
+    },
+    "src_totals": {
+     "hasla": 173.0
+    },
+    "market": 31.5
+   },
+   {
+    "id": "2026-12-12-louisiana-monroe-mississippi",
+    "away": "Louisiana Monroe",
+    "home": "Mississippi",
+    "neutral": true,
+    "margin": 30.73,
+    "p_home": 0.9914,
+    "total": 140.5,
+    "pick": "Mississippi",
+    "hammer": null,
+    "sources": {
+     "hasla": 35.47,
+     "espn": 26.23
+    },
+    "src_totals": {
+     "hasla": 140.5
+    },
+    "market": 30.5
+   },
+   {
+    "id": "2026-12-12-penn-st-illinois",
+    "away": "Penn St.",
+    "home": "Illinois",
+    "neutral": false,
+    "margin": 33.01,
+    "p_home": 0.9876,
+    "total": 180.5,
+    "pick": "Illinois",
+    "hammer": null,
+    "sources": {
+     "hasla": 40.93,
+     "espn": 24.07
+    },
+    "src_totals": {
+     "hasla": 180.5
+    },
+    "market": 30.5
+   },
+   {
+    "id": "2026-12-12-georgia-tech-florida",
+    "away": "Georgia Tech",
+    "home": "Florida",
+    "neutral": true,
+    "margin": 24.08,
+    "p_home": 0.9753,
+    "total": 155.9,
+    "pick": "Florida",
+    "hammer": null,
+    "sources": {
+     "hasla": 26.19,
+     "espn": 21.74
+    },
+    "src_totals": {
+     "hasla": 155.9
+    },
+    "market": 23.5
+   },
+   {
+    "id": "2026-12-12-usc-upstate-davidson",
+    "away": "USC Upstate",
+    "home": "Davidson",
+    "neutral": false,
+    "margin": 22.34,
+    "p_home": 0.9666,
+    "total": 136.6,
+    "pick": "Davidson",
+    "hammer": null,
+    "sources": {
+     "hasla": 24.81,
+     "espn": 20.7,
+     "cbbd": 21.36
+    },
+    "src_totals": {
+     "hasla": 136.6
+    },
+    "market": 22.5
+   },
+   {
+    "id": "2026-12-12-mercyhurst-syracuse",
+    "away": "Mercyhurst",
+    "home": "Syracuse",
+    "neutral": false,
+    "margin": 22.18,
+    "p_home": 0.9644,
+    "total": 137.4,
+    "pick": "Syracuse",
+    "hammer": null,
+    "sources": {
+     "hasla": 25.37,
+     "espn": 21.19,
+     "cbbd": 19.56
+    },
+    "src_totals": {
+     "hasla": 137.4
+    },
+    "market": 23.5
+   },
+   {
+    "id": "2026-12-12-canisius-duquesne",
+    "away": "Canisius",
+    "home": "Duquesne",
+    "neutral": false,
+    "margin": 20.58,
+    "p_home": 0.9514,
+    "total": 137.3,
+    "pick": "Duquesne",
+    "hammer": null,
+    "sources": {
+     "hasla": 24.49,
+     "espn": 17.82,
+     "cbbd": 18.76
+    },
+    "src_totals": {
+     "hasla": 137.3
+    },
+    "market": 21.5
+   },
+   {
+    "id": "2026-12-12-merrimack-michigan-st",
+    "away": "Merrimack",
+    "home": "Michigan St.",
+    "neutral": false,
+    "margin": 20.31,
+    "p_home": 0.9497,
+    "total": 132.3,
+    "pick": "Michigan St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 19.78,
+     "espn": 23.78,
+     "cbbd": 16.99
+    },
+    "src_totals": {
+     "hasla": 132.3
+    },
+    "market": 28.5
+   },
+   {
+    "id": "2026-12-12-fiu-xavier",
+    "away": "FIU",
+    "home": "Xavier",
+    "neutral": false,
+    "margin": 18.78,
+    "p_home": 0.9398,
+    "total": 154.5,
+    "pick": "Xavier",
+    "hammer": null,
+    "sources": {
+     "hasla": 20.04,
+     "espn": 18.69,
+     "cbbd": 17.55
+    },
+    "src_totals": {
+     "hasla": 154.5
+    },
+    "market": 23.5
+   },
+   {
+    "id": "2026-12-12-tennessee-tech-arizona",
+    "away": "Tennessee Tech",
+    "home": "Arizona",
+    "neutral": false,
+    "margin": 20.22,
+    "p_home": 0.9349,
+    "total": 173.7,
+    "pick": "Arizona",
+    "hammer": null,
+    "sources": {
+     "hasla": 26.31,
+     "espn": 21.19,
+     "cbbd": 12.31
+    },
+    "src_totals": {
+     "hasla": 173.7
+    },
+    "market": 24.5
+   },
+   {
+    "id": "2026-12-12-indiana-st-oregon",
+    "away": "Indiana St.",
+    "home": "Oregon",
+    "neutral": false,
+    "margin": 18.9,
+    "p_home": 0.9349,
+    "total": 153.3,
+    "pick": "Oregon",
+    "hammer": null,
+    "sources": {
+     "hasla": 23.33,
+     "espn": 15.58,
+     "cbbd": 17.64
+    },
+    "src_totals": {
+     "hasla": 153.3
+    },
+    "market": 20.5
+   },
+   {
+    "id": "2026-12-12-youngstown-st-south-carolina",
+    "away": "Youngstown St.",
+    "home": "South Carolina",
+    "neutral": false,
+    "margin": 17.95,
+    "p_home": 0.9293,
+    "total": 141.3,
+    "pick": "South Carolina",
+    "hammer": null,
+    "sources": {
+     "hasla": 20.7,
+     "espn": 17.06,
+     "cbbd": 16.15
+    },
+    "src_totals": {
+     "hasla": 141.3
+    },
+    "market": 17.5
+   },
+   {
+    "id": "2026-12-12-northwestern-michigan",
+    "away": "Northwestern",
+    "home": "Michigan",
+    "neutral": false,
+    "margin": 17.54,
+    "p_home": 0.921,
+    "total": 148.8,
+    "pick": "Michigan",
+    "hammer": null,
+    "sources": {
+     "hasla": 20.37,
+     "espn": 14.34
+    },
+    "src_totals": {
+     "hasla": 148.8
+    },
+    "market": 17.5
+   },
+   {
+    "id": "2026-12-12-ucf-indiana",
+    "away": "UCF",
+    "home": "Indiana",
+    "neutral": false,
+    "margin": 15.04,
+    "p_home": 0.8928,
+    "total": 158.0,
+    "pick": "Indiana",
+    "hammer": null,
+    "sources": {
+     "hasla": 16.21,
+     "espn": 13.72
+    },
+    "src_totals": {
+     "hasla": 158.0
+    },
+    "market": 12.5
+   },
+   {
+    "id": "2026-12-12-iu-indy-loyola-chicago",
+    "away": "IU Indy",
+    "home": "Loyola Chicago",
+    "neutral": false,
+    "margin": 14.37,
+    "p_home": 0.8834,
+    "total": 146.8,
+    "pick": "Loyola Chicago",
+    "hammer": null,
+    "sources": {
+     "hasla": 13.88,
+     "espn": 14.6,
+     "cbbd": 14.62
+    },
+    "src_totals": {
+     "hasla": 146.8
+    },
+    "market": 13.5
+   },
+   {
+    "id": "2026-12-12-texas-southern-georgia-st",
+    "away": "Texas Southern",
+    "home": "Georgia St.",
+    "neutral": false,
+    "margin": 14.23,
+    "p_home": 0.8811,
+    "total": 158.8,
+    "pick": "Georgia St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 13.99,
+     "espn": 13.9,
+     "cbbd": 14.95
+    },
+    "src_totals": {
+     "hasla": 158.8
     },
     "market": 14.5
    },
    {
-    "id": "2026-12-11-northern-iowa-uc-irvine",
-    "away": "Northern Iowa",
-    "home": "UC Irvine",
+    "id": "2026-12-12-clemson-tcu",
+    "away": "Clemson",
+    "home": "TCU",
     "neutral": false,
-    "margin": 9.77,
-    "p_home": 0.784,
-    "total": 143.7,
-    "pick": "UC Irvine",
+    "margin": 13.43,
+    "p_home": 0.8645,
+    "total": 145.1,
+    "pick": "TCU",
     "hammer": null,
     "sources": {
-     "espn": 11.73,
-     "dratings": 8.9,
-     "massey": 5.5,
-     "cbbd": 13.6
+     "hasla": 14.84,
+     "espn": 10.8,
+     "cbbd": 14.71
     },
     "src_totals": {
-     "dratings": 143.9,
-     "massey": 143.5
+     "hasla": 145.1
+    },
+    "market": 9.5
+   },
+   {
+    "id": "2026-12-12-stonehill-umass-lowell",
+    "away": "Stonehill",
+    "home": "UMass Lowell",
+    "neutral": false,
+    "margin": 13.23,
+    "p_home": 0.8623,
+    "total": 133.1,
+    "pick": "UMass Lowell",
+    "hammer": null,
+    "sources": {
+     "hasla": 11.27,
+     "espn": 14.09,
+     "cbbd": 14.4
+    },
+    "src_totals": {
+     "hasla": 133.1
+    },
+    "market": 9.5
+   },
+   {
+    "id": "2026-12-12-chicago-st-valparaiso",
+    "away": "Chicago St.",
+    "home": "Valparaiso",
+    "neutral": false,
+    "margin": 11.97,
+    "p_home": 0.8367,
+    "total": 141.4,
+    "pick": "Valparaiso",
+    "hammer": null,
+    "sources": {
+     "hasla": 11.16,
+     "espn": 14.87,
+     "cbbd": 10.53
+    },
+    "src_totals": {
+     "hasla": 141.4
+    },
+    "market": 15.5
+   },
+   {
+    "id": "2026-12-12-mississippi-st-marquette",
+    "away": "Mississippi St.",
+    "home": "Marquette",
+    "neutral": false,
+    "margin": 11.54,
+    "p_home": 0.83,
+    "total": 139.4,
+    "pick": "Marquette",
+    "hammer": null,
+    "sources": {
+     "hasla": 12.3,
+     "espn": 12.13,
+     "cbbd": 10.11
+    },
+    "src_totals": {
+     "hasla": 139.4
+    },
+    "market": 8.5
+   },
+   {
+    "id": "2026-12-12-southern-utah-san-jose-st",
+    "away": "Southern Utah",
+    "home": "San Jose St.",
+    "neutral": false,
+    "margin": 11.62,
+    "p_home": 0.8275,
+    "total": 153.6,
+    "pick": "San Jose St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 12.68,
+     "espn": 8.19,
+     "cbbd": 14.02
+    },
+    "src_totals": {
+     "hasla": 153.6
+    },
+    "market": 13.5
+   },
+   {
+    "id": "2026-12-12-texas-a-m-corpus-chris-boise-st",
+    "away": "Texas A&M Corpus Chris",
+    "home": "Boise St.",
+    "neutral": false,
+    "margin": 11.67,
+    "p_home": 0.8273,
+    "total": 161.0,
+    "pick": "Boise St.",
+    "hammer": {
+     "id": "2026-12-12-texas-a-m-corpus-chris-boise-st",
+     "team": "Texas A&M Corpus Chris",
+     "side": "away",
+     "spread": 17.5,
+     "spread_home": -17.5,
+     "edge": 5.83,
+     "cover_p": 0.6813,
+     "agree": 3,
+     "n": 3
+    },
+    "sources": {
+     "hasla": 14.9,
+     "espn": 12.03,
+     "cbbd": 8.07
+    },
+    "src_totals": {
+     "hasla": 161.0
+    },
+    "market": 17.5
+   },
+   {
+    "id": "2026-12-12-central-arkansas-colorado",
+    "away": "Central Arkansas",
+    "home": "Colorado",
+    "neutral": false,
+    "margin": 11.33,
+    "p_home": 0.8264,
+    "total": 143.7,
+    "pick": "Colorado",
+    "hammer": null,
+    "sources": {
+     "hasla": 11.1,
+     "espn": 11.59
+    },
+    "src_totals": {
+     "hasla": 143.7
+    },
+    "market": 10.5
+   },
+   {
+    "id": "2026-12-12-vcu-florida-atlantic",
+    "away": "VCU",
+    "home": "Florida Atlantic",
+    "neutral": true,
+    "margin": -10.94,
+    "p_home": 0.1896,
+    "total": 163.6,
+    "pick": "VCU",
+    "hammer": null,
+    "sources": {
+     "hasla": -9.78,
+     "espn": -14.87,
+     "cbbd": -7.44
+    },
+    "src_totals": {
+     "hasla": 163.6
+    },
+    "market": -10.5
+   },
+   {
+    "id": "2026-12-12-uab-western-kentucky",
+    "away": "UAB",
+    "home": "Western Kentucky",
+    "neutral": false,
+    "margin": 10.77,
+    "p_home": 0.8082,
+    "total": 154.4,
+    "pick": "Western Kentucky",
+    "hammer": null,
+    "sources": {
+     "hasla": 13.56,
+     "espn": 7.2,
+     "cbbd": 12.14
+    },
+    "src_totals": {
+     "hasla": 154.4
+    },
+    "market": 6.5
+   },
+   {
+    "id": "2026-12-12-southeastern-louisiana-hawaii",
+    "away": "Southeastern Louisiana",
+    "home": "Hawaii",
+    "neutral": false,
+    "margin": 9.23,
+    "p_home": 0.778,
+    "total": 133.6,
+    "pick": "Hawaii",
+    "hammer": null,
+    "sources": {
+     "hasla": 8.61,
+     "espn": 9.78
+    },
+    "src_totals": {
+     "hasla": 133.6
     },
     "market": 11.5
    },
    {
-    "id": "2026-12-11-grand-canyon-memphis",
-    "away": "Grand Canyon",
-    "home": "Memphis",
+    "id": "2026-12-12-louisiana-oral-roberts",
+    "away": "Louisiana",
+    "home": "Oral Roberts",
     "neutral": false,
-    "margin": 3.84,
-    "p_home": 0.6239,
-    "total": 156.7,
-    "pick": "Memphis",
+    "margin": 8.9,
+    "p_home": 0.7663,
+    "total": 137.3,
+    "pick": "Oral Roberts",
     "hammer": null,
     "sources": {
-     "espn": 1.7,
-     "dratings": 5.9,
-     "massey": 3.5,
-     "cbbd": 4.35
+     "hasla": 11.27,
+     "espn": 6.86
     },
     "src_totals": {
-     "dratings": 158.3,
-     "massey": 154.5
+     "hasla": 137.3
+    },
+    "market": 5.5
+   },
+   {
+    "id": "2026-12-12-miami-oh-high-point",
+    "away": "Miami OH",
+    "home": "High Point",
+    "neutral": true,
+    "margin": 8.48,
+    "p_home": 0.7571,
+    "total": 155.9,
+    "pick": "High Point",
+    "hammer": null,
+    "sources": {
+     "hasla": 6.73,
+     "espn": 10.11
+    },
+    "src_totals": {
+     "hasla": 155.9
+    },
+    "market": 9.5
+   },
+   {
+    "id": "2026-12-12-cal-st-fullerton-byu",
+    "away": "Cal St. Fullerton",
+    "home": "BYU",
+    "neutral": false,
+    "margin": 16.44,
+    "p_home": 0.8998,
+    "total": null,
+    "pick": "BYU",
+    "hammer": null,
+    "sources": {
+     "espn": 20.86,
+     "cbbd": 11.98
+    },
+    "src_totals": {},
+    "market": 21.5
+   },
+   {
+    "id": "2026-12-12-arkansas-pine-bluff-eastern-illinois",
+    "away": "Arkansas Pine Bluff",
+    "home": "Eastern Illinois",
+    "neutral": false,
+    "margin": 14.0,
+    "p_home": 0.8759,
+    "total": null,
+    "pick": "Eastern Illinois",
+    "hammer": null,
+    "sources": {
+     "espn": 12.6,
+     "cbbd": 15.3
+    },
+    "src_totals": {},
+    "market": 13.5
+   },
+   {
+    "id": "2026-12-12-oklahoma-st-oklahoma",
+    "away": "Oklahoma St.",
+    "home": "Oklahoma",
+    "neutral": true,
+    "margin": -13.7,
+    "p_home": 0.1553,
+    "total": 138.8,
+    "pick": "Oklahoma St.",
+    "hammer": null,
+    "sources": {
+     "hasla": -19.47,
+     "espn": -7.24
+    },
+    "src_totals": {
+     "hasla": 138.8
+    },
+    "market": -6.5
+   },
+   {
+    "id": "2026-12-12-siena-albany",
+    "away": "Siena",
+    "home": "Albany",
+    "neutral": false,
+    "margin": -11.43,
+    "p_home": 0.1807,
+    "total": 170.4,
+    "pick": "Siena",
+    "hammer": null,
+    "sources": {
+     "hasla": -15.64,
+     "espn": -7.41,
+     "cbbd": -10.07
+    },
+    "src_totals": {
+     "hasla": 170.4
+    },
+    "market": -10.5
+   },
+   {
+    "id": "2026-12-12-north-carolina-a-t-furman",
+    "away": "North Carolina A&T",
+    "home": "Furman",
+    "neutral": false,
+    "margin": 10.42,
+    "p_home": 0.797,
+    "total": null,
+    "pick": "Furman",
+    "hammer": null,
+    "sources": {
+     "espn": 13.43,
+     "cbbd": 6.47
+    },
+    "src_totals": {},
+    "market": 11.5
+   },
+   {
+    "id": "2026-12-12-sam-houston-st-nevada",
+    "away": "Sam Houston St.",
+    "home": "Nevada",
+    "neutral": false,
+    "margin": 8.78,
+    "p_home": 0.7599,
+    "total": 148.8,
+    "pick": "Nevada",
+    "hammer": null,
+    "sources": {
+     "hasla": 9.69,
+     "espn": 11.73,
+     "cbbd": 4.36
+    },
+    "src_totals": {
+     "hasla": 148.8
+    },
+    "market": 13.5
+   },
+   {
+    "id": "2026-12-12-north-dakota-csun",
+    "away": "North Dakota",
+    "home": "CSUN",
+    "neutral": false,
+    "margin": 8.41,
+    "p_home": 0.7574,
+    "total": null,
+    "pick": "CSUN",
+    "hammer": null,
+    "sources": {
+     "espn": 8.41
+    },
+    "src_totals": {},
+    "market": 9.5
+   },
+   {
+    "id": "2026-12-12-elon-richmond",
+    "away": "Elon",
+    "home": "Richmond",
+    "neutral": false,
+    "margin": 7.97,
+    "p_home": 0.7442,
+    "total": 147.0,
+    "pick": "Richmond",
+    "hammer": null,
+    "sources": {
+     "hasla": 6.97,
+     "espn": 10.03,
+     "cbbd": 6.61
+    },
+    "src_totals": {
+     "hasla": 147.0
+    },
+    "market": 7.5
+   },
+   {
+    "id": "2026-12-12-missouri-st-tarleton-st",
+    "away": "Missouri St.",
+    "home": "Tarleton St.",
+    "neutral": false,
+    "margin": 7.71,
+    "p_home": 0.7386,
+    "total": null,
+    "pick": "Tarleton St.",
+    "hammer": null,
+    "sources": {
+     "espn": 8.08,
+     "cbbd": 7.22
+    },
+    "src_totals": {},
+    "market": 7.5
+   },
+   {
+    "id": "2026-12-12-old-dominion-george-mason",
+    "away": "Old Dominion",
+    "home": "George Mason",
+    "neutral": false,
+    "margin": 7.79,
+    "p_home": 0.7359,
+    "total": 128.8,
+    "pick": "George Mason",
+    "hammer": null,
+    "sources": {
+     "hasla": 6.14,
+     "espn": 11.35,
+     "cbbd": 5.1
+    },
+    "src_totals": {
+     "hasla": 128.8
+    },
+    "market": 11.5
+   },
+   {
+    "id": "2026-12-12-northern-illinois-lindenwood",
+    "away": "Northern Illinois",
+    "home": "Lindenwood",
+    "neutral": false,
+    "margin": -8.14,
+    "p_home": 0.2651,
+    "total": 151.7,
+    "pick": "Northern Illinois",
+    "hammer": null,
+    "sources": {
+     "hasla": -12.15,
+     "espn": -1.09,
+     "cbbd": -10.1
+    },
+    "src_totals": {
+     "hasla": 151.7
+    },
+    "market": -5.5
+   },
+   {
+    "id": "2026-12-12-idaho-south-dakota-st",
+    "away": "Idaho",
+    "home": "South Dakota St.",
+    "neutral": false,
+    "margin": 7.03,
+    "p_home": 0.7198,
+    "total": 150.7,
+    "pick": "South Dakota St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 7.37,
+     "espn": 6.1,
+     "cbbd": 7.61
+    },
+    "src_totals": {
+     "hasla": 150.7
+    },
+    "market": 4.5
+   },
+   {
+    "id": "2026-12-12-st-john-s-alabama",
+    "away": "St. John's",
+    "home": "Alabama",
+    "neutral": true,
+    "margin": -7.15,
+    "p_home": 0.2803,
+    "total": 173.6,
+    "pick": "St. John's",
+    "hammer": null,
+    "sources": {
+     "hasla": -8.6,
+     "espn": -3.77,
+     "cbbd": -8.92
+    },
+    "src_totals": {
+     "hasla": 173.6
+    },
+    "market": -3.5
+   },
+   {
+    "id": "2026-12-12-princeton-liu",
+    "away": "Princeton",
+    "home": "LIU",
+    "neutral": false,
+    "margin": -6.58,
+    "p_home": 0.2941,
+    "total": 136.8,
+    "pick": "Princeton",
+    "hammer": null,
+    "sources": {
+     "hasla": -4.6,
+     "espn": -8.27,
+     "cbbd": -6.79
+    },
+    "src_totals": {
+     "hasla": 136.8
+    },
+    "market": -5.5
+   },
+   {
+    "id": "2026-12-12-unc-wilmington-georgia-southern",
+    "away": "UNC Wilmington",
+    "home": "Georgia Southern",
+    "neutral": false,
+    "margin": -6.39,
+    "p_home": 0.2981,
+    "total": 161.8,
+    "pick": "UNC Wilmington",
+    "hammer": null,
+    "sources": {
+     "hasla": -6.75,
+     "espn": -6.07
+    },
+    "src_totals": {
+     "hasla": 161.8
+    },
+    "market": -7.5
+   },
+   {
+    "id": "2026-12-12-central-michigan-eastern-michigan",
+    "away": "Central Michigan",
+    "home": "Eastern Michigan",
+    "neutral": false,
+    "margin": 6.34,
+    "p_home": 0.6994,
+    "total": 148.8,
+    "pick": "Eastern Michigan",
+    "hammer": null,
+    "sources": {
+     "hasla": 4.98,
+     "espn": 8.16,
+     "cbbd": 5.58
+    },
+    "src_totals": {
+     "hasla": 148.8
+    },
+    "market": 6.5
+   },
+   {
+    "id": "2026-12-12-campbell-gardner-webb",
+    "away": "Campbell",
+    "home": "Gardner Webb",
+    "neutral": false,
+    "margin": -6.07,
+    "p_home": 0.3077,
+    "total": 152.1,
+    "pick": "Campbell",
+    "hammer": null,
+    "sources": {
+     "hasla": -5.16,
+     "espn": -6.9
+    },
+    "src_totals": {
+     "hasla": 152.1
+    },
+    "market": -7.5
+   },
+   {
+    "id": "2026-12-12-north-florida-south-dakota",
+    "away": "North Florida",
+    "home": "South Dakota",
+    "neutral": false,
+    "margin": 5.9,
+    "p_home": 0.6866,
+    "total": 155.3,
+    "pick": "South Dakota",
+    "hammer": null,
+    "sources": {
+     "hasla": 4.83,
+     "espn": 7.94,
+     "cbbd": 4.69
+    },
+    "src_totals": {
+     "hasla": 155.3
+    },
+    "market": 6.5
+   },
+   {
+    "id": "2026-12-12-la-salle-stony-brook",
+    "away": "La Salle",
+    "home": "Stony Brook",
+    "neutral": false,
+    "margin": 5.76,
+    "p_home": 0.6818,
+    "total": 144.6,
+    "pick": "Stony Brook",
+    "hammer": null,
+    "sources": {
+     "hasla": 3.85,
+     "espn": 5.75,
+     "cbbd": 8.1
+    },
+    "src_totals": {
+     "hasla": 144.6
+    },
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-toledo-western-michigan",
+    "away": "Toledo",
+    "home": "Western Michigan",
+    "neutral": false,
+    "margin": 5.69,
+    "p_home": 0.6796,
+    "total": 146.5,
+    "pick": "Western Michigan",
+    "hammer": null,
+    "sources": {
+     "hasla": 4.04,
+     "espn": 5.44,
+     "cbbd": 8.53
+    },
+    "src_totals": {
+     "hasla": 146.5
+    },
+    "market": 2.5
+   },
+   {
+    "id": "2026-12-12-massachusetts-kent-st",
+    "away": "Massachusetts",
+    "home": "Kent St.",
+    "neutral": false,
+    "margin": 5.6,
+    "p_home": 0.6781,
+    "total": 137.5,
+    "pick": "Kent St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 4.31,
+     "espn": 6.86
+    },
+    "src_totals": {
+     "hasla": 137.5
+    },
+    "market": 5.5
+   },
+   {
+    "id": "2026-12-12-colgate-iona",
+    "away": "Colgate",
+    "home": "Iona",
+    "neutral": false,
+    "margin": -5.36,
+    "p_home": 0.3298,
+    "total": 124.5,
+    "pick": "Colgate",
+    "hammer": null,
+    "sources": {
+     "hasla": -7.51,
+     "espn": -3.53,
+     "cbbd": -4.46
+    },
+    "src_totals": {
+     "hasla": 124.5
+    },
+    "market": -1.5
+   },
+   {
+    "id": "2026-12-12-seton-hall-rutgers",
+    "away": "Seton Hall",
+    "home": "Rutgers",
+    "neutral": false,
+    "margin": 5.3,
+    "p_home": 0.6675,
+    "total": 142.7,
+    "pick": "Rutgers",
+    "hammer": null,
+    "sources": {
+     "hasla": 8.2,
+     "espn": 3.18,
+     "cbbd": 4.13
+    },
+    "src_totals": {
+     "hasla": 142.7
+    },
+    "market": 2.5
+   },
+   {
+    "id": "2026-12-12-norfolk-st-hampton",
+    "away": "Norfolk St.",
+    "home": "Hampton",
+    "neutral": false,
+    "margin": 4.94,
+    "p_home": 0.659,
+    "total": 132.9,
+    "pick": "Hampton",
+    "hammer": null,
+    "sources": {
+     "hasla": 4.58,
+     "espn": 4.85,
+     "cbbd": 5.48
+    },
+    "src_totals": {
+     "hasla": 132.9
+    },
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-missouri-nebraska",
+    "away": "Missouri",
+    "home": "Nebraska",
+    "neutral": true,
+    "margin": 4.93,
+    "p_home": 0.6583,
+    "total": 147.0,
+    "pick": "Nebraska",
+    "hammer": null,
+    "sources": {
+     "hasla": 5.57,
+     "espn": 5.5,
+     "cbbd": 3.48
+    },
+    "src_totals": {
+     "hasla": 147.0
+    },
+    "market": 5.5
+   },
+   {
+    "id": "2026-12-12-montana-cal-poly",
+    "away": "Montana",
+    "home": "Cal Poly",
+    "neutral": false,
+    "margin": 4.94,
+    "p_home": 0.657,
+    "total": 150.5,
+    "pick": "Cal Poly",
+    "hammer": null,
+    "sources": {
+     "hasla": 3.98,
+     "espn": 3.53,
+     "cbbd": 7.94
+    },
+    "src_totals": {
+     "hasla": 150.5
+    },
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-longwood-delaware-st",
+    "away": "Longwood",
+    "home": "Delaware St.",
+    "neutral": false,
+    "margin": -4.82,
+    "p_home": 0.3456,
+    "total": 148.7,
+    "pick": "Longwood",
+    "hammer": null,
+    "sources": {
+     "hasla": -4.89,
+     "espn": -6.17,
+     "cbbd": -2.67
+    },
+    "src_totals": {
+     "hasla": 148.7
+    },
+    "market": -6.5
+   },
+   {
+    "id": "2026-12-12-st-bonaventure-temple",
+    "away": "St. Bonaventure",
+    "home": "Temple",
+    "neutral": true,
+    "margin": -4.96,
+    "p_home": 0.3464,
+    "total": 146.4,
+    "pick": "St. Bonaventure",
+    "hammer": null,
+    "sources": {
+     "hasla": -5.97,
+     "espn": -0.61,
+     "cbbd": -9.21
+    },
+    "src_totals": {
+     "hasla": 146.4
+    },
+    "market": -2.5
+   },
+   {
+    "id": "2026-12-12-florida-st-texas-a-m",
+    "away": "Florida St.",
+    "home": "Texas A&M",
+    "neutral": true,
+    "margin": 4.67,
+    "p_home": 0.6495,
+    "total": 177.3,
+    "pick": "Texas A&M",
+    "hammer": null,
+    "sources": {
+     "hasla": 3.13,
+     "espn": 6.37
+    },
+    "src_totals": {
+     "hasla": 177.3
+    },
+    "market": 5.5
+   },
+   {
+    "id": "2026-12-12-umbc-wagner",
+    "away": "UMBC",
+    "home": "Wagner",
+    "neutral": false,
+    "margin": 3.74,
+    "p_home": 0.6215,
+    "total": 127.8,
+    "pick": "Wagner",
+    "hammer": null,
+    "sources": {
+     "hasla": 2.5,
+     "espn": 4.88,
+     "cbbd": 3.95
+    },
+    "src_totals": {
+     "hasla": 127.8
+    },
+    "market": -1.5
+   },
+   {
+    "id": "2026-12-12-southern-illinois-little-rock",
+    "away": "Southern Illinois",
+    "home": "Little Rock",
+    "neutral": false,
+    "margin": -3.69,
+    "p_home": 0.3798,
+    "total": null,
+    "pick": "Southern Illinois",
+    "hammer": null,
+    "sources": {
+     "espn": -3.21,
+     "cbbd": -4.27
+    },
+    "src_totals": {},
+    "market": -3.5
+   },
+   {
+    "id": "2026-12-12-rhode-island-tulane",
+    "away": "Rhode Island",
+    "home": "Tulane",
+    "neutral": false,
+    "margin": -3.42,
+    "p_home": 0.3883,
+    "total": null,
+    "pick": "Rhode Island",
+    "hammer": null,
+    "sources": {
+     "espn": -3.42
+    },
+    "src_totals": {},
+    "market": -3.5
+   },
+   {
+    "id": "2026-12-12-boston-university-maine",
+    "away": "Boston University",
+    "home": "Maine",
+    "neutral": false,
+    "margin": -3.31,
+    "p_home": 0.3919,
+    "total": 136.3,
+    "pick": "Boston University",
+    "hammer": null,
+    "sources": {
+     "hasla": -3.99,
+     "espn": -2.58
+    },
+    "src_totals": {
+     "hasla": 136.3
+    },
+    "market": -4.5
+   },
+   {
+    "id": "2026-12-12-kansas-connecticut",
+    "away": "Kansas",
+    "home": "Connecticut",
+    "neutral": false,
+    "margin": 3.03,
+    "p_home": 0.5994,
+    "total": 145.2,
+    "pick": "Connecticut",
+    "hammer": null,
+    "sources": {
+     "hasla": 3.0,
+     "espn": 3.07
+    },
+    "src_totals": {
+     "hasla": 145.2
+    },
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-depaul-saint-louis",
+    "away": "DePaul",
+    "home": "Saint Louis",
+    "neutral": false,
+    "margin": 3.04,
+    "p_home": 0.5985,
+    "total": 142.4,
+    "pick": "Saint Louis",
+    "hammer": null,
+    "sources": {
+     "hasla": 3.07,
+     "espn": 5.25,
+     "cbbd": 0.64
+    },
+    "src_totals": {
+     "hasla": 142.4
+    },
+    "market": 2.5
+   },
+   {
+    "id": "2026-12-12-butler-providence",
+    "away": "Butler",
+    "home": "Providence",
+    "neutral": false,
+    "margin": 2.87,
+    "p_home": 0.5915,
+    "total": 141.0,
+    "pick": "Providence",
+    "hammer": null,
+    "sources": {
+     "hasla": 0.18,
+     "espn": 7.1,
+     "cbbd": 1.59
+    },
+    "src_totals": {
+     "hasla": 141.0
+    },
+    "market": 7.5
+   },
+   {
+    "id": "2026-12-12-samford-presbyterian",
+    "away": "Samford",
+    "home": "Presbyterian",
+    "neutral": false,
+    "margin": -2.5,
+    "p_home": 0.4187,
+    "total": 153.9,
+    "pick": "Samford",
+    "hammer": null,
+    "sources": {
+     "hasla": -4.62,
+     "espn": -0.11,
+     "cbbd": -3.12
+    },
+    "src_totals": {
+     "hasla": 153.9
+    },
+    "market": -2.5
+   },
+   {
+    "id": "2026-12-12-kansas-city-southeast-missouri",
+    "away": "Kansas City",
+    "home": "Southeast Missouri",
+    "neutral": false,
+    "margin": -2.31,
+    "p_home": 0.4254,
+    "total": 154.6,
+    "pick": "Kansas City",
+    "hammer": null,
+    "sources": {
+     "hasla": -4.84,
+     "espn": 0.64,
+     "cbbd": -2.54
+    },
+    "src_totals": {
+     "hasla": 154.6
     },
     "market": 1.5
    },
    {
-    "id": "2026-12-11-lamar-oregon-st",
-    "away": "Lamar",
-    "home": "Oregon St.",
+    "id": "2026-12-12-george-washington-boston-college",
+    "away": "George Washington",
+    "home": "Boston College",
     "neutral": false,
-    "margin": 12.23,
-    "p_home": 0.8427,
-    "total": 152.7,
-    "pick": "Oregon St.",
+    "margin": 1.86,
+    "p_home": 0.561,
+    "total": 137.4,
+    "pick": "Boston College",
     "hammer": null,
     "sources": {
-     "espn": 12.44,
-     "dratings": 14.2,
-     "massey": 12.5,
-     "cbbd": 9.86
+     "hasla": 0.4,
+     "espn": 3.71,
+     "cbbd": 1.42
     },
     "src_totals": {
-     "dratings": 153.6,
-     "massey": 151.5
+     "hasla": 137.4
     },
-    "market": 12.5
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-hofstra-quinnipiac",
+    "away": "Hofstra",
+    "home": "Quinnipiac",
+    "neutral": false,
+    "margin": -1.86,
+    "p_home": 0.4394,
+    "total": 132.3,
+    "pick": "Hofstra",
+    "hammer": null,
+    "sources": {
+     "hasla": -3.92,
+     "espn": -1.62,
+     "cbbd": 0.55
+    },
+    "src_totals": {
+     "hasla": 132.3
+    },
+    "market": -2.5
+   },
+   {
+    "id": "2026-12-12-illinois-chicago-milwaukee",
+    "away": "Illinois Chicago",
+    "home": "Milwaukee",
+    "neutral": false,
+    "margin": -1.82,
+    "p_home": 0.4414,
+    "total": 142.9,
+    "pick": "Illinois Chicago",
+    "hammer": null,
+    "sources": {
+     "hasla": -0.88,
+     "espn": -5.34,
+     "cbbd": 0.56
+    },
+    "src_totals": {
+     "hasla": 142.9
+    },
+    "market": -5.5
+   },
+   {
+    "id": "2026-12-12-villanova-wisconsin",
+    "away": "Villanova",
+    "home": "Wisconsin",
+    "neutral": true,
+    "margin": -1.47,
+    "p_home": 0.4516,
+    "total": 138.1,
+    "pick": "Villanova",
+    "hammer": null,
+    "sources": {
+     "hasla": -2.42,
+     "espn": -0.42
+    },
+    "src_totals": {
+     "hasla": 138.1
+    },
+    "market": -4.5
+   },
+   {
+    "id": "2026-12-12-ohio-st-notre-dame",
+    "away": "Ohio St.",
+    "home": "Notre Dame",
+    "neutral": false,
+    "margin": 1.47,
+    "p_home": 0.5479,
+    "total": 151.7,
+    "pick": "Notre Dame",
+    "hammer": null,
+    "sources": {
+     "hasla": 3.42,
+     "espn": -0.39
+    },
+    "src_totals": {
+     "hasla": 151.7
+    },
+    "market": -1.5
+   },
+   {
+    "id": "2026-12-12-utah-valley-pacific",
+    "away": "Utah Valley",
+    "home": "Pacific",
+    "neutral": false,
+    "margin": 1.31,
+    "p_home": 0.5429,
+    "total": 145.7,
+    "pick": "Pacific",
+    "hammer": null,
+    "sources": {
+     "hasla": -0.41,
+     "espn": 3.01
+    },
+    "src_totals": {
+     "hasla": 145.7
+    },
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-gonzaga-creighton",
+    "away": "Gonzaga",
+    "home": "Creighton",
+    "neutral": false,
+    "margin": -1.3,
+    "p_home": 0.4572,
+    "total": 158.9,
+    "pick": "Gonzaga",
+    "hammer": null,
+    "sources": {
+     "hasla": -1.49,
+     "espn": -0.67,
+     "cbbd": -1.68
+    },
+    "src_totals": {
+     "hasla": 158.9
+    },
+    "market": -1.5
+   },
+   {
+    "id": "2026-12-12-stephen-f-austin-louisiana-tech",
+    "away": "Stephen F. Austin",
+    "home": "Louisiana Tech",
+    "neutral": false,
+    "margin": -1.3,
+    "p_home": 0.4573,
+    "total": 144.2,
+    "pick": "Stephen F. Austin",
+    "hammer": null,
+    "sources": {
+     "hasla": -3.34,
+     "espn": -0.83,
+     "cbbd": 0.3
+    },
+    "src_totals": {
+     "hasla": 144.2
+    },
+    "market": 1.5
+   },
+   {
+    "id": "2026-12-12-miami-fl-texas",
+    "away": "Miami FL",
+    "home": "Texas",
+    "neutral": true,
+    "margin": -1.02,
+    "p_home": 0.4662,
+    "total": 149.0,
+    "pick": "Miami FL",
+    "hammer": null,
+    "sources": {
+     "hasla": -1.44,
+     "espn": -0.56
+    },
+    "src_totals": {
+     "hasla": 149.0
+    },
+    "market": 1.5
+   },
+   {
+    "id": "2026-12-12-north-carolina-georgetown",
+    "away": "North Carolina",
+    "home": "Georgetown",
+    "neutral": false,
+    "margin": -0.99,
+    "p_home": 0.4675,
+    "total": 166.0,
+    "pick": "North Carolina",
+    "hammer": null,
+    "sources": {
+     "hasla": -1.17,
+     "espn": -2.18,
+     "cbbd": 0.74
+    },
+    "src_totals": {
+     "hasla": 166.0
+    },
+    "market": 1.5
+   },
+   {
+    "id": "2026-12-12-saint-mary-s-new-mexico",
+    "away": "Saint Mary's",
+    "home": "New Mexico",
+    "neutral": false,
+    "margin": 0.94,
+    "p_home": 0.5308,
+    "total": 160.6,
+    "pick": "New Mexico",
+    "hammer": null,
+    "sources": {
+     "hasla": -1.38,
+     "espn": 2.35,
+     "cbbd": 1.94
+    },
+    "src_totals": {
+     "hasla": 160.6
+    },
+    "market": 5.5
+   },
+   {
+    "id": "2026-12-12-san-francisco-fresno-st",
+    "away": "San Francisco",
+    "home": "Fresno St.",
+    "neutral": false,
+    "margin": 0.78,
+    "p_home": 0.5257,
+    "total": 145.3,
+    "pick": "Fresno St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 1.93,
+     "espn": -0.42
+    },
+    "src_totals": {
+     "hasla": 145.3
+    },
+    "market": 2.5
+   },
+   {
+    "id": "2026-12-12-south-florida-dayton",
+    "away": "South Florida",
+    "home": "Dayton",
+    "neutral": false,
+    "margin": 0.65,
+    "p_home": 0.5212,
+    "total": 152.9,
+    "pick": "Dayton",
+    "hammer": null,
+    "sources": {
+     "hasla": 0.77,
+     "espn": 2.38,
+     "cbbd": -1.72
+    },
+    "src_totals": {
+     "hasla": 152.9
+    },
+    "market": 2.5
+   },
+   {
+    "id": "2026-12-12-louisville-kentucky",
+    "away": "Louisville",
+    "home": "Kentucky",
+    "neutral": false,
+    "margin": 0.44,
+    "p_home": 0.5146,
+    "total": 151.6,
+    "pick": "Kentucky",
+    "hammer": null,
+    "sources": {
+     "hasla": 1.22,
+     "espn": -0.42
+    },
+    "src_totals": {
+     "hasla": 151.6
+    },
+    "market": -2.5
+   },
+   {
+    "id": "2026-12-12-minnesota-smu",
+    "away": "Minnesota",
+    "home": "SMU",
+    "neutral": true,
+    "margin": -0.39,
+    "p_home": 0.4871,
+    "total": 138.3,
+    "pick": "Minnesota",
+    "hammer": null,
+    "sources": {
+     "hasla": 0.24,
+     "espn": -1.28
+    },
+    "src_totals": {
+     "hasla": 138.3
+    },
+    "market": -1.5
+   },
+   {
+    "id": "2026-12-12-santa-clara-murray-st",
+    "away": "Santa Clara",
+    "home": "Murray St.",
+    "neutral": true,
+    "margin": 0.19,
+    "p_home": 0.506,
+    "total": 161.6,
+    "pick": "Murray St.",
+    "hammer": null,
+    "sources": {
+     "hasla": -3.2,
+     "espn": 0.19,
+     "cbbd": 3.87
+    },
+    "src_totals": {
+     "hasla": 161.6
+    },
+    "market": 3.5
+   },
+   {
+    "id": "2026-12-12-east-tennessee-st-jacksonville-st",
+    "away": "East Tennessee St.",
+    "home": "Jacksonville St.",
+    "neutral": false,
+    "margin": 0.18,
+    "p_home": 0.5058,
+    "total": 136.0,
+    "pick": "Jacksonville St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 0.67,
+     "espn": 0.61,
+     "cbbd": -0.98
+    },
+    "src_totals": {
+     "hasla": 136.0
+    },
+    "market": -1.5
+   },
+   {
+    "id": "2026-12-12-uc-riverside-california",
+    "away": "UC Riverside",
+    "home": "California",
+    "neutral": false,
+    "margin": 11.86,
+    "p_home": 0.7859,
+    "total": 149.6,
+    "pick": "California",
+    "hammer": null,
+    "sources": {
+     "hasla": 19.4,
+     "espn": 13.54,
+     "cbbd": -1.66
+    },
+    "src_totals": {
+     "hasla": 149.6
+    },
+    "market": 15.5
+   },
+   {
+    "id": "2026-12-12-yale-uc-santa-barbara",
+    "away": "Yale",
+    "home": "UC Santa Barbara",
+    "neutral": true,
+    "margin": 8.34,
+    "p_home": 0.7522,
+    "total": null,
+    "pick": "UC Santa Barbara",
+    "hammer": null,
+    "sources": {
+     "espn": 6.46,
+     "cbbd": 10.71
+    },
+    "src_totals": {},
+    "market": 7.5
+   },
+   {
+    "id": "2026-12-12-purdue-fort-wayne-buffalo",
+    "away": "Purdue Fort Wayne",
+    "home": "Buffalo",
+    "neutral": false,
+    "margin": 8.21,
+    "p_home": 0.7504,
+    "total": null,
+    "pick": "Buffalo",
+    "hammer": null,
+    "sources": {
+     "espn": 6.6,
+     "cbbd": 9.84
+    },
+    "src_totals": {},
+    "market": 6.5
+   },
+   {
+    "id": "2026-12-12-washington-st-unlv",
+    "away": "Washington St.",
+    "home": "UNLV",
+    "neutral": true,
+    "margin": 5.75,
+    "p_home": 0.6816,
+    "total": 156.2,
+    "pick": "UNLV",
+    "hammer": null,
+    "sources": {
+     "hasla": 7.29,
+     "espn": 6.73,
+     "cbbd": 3.32
+    },
+    "src_totals": {
+     "hasla": 156.2
+    },
+    "market": 5.5
+   },
+   {
+    "id": "2026-12-12-arkansas-st-st-thomas",
+    "away": "Arkansas St.",
+    "home": "St. Thomas",
+    "neutral": false,
+    "margin": 5.16,
+    "p_home": 0.6656,
+    "total": 170.0,
+    "pick": "St. Thomas",
+    "hammer": null,
+    "sources": {
+     "hasla": 4.31,
+     "espn": 6.04,
+     "cbbd": 4.99
+    },
+    "src_totals": {
+     "hasla": 170.0
+    },
+    "market": 2.5
+   },
+   {
+    "id": "2026-12-12-dartmouth-new-hampshire",
+    "away": "Dartmouth",
+    "home": "New Hampshire",
+    "neutral": false,
+    "margin": 2.66,
+    "p_home": 0.5873,
+    "total": 137.1,
+    "pick": "New Hampshire",
+    "hammer": null,
+    "sources": {
+     "hasla": 2.83,
+     "espn": 2.1,
+     "cbbd": 3.2
+    },
+    "src_totals": {
+     "hasla": 137.1
+    },
+    "market": -1.5
    }
   ]
  },
@@ -41303,6 +42961,13 @@
    "w": 6,
    "l": 3,
    "mae": 8.6
+  },
+  {
+   "date": "2026-12-11",
+   "graded": 5,
+   "w": 4,
+   "l": 1,
+   "mae": 7.83
   }
  ],
  "log": [
@@ -43675,6 +45340,30 @@
     "badge": false
    },
    {
+    "team": "San Diego",
+    "conf": "WCC",
+    "n": 11,
+    "score": 4.7,
+    "avg": 6.4,
+    "beat": 10,
+    "whoop": 1,
+    "best": {
+     "over": 26.5,
+     "margin": 22,
+     "opp": "Fordham",
+     "date": "2026-11-22"
+    },
+    "last": [
+     1.6,
+     -5.3,
+     7.8,
+     4.9,
+     6.4
+    ],
+    "rank": 18,
+    "badge": false
+   },
+   {
     "team": "Siena",
     "conf": "MC",
     "n": 7,
@@ -43695,7 +45384,7 @@
      -0.9,
      18.9
     ],
-    "rank": 18,
+    "rank": 19,
     "badge": false
    },
    {
@@ -43719,7 +45408,7 @@
      11.3,
      1.8
     ],
-    "rank": 19,
+    "rank": 20,
     "badge": false
    },
    {
@@ -43742,30 +45431,6 @@
      9.1,
      2.6,
      9.7
-    ],
-    "rank": 20,
-    "badge": false
-   },
-   {
-    "team": "San Diego",
-    "conf": "WCC",
-    "n": 10,
-    "score": 4.6,
-    "avg": 6.4,
-    "beat": 9,
-    "whoop": 1,
-    "best": {
-     "over": 26.5,
-     "margin": 22,
-     "opp": "Fordham",
-     "date": "2026-11-22"
-    },
-    "last": [
-     26.5,
-     1.6,
-     -5.3,
-     7.8,
-     4.9
     ],
     "rank": 21,
     "badge": false
@@ -43879,13 +45544,13 @@
   ],
   "launch": "2026-12-05",
   "trust": {
-   "n": 1390,
+   "n": 1404,
    "w": 0.0,
-   "w_raw": -0.0819,
-   "se": 0.1021,
-   "sigma": 11.72,
-   "mae_ours": 9.68,
-   "mae_dk": 9.37
+   "w_raw": -0.0838,
+   "se": 0.1018,
+   "sigma": 11.71,
+   "mae_ours": 9.66,
+   "mae_dk": 9.35
   },
   "rules": {
    "top": 3,
@@ -46334,8 +47999,8 @@
       "result": "lost",
       "leg_res": [
        "l",
-       null,
-       null
+       "l",
+       "w"
       ],
       "paid_dec": null
      },
@@ -46349,8 +48014,8 @@
       "leg_res": [
        "l",
        "l",
-       null,
-       null
+       "l",
+       "l"
       ],
       "paid_dec": null
      },
@@ -46365,8 +48030,8 @@
        "w",
        "w",
        "l",
-       null,
-       null
+       "w",
+       "l"
       ],
       "paid_dec": null
      },
@@ -46380,6 +48045,75 @@
       "leg_res": [
        "l",
        "l",
+       "l",
+       "w",
+       "l"
+      ],
+      "paid_dec": null
+     }
+    }
+   },
+   "2026-12-12": {
+    "backtest": false,
+    "w": 0.0,
+    "legs": 292,
+    "games": 77,
+    "picks": {
+     "500": {
+      "odds": 503,
+      "p": 0.1465,
+      "ev": -0.117,
+      "n": 3,
+      "priced": true,
+      "result": "pending",
+      "leg_res": [
+       null,
+       null,
+       null
+      ],
+      "paid_dec": null
+     },
+     "1000": {
+      "odds": 1004,
+      "p": 0.07663,
+      "ev": -0.1537,
+      "n": 4,
+      "priced": true,
+      "result": "pending",
+      "leg_res": [
+       null,
+       null,
+       null,
+       null
+      ],
+      "paid_dec": null
+     },
+     "1500": {
+      "odds": 1507,
+      "p": 0.05128,
+      "ev": -0.1757,
+      "n": 5,
+      "priced": true,
+      "result": "pending",
+      "leg_res": [
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "paid_dec": null
+     },
+     "2000": {
+      "odds": 2006,
+      "p": 0.03844,
+      "ev": -0.1904,
+      "n": 5,
+      "priced": true,
+      "result": "pending",
+      "leg_res": [
+       null,
+       null,
        null,
        null,
        null
@@ -46396,18 +48130,18 @@
      "won": 4,
      "exp": 5.43,
      "pl": -128.21,
-     "legs": 112,
-     "legs_won": 61,
-     "legs_exp": 61.07
+     "legs": 114,
+     "legs_won": 62,
+     "legs_exp": 62.12
     },
     "live": {
      "n": 7,
      "won": 1,
      "exp": 1.02,
      "pl": -9.48,
-     "legs": 20,
-     "legs_won": 12,
-     "legs_exp": 11.0
+     "legs": 22,
+     "legs_won": 13,
+     "legs_exp": 12.04
     }
    },
    "1000": {
@@ -46416,18 +48150,18 @@
      "won": 3,
      "exp": 2.84,
      "pl": -37.21,
-     "legs": 135,
+     "legs": 137,
      "legs_won": 69,
-     "legs_exp": 68.87
+     "legs_exp": 69.93
     },
     "live": {
      "n": 7,
      "won": 1,
      "exp": 0.53,
      "pl": 41.09,
-     "legs": 23,
+     "legs": 25,
      "legs_won": 12,
-     "legs_exp": 11.39
+     "legs_exp": 12.45
     }
    },
    "1500": {
@@ -46436,18 +48170,18 @@
      "won": 2,
      "exp": 1.91,
      "pl": -47.13,
-     "legs": 152,
-     "legs_won": 73,
-     "legs_exp": 75.48
+     "legs": 154,
+     "legs_won": 74,
+     "legs_exp": 76.85
     },
     "live": {
      "n": 7,
      "won": 1,
      "exp": 0.36,
      "pl": 91.17,
-     "legs": 27,
-     "legs_won": 14,
-     "legs_exp": 13.14
+     "legs": 29,
+     "legs_won": 15,
+     "legs_exp": 14.52
     }
    },
    "2000": {
@@ -46456,18 +48190,18 @@
      "won": 3,
      "exp": 1.42,
      "pl": 264.44,
-     "legs": 160,
-     "legs_won": 76,
-     "legs_exp": 77.8
+     "legs": 163,
+     "legs_won": 77,
+     "legs_exp": 79.36
     },
     "live": {
      "n": 7,
      "won": 0,
      "exp": 0.26,
      "pl": -70.0,
-     "legs": 27,
-     "legs_won": 15,
-     "legs_exp": 13.08
+     "legs": 30,
+     "legs_won": 16,
+     "legs_exp": 14.64
     }
    }
   }

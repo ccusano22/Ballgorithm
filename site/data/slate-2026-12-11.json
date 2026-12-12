@@ -2,6 +2,7 @@
  "date": "2026-12-11",
  "generated_at": "2026-12-11T22:44:15-05:00",
  "notes": [
+  "GRADED: 10-4 picking winners (71%), average margin miss 8.3. Hammer Prairie View A&M +18.5: loss.",
   "14 D1 games on the board (14 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "3 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -145,7 +146,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±2%)",
-   "result": null,
+   "result": {
+    "label": "Won by 21, 6.4 better our number",
+    "tags": [],
+    "score": [
+     66,
+     87
+    ],
+    "model_err": 6.4,
+    "src_err": {
+     "market": 2.5,
+     "espn": 6.72,
+     "dratings": 4.9,
+     "massey": 7.5,
+     "cbbd": 7.16
+    },
+    "src_tot_err": {
+     "dratings": 4.5,
+     "massey": 5.5
+    },
+    "won": true,
+    "hammer": "loss",
+    "total_err": 5.0
+   },
    "hammer": {
     "id": "2026-12-11-prairie-view-a-m-san-diego",
     "team": "Prairie View A&M",
@@ -460,7 +483,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±4%)",
-   "result": null
+   "result": {
+    "label": "Won by 21, 7.9 better our number",
+    "tags": [],
+    "score": [
+     60,
+     81
+    ],
+    "model_err": 7.89,
+    "src_err": {
+     "market": 6.5,
+     "espn": 10.93,
+     "dratings": 5.8,
+     "massey": 5.5,
+     "cbbd": 9.41
+    },
+    "src_tot_err": {
+     "dratings": 9.4,
+     "massey": 4.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 7.0
+   }
   },
   {
    "id": "2026-12-11-army-columbia",
@@ -925,7 +970,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±7%)",
-   "result": null
+   "result": {
+    "label": "Won by 10, on our number",
+    "tags": [],
+    "score": [
+     79,
+     89
+    ],
+    "model_err": 0.23,
+    "src_err": {
+     "market": 1.5,
+     "espn": 1.73,
+     "dratings": 1.1,
+     "massey": 4.5,
+     "cbbd": 3.6
+    },
+    "src_tot_err": {
+     "dratings": 24.1,
+     "massey": 24.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 24.3
+   }
   },
   {
    "id": "2026-12-11-south-carolina-st-northern-kentucky",
@@ -1233,7 +1300,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 6",
+    "tags": [
+     "OT"
+    ],
+    "score": [
+     84,
+     78
+    ],
+    "model_err": 9.84,
+    "src_err": {
+     "market": 7.5,
+     "espn": 7.7,
+     "dratings": 11.9,
+     "massey": 9.5,
+     "cbbd": 10.35
+    },
+    "src_tot_err": {
+     "dratings": 3.7,
+     "massey": 7.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 5.3
+   }
   },
   {
    "id": "2026-12-11-tennessee-purdue",
@@ -2031,7 +2122,29 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Won by 27, 14.8 better our number",
+    "tags": [],
+    "score": [
+     90,
+     117
+    ],
+    "model_err": 14.77,
+    "src_err": {
+     "market": 14.5,
+     "espn": 14.56,
+     "dratings": 12.8,
+     "massey": 14.5,
+     "cbbd": 17.14
+    },
+    "src_tot_err": {
+     "dratings": 53.4,
+     "massey": 55.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 54.3
+   }
   },
   {
    "id": "2026-12-11-wichita-st-kansas-st",
@@ -2210,7 +2323,7 @@
   "agree": 4,
   "n": 4
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
