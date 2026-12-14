@@ -1,64 +1,65 @@
 {
- "collected_at": "2026-12-13T03:45:05-05:00",
+ "collected_at": "2026-12-13T21:11:38-05:00",
  "date": "2026-12-13",
  "espn_finals_2026-12-12": {
   "ok": true,
-  "secs": 0.3,
+  "secs": 0.4,
   "games": 102,
   "final": 102
  },
  "espn_finals_2026-12-11": {
   "ok": true,
-  "secs": 0.2,
+  "secs": 0.1,
   "games": 17,
   "final": 17
  },
  "espn_finals_2026-12-10": {
   "ok": true,
-  "secs": 0.2,
+  "secs": 0.3,
   "games": 19,
   "final": 19
  },
  "espn": {
   "ok": true,
-  "secs": 14.0,
+  "secs": 0.3,
   "games": 36,
-  "predictors": 36
+  "predictors": 0
  },
  "torvik": {
-  "ok": false,
-  "error": "RuntimeError: cbbdata answered but every T-Rank number was blank (as of Nov 2026 its data stops after the 2024-25 season)",
-  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/Ballgorithm/Ballgorithm/collect/collect.py\", line 82, in run\n    info = fn() or {}\n           ^^^^\n  File \"/home/runner/work/Ballgorithm/Ballgorithm/collect/collect.py\", line 152, in torvik\n    raise RuntimeError(\"cbbdata answered but every T-Rank number was blank \"\nRuntimeError: cbbdata answered but every T-Rank number was blank (as of Nov 2026 its data stops after the 2024-25 season)\n"
+  "ok": true,
+  "secs": 0.2,
+  "asked": 0,
+  "predictions": 0
  },
  "cbbd": {
   "ok": true,
-  "secs": 0.6,
+  "secs": 0.7,
   "teams_rated": 365,
-  "teams_with_stats": 671
+  "teams_with_stats": 676
  },
  "haslametrics": {
   "ok": true,
-  "secs": 10.9,
+  "secs": 11.1,
   "chars": 71328,
   "has_outcomes": true
  },
  "hasla_xml": {
   "ok": true,
-  "secs": 0.5,
+  "secs": 0.4,
   "via": "direct",
   "teams": 365,
   "has_momentum": true
  },
  "dratings": {
   "ok": true,
-  "secs": 0.8,
+  "secs": 0.9,
   "pages": 1,
-  "chars": 88204
+  "chars": 61793
  },
  "massey": {
   "ok": true,
-  "secs": 11.4,
-  "chars": 11045,
+  "secs": 9.5,
+  "chars": 4088,
   "json_responses": 6
  }
 }
