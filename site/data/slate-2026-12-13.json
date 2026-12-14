@@ -2,6 +2,7 @@
  "date": "2026-12-13",
  "generated_at": "2026-12-13T21:12:02-05:00",
  "notes": [
+  "GRADED: 21-7 picking winners (75%), average margin miss 11.6. Hammer Texas St. -3.5: win.",
   "28 D1 games on the board (28 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "8 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -1758,7 +1759,28 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 13, 2.8 better our number",
+    "tags": [],
+    "score": [
+     91,
+     78
+    ],
+    "model_err": 2.82,
+    "src_err": {
+     "market": 3.5,
+     "hasla": 1.63,
+     "espn": 3.67,
+     "dratings": 3.3
+    },
+    "src_tot_err": {
+     "hasla": 27.2,
+     "dratings": 18.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 22.8
+   }
   },
   {
    "id": "2026-12-13-east-carolina-appalachian-st",
@@ -4551,7 +4573,7 @@
   "agree": 4,
   "n": 4
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
