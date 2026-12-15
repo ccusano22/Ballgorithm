@@ -2,6 +2,7 @@
  "date": "2026-12-14",
  "generated_at": "2026-12-14T04:01:43-05:00",
  "notes": [
+  "GRADED: 9-2 picking winners (82%), average margin miss 9.7. Hammer Belmont +1.5: win.",
   "11 D1 games on the board. Coverage: Torvik 0, Haslametrics 9, ESPN 11, DRatings 11, Massey 0, CBBD 10, DraftKings lines 11.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "5 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -146,7 +147,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 25, 2.5 short of our number",
+    "tags": [],
+    "score": [
+     64,
+     89
+    ],
+    "model_err": 2.48,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 6.26,
+     "espn": 0.31,
+     "dratings": 3.4,
+     "cbbd": 0.16
+    },
+    "src_tot_err": {
+     "hasla": 1.5,
+     "dratings": 4.8
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 3.2
+   }
   },
   {
    "id": "2026-12-14-winthrop-wyoming",
@@ -288,7 +311,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 9, 11.9 short of our number",
+    "tags": [],
+    "score": [
+     79,
+     88
+    ],
+    "model_err": 11.92,
+    "src_err": {
+     "market": 12.5,
+     "hasla": 15.28,
+     "espn": 9.13,
+     "dratings": 9.6,
+     "cbbd": 14.33
+    },
+    "src_tot_err": {
+     "hasla": 2.5,
+     "dratings": 3.2
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.9
+   }
   },
   {
    "id": "2026-12-14-northern-colorado-stanford",
@@ -427,7 +472,27 @@
    },
    "tier": "Strong",
    "tier_reason": "2 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 12, 5.6 short of our number",
+    "tags": [],
+    "score": [
+     80,
+     92
+    ],
+    "model_err": 5.6,
+    "src_err": {
+     "market": 9.5,
+     "espn": 4.97,
+     "dratings": 6.5,
+     "cbbd": 5.48
+    },
+    "src_tot_err": {
+     "dratings": 23.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 23.5
+   }
   },
   {
    "id": "2026-12-14-northwestern-st-tennessee-martin",
@@ -569,7 +634,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±3%)",
-   "result": null
+   "result": {
+    "label": "Lost by 7",
+    "tags": [],
+    "score": [
+     72,
+     65
+    ],
+    "model_err": 17.91,
+    "src_err": {
+     "market": 16.5,
+     "hasla": 18.35,
+     "espn": 17.19,
+     "dratings": 16.0,
+     "cbbd": 20.37
+    },
+    "src_tot_err": {
+     "hasla": 9.6,
+     "dratings": 5.2
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 2.0
+   }
   },
   {
    "id": "2026-12-14-queens-sacred-heart",
@@ -711,7 +798,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±10%)",
-   "result": null
+   "result": {
+    "label": "Won by 4, 2.2 short of our number",
+    "tags": [],
+    "score": [
+     89,
+     85
+    ],
+    "model_err": 2.19,
+    "src_err": {
+     "market": 1.5,
+     "hasla": 4.07,
+     "espn": 1.99,
+     "dratings": 6.2,
+     "cbbd": 0.63
+    },
+    "src_tot_err": {
+     "hasla": 2.3,
+     "dratings": 3.4
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.7
+   }
   },
   {
    "id": "2026-12-14-santa-clara-mcneese",
@@ -853,7 +962,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 2",
+    "tags": [],
+    "score": [
+     84,
+     86
+    ],
+    "model_err": 6.34,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 7.37,
+     "espn": 6.85,
+     "dratings": 7.5,
+     "cbbd": 3.16
+    },
+    "src_tot_err": {
+     "hasla": 15.7,
+     "dratings": 18.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 17.2
+   }
   },
   {
    "id": "2026-12-14-arizona-st-oregon-st",
@@ -995,7 +1126,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 2, 1.2 short of our number",
+    "tags": [],
+    "score": [
+     81,
+     83
+    ],
+    "model_err": 1.17,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 0.42,
+     "espn": 0.15,
+     "dratings": 1.8,
+     "cbbd": 3.11
+    },
+    "src_tot_err": {
+     "hasla": 8.8,
+     "dratings": 8.6
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 8.7
+   }
   },
   {
    "id": "2026-12-14-charleston-belmont",
@@ -1137,7 +1290,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null,
+   "result": {
+    "label": "Won by 7, 4.4 better our number",
+    "tags": [],
+    "score": [
+     74,
+     81
+    ],
+    "model_err": 4.41,
+    "src_err": {
+     "market": 8.5,
+     "hasla": 1.92,
+     "espn": 5.83,
+     "dratings": 5.4,
+     "cbbd": 4.07
+    },
+    "src_tot_err": {
+     "hasla": 4.1,
+     "dratings": 0.4
+    },
+    "won": true,
+    "hammer": "win",
+    "total_err": 2.1
+   },
    "hammer": {
     "id": "2026-12-14-charleston-belmont",
     "team": "Belmont",
@@ -1290,7 +1465,29 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±11%)",
-   "result": null
+   "result": {
+    "label": "Won by 11, 8.5 better our number",
+    "tags": [],
+    "score": [
+     78,
+     89
+    ],
+    "model_err": 8.47,
+    "src_err": {
+     "market": 8.5,
+     "hasla": 10.25,
+     "espn": 9.04,
+     "dratings": 2.9,
+     "cbbd": 12.49
+    },
+    "src_tot_err": {
+     "hasla": 27.4,
+     "dratings": 15.7
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 20.9
+   }
   },
   {
    "id": "2026-12-14-towson-howard",
@@ -1430,7 +1627,28 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 29, 28.4 better our number",
+    "tags": [],
+    "score": [
+     78,
+     49
+    ],
+    "model_err": 28.43,
+    "src_err": {
+     "market": 27.5,
+     "hasla": 25.5,
+     "espn": 30.51,
+     "dratings": 29.0
+    },
+    "src_tot_err": {
+     "hasla": 6.3,
+     "dratings": 11.2
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 9.0
+   }
   },
   {
    "id": "2026-12-14-california-uc-davis",
@@ -1569,7 +1787,27 @@
    },
    "tier": "Weak",
    "tier_reason": "sources split on the winner's chances (±19%); California Hot on momentum (+0.75)",
-   "result": null
+   "result": {
+    "label": "Won by 18, 17.5 better our number",
+    "tags": [],
+    "score": [
+     53,
+     71
+    ],
+    "model_err": 17.53,
+    "src_err": {
+     "market": 14.5,
+     "espn": 13.58,
+     "dratings": 25.6,
+     "cbbd": 12.39
+    },
+    "src_tot_err": {
+     "dratings": 21.8
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 21.8
+   }
   }
  ],
  "waiting": [],
@@ -1584,7 +1822,7 @@
   "agree": 4,
   "n": 4
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
