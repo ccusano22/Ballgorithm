@@ -2,6 +2,7 @@
  "date": "2026-12-15",
  "generated_at": "2026-12-15T23:52:56-05:00",
  "notes": [
+  "GRADED: 32-3 picking winners (91%), average margin miss 6.9. Hammer Indiana St. +11.5: loss.",
   "35 D1 games on the board (35 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "10 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -2978,7 +2979,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null
+   "result": {
+    "label": "Won by 20, 6.5 better our number",
+    "tags": [],
+    "score": [
+     61,
+     81
+    ],
+    "model_err": 6.53,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 4.8,
+     "espn": 5.2,
+     "dratings": 8.4,
+     "massey": 7.5,
+     "cbbd": 6.5
+    },
+    "src_tot_err": {
+     "hasla": 0.7,
+     "dratings": 4.0,
+     "massey": 1.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.7
+   }
   },
   {
    "id": "2026-12-15-east-texas-a-m-central-arkansas",
@@ -5808,7 +5833,7 @@
   "agree": 5,
   "n": 5
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
