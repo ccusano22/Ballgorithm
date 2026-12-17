@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-17T11:57:03-05:00",
+ "updated": "2026-12-17T18:42:48-05:00",
  "artifact_url": "https://claude.ai/artifact/AN8JdyqWML4JjQM7vBZYwr",
  "constants": {
   "MAE_PRIOR": 8.85,
@@ -40740,6 +40740,30 @@
     "market": 13.5
    },
    {
+    "id": "2026-12-17-illinois-st-murray-st",
+    "away": "Illinois St.",
+    "home": "Murray St.",
+    "neutral": false,
+    "margin": 7.03,
+    "p_home": 0.7194,
+    "total": 151.8,
+    "pick": "Murray St.",
+    "hammer": null,
+    "sources": {
+     "hasla": 7.5,
+     "espn": 6.01,
+     "dratings": 9.4,
+     "massey": 4.5,
+     "cbbd": 7.88
+    },
+    "src_totals": {
+     "hasla": 146.7,
+     "dratings": 154.2,
+     "massey": 153.5
+    },
+    "market": 9.5
+   },
+   {
     "id": "2026-12-17-holy-cross-texas-a-m",
     "away": "Holy Cross",
     "home": "Texas A&M",
@@ -40791,15 +40815,15 @@
     "away": "Grambling St.",
     "home": "Duke",
     "neutral": false,
-    "margin": 32.72,
-    "p_home": 0.9938,
+    "margin": 32.4,
+    "p_home": 0.9936,
     "total": 144.5,
     "pick": "Duke",
     "hammer": null,
     "sources": {
      "hasla": 29.49,
      "espn": 29.41,
-     "dratings": 35.7,
+     "dratings": 34.1,
      "massey": 40.5,
      "cbbd": 25.59
     },
@@ -40831,7 +40855,7 @@
      "dratings": 146.2,
      "massey": 149.5
     },
-    "market": 26.5
+    "market": 24.5
    },
    {
     "id": "2026-12-17-cleveland-st-oregon-st",
@@ -40848,7 +40872,7 @@
      "espn": 20.09,
      "dratings": 19.7,
      "massey": 18.5,
-     "cbbd": 21.43
+     "cbbd": 21.42
     },
     "src_totals": {
      "hasla": 159.4,
@@ -40925,30 +40949,6 @@
      "hasla": 151.4,
      "dratings": 142.9
     },
-    "market": 8.5
-   },
-   {
-    "id": "2026-12-17-illinois-st-murray-st",
-    "away": "Illinois St.",
-    "home": "Murray St.",
-    "neutral": false,
-    "margin": 7.03,
-    "p_home": 0.7194,
-    "total": 151.8,
-    "pick": "Murray St.",
-    "hammer": null,
-    "sources": {
-     "hasla": 7.5,
-     "espn": 6.01,
-     "dratings": 9.4,
-     "massey": 4.5,
-     "cbbd": 7.88
-    },
-    "src_totals": {
-     "hasla": 146.7,
-     "dratings": 154.2,
-     "massey": 153.5
-    },
     "market": 9.5
    },
    {
@@ -41005,17 +41005,7 @@
     "p_home": 0.6339,
     "total": 135.6,
     "pick": "Wagner",
-    "hammer": {
-     "id": "2026-12-17-manhattan-wagner",
-     "team": "Wagner",
-     "side": "home",
-     "spread": -1.5,
-     "spread_home": -1.5,
-     "edge": 2.62,
-     "cover_p": 0.5862,
-     "agree": 5,
-     "n": 5
-    },
+    "hammer": null,
     "sources": {
      "hasla": 3.82,
      "espn": 5.98,
@@ -41028,7 +41018,7 @@
      "dratings": 136.1,
      "massey": 140.5
     },
-    "market": 1.5
+    "market": 2.5
    },
    {
     "id": "2026-12-17-middle-tennessee-uab",
@@ -41056,7 +41046,17 @@
     "p_home": 0.5218,
     "total": 149.7,
     "pick": "North Dakota",
-    "hammer": null,
+    "hammer": {
+     "id": "2026-12-17-green-bay-north-dakota",
+     "team": "North Dakota",
+     "side": "home",
+     "spread": 1.5,
+     "spread_home": 1.5,
+     "edge": 2.16,
+     "cover_p": 0.5706,
+     "agree": 5,
+     "n": 5
+    },
     "sources": {
      "hasla": -1.44,
      "espn": 0.19,
@@ -41069,7 +41069,7 @@
      "dratings": 149.7,
      "massey": 151.5
     },
-    "market": 1.5
+    "market": -1.5
    }
   ]
  },
@@ -47485,8 +47485,8 @@
    "2026-12-17": {
     "backtest": false,
     "w": 0.0,
-    "legs": 28,
-    "games": 7,
+    "legs": 24,
+    "games": 6,
     "picks": {
      "500": {
       "odds": 504,

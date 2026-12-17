@@ -1,1159 +1,12 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T11:57:03-05:00",
+ "generated_at": "2026-12-17T18:42:48-05:00",
  "notes": [
-  "14 D1 games on the board. Coverage: Torvik 0, Haslametrics 12, ESPN 14, DRatings 13, Massey 12, CBBD 11, DraftKings lines 14.",
+  "14 D1 games on the board (1 locked at tip). Coverage: Torvik 0, Haslametrics 11, ESPN 13, DRatings 12, Massey 11, CBBD 10, DraftKings lines 13.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "4 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
  ],
  "games": [
-  {
-   "id": "2026-12-17-holy-cross-texas-a-m",
-   "away": "Holy Cross",
-   "home": "Texas A&M",
-   "away_conf": "PL",
-   "home_conf": "SEC",
-   "short": {},
-   "neutral": false,
-   "site": "at Texas A&M",
-   "tip": "7 PM ET",
-   "tip_sort": 1140,
-   "tv": "SEC Network",
-   "sources": {
-    "hasla": {
-     "margin": 43.42,
-     "total": 158.9,
-     "note": "Published projection: Holy Cross 57.7, Texas A&M 101.2."
-    },
-    "dratings": {
-     "margin": 43.0,
-     "total": 162.2,
-     "note": "Published projection: Holy Cross 59.6, Texas A&M 102.6."
-    },
-    "massey": {
-     "margin": 41.5,
-     "total": 153.5,
-     "note": "Published median margin: Texas A&M by 41.5, total 153.5."
-    },
-    "espn": {
-     "margin": 29.41,
-     "derived": true,
-     "note": "BPI matchup predictor: Texas A&M 99.6% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": null,
-     "note": "CBBD ratings wait until both teams have 5 games."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -43.5,
-    "total": 164.5,
-    "book": "Draft Kings",
-    "sp_home": -109,
-    "sp_away": -111
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.164,
-      "hasla": 0.188,
-      "espn": 0.175,
-      "dratings": 0.188,
-      "massey": 0.167,
-      "cbbd": 0.118
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.177,
-      "espn": 0.167,
-      "dratings": 0.175,
-      "massey": 0.163,
-      "cbbd": 0.151
-     }
-    },
-    "used": {
-     "hasla": 0.261,
-     "espn": 0.244,
-     "dratings": 0.259,
-     "massey": 0.236
-    },
-    "used_total": {
-     "hasla": 0.332,
-     "dratings": 0.356,
-     "massey": 0.312
-    }
-   },
-   "blend": {
-    "margin": 39.44,
-    "src_sd": 5.77,
-    "model_sd": 11.98,
-    "sd": 13.3,
-    "p_home": 0.9985,
-    "p_sd": 0.003,
-    "total": 158.4,
-    "total_sd": 16.8,
-    "baseline_total": 153.7,
-    "lean": "near",
-    "n_sources": 4
-   },
-   "pick": {
-    "team": "Texas A&M",
-    "dog": "Holy Cross",
-    "p": 0.9985,
-    "margin": 39.44,
-    "lock": true
-   },
-   "momentum": {
-    "Holy Cross": {
-     "n": 5,
-     "avg": -1.2,
-     "last": [
-      -2.5,
-      14.1,
-      -1.8,
-      -21.9,
-      5.9
-     ],
-     "flag": null,
-     "index": 0.09,
-     "sd": 0.22,
-     "tag": "Steady"
-    },
-    "Texas A&M": {
-     "n": 5,
-     "avg": 7.8,
-     "last": [
-      4.6,
-      1.7,
-      -7.4,
-      40.0,
-      0.3
-     ],
-     "flag": null,
-     "index": 0.0,
-     "sd": 0.26,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±0%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-mount-st-mary-s-nebraska",
-   "away": "Mount St. Mary's",
-   "home": "Nebraska",
-   "away_conf": "MC",
-   "home_conf": "B10",
-   "short": {},
-   "neutral": false,
-   "site": "at Nebraska",
-   "tip": "7 PM ET",
-   "tip_sort": 1140,
-   "tv": "BTN",
-   "sources": {
-    "hasla": {
-     "margin": 38.22,
-     "total": 140.8,
-     "note": "Published projection: Mount St. Mary's 51.3, Nebraska 89.5."
-    },
-    "dratings": {
-     "margin": 34.5,
-     "total": 146.1,
-     "note": "Published projection: Mount St. Mary's 55.8, Nebraska 90.3."
-    },
-    "massey": {
-     "margin": 36.5,
-     "total": 139.5,
-     "note": "Published median margin: Nebraska by 36.5, total 139.5."
-    },
-    "espn": {
-     "margin": 29.41,
-     "derived": true,
-     "note": "BPI matchup predictor: Nebraska 99.6% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 32.09,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 69.3 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -34.5,
-    "total": 144.5,
-    "book": "Draft Kings",
-    "sp_home": -115,
-    "sp_away": -105
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.182,
-      "espn": 0.157,
-      "dratings": 0.179,
-      "massey": 0.17,
-      "cbbd": 0.146
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.187,
-      "espn": 0.167,
-      "dratings": 0.183,
-      "massey": 0.156,
-      "cbbd": 0.142
-     }
-    },
-    "used": {
-     "hasla": 0.221,
-     "espn": 0.194,
-     "dratings": 0.217,
-     "massey": 0.195,
-     "cbbd": 0.173
-    },
-    "used_total": {
-     "hasla": 0.328,
-     "dratings": 0.36,
-     "massey": 0.311
-    }
-   },
-   "blend": {
-    "margin": 34.31,
-    "src_sd": 3.13,
-    "model_sd": 11.98,
-    "sd": 12.38,
-    "p_home": 0.9972,
-    "p_sd": 0.0023,
-    "total": 142.3,
-    "total_sd": 16.8,
-    "baseline_total": 148.1,
-    "lean": "near",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "Nebraska",
-    "dog": "Mount St. Mary's",
-    "p": 0.9972,
-    "margin": 34.31,
-    "lock": true
-   },
-   "momentum": {
-    "Mount St. Mary's": {
-     "n": 5,
-     "avg": -2.0,
-     "last": [
-      2.3,
-      -5.0,
-      -4.2,
-      -1.9,
-      -1.5
-     ],
-     "flag": null,
-     "index": 0.07,
-     "sd": 0.26,
-     "tag": "Steady"
-    },
-    "Nebraska": {
-     "n": 5,
-     "avg": 1.7,
-     "last": [
-      -1.5,
-      -18.9,
-      5.1,
-      20.9,
-      3.1
-     ],
-     "flag": null,
-     "index": -0.06,
-     "sd": 0.26,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±0%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-grambling-st-duke",
-   "away": "Grambling St.",
-   "home": "Duke",
-   "away_conf": "SWAC",
-   "home_conf": "ACC",
-   "short": {},
-   "neutral": false,
-   "site": "at Duke",
-   "tip": "8 PM ET",
-   "tip_sort": 1200,
-   "tv": "ACC Network",
-   "sources": {
-    "hasla": {
-     "margin": 29.49,
-     "total": 140.7,
-     "note": "Published projection: Grambling St. 55.6, Duke 85.1."
-    },
-    "dratings": {
-     "margin": 35.7,
-     "total": 147.5,
-     "note": "Published projection: Grambling St. 55.9, Duke 91.6."
-    },
-    "massey": {
-     "margin": 40.5,
-     "total": 145.5,
-     "note": "Published median margin: Duke by 40.5, total 145.5."
-    },
-    "espn": {
-     "margin": 29.41,
-     "derived": true,
-     "note": "BPI matchup predictor: Duke 99.6% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 25.59,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 72.2 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -35.5,
-    "total": 147.5,
-    "book": "Draft Kings",
-    "sp_home": -108,
-    "sp_away": -112
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.194,
-      "espn": 0.149,
-      "dratings": 0.187,
-      "massey": 0.154,
-      "cbbd": 0.15
-     }
-    },
-    "home": {
-     "basis": "team",
-     "w": {
-      "torvik": 0.161,
-      "hasla": 0.164,
-      "espn": 0.144,
-      "dratings": 0.15,
-      "massey": 0.249,
-      "cbbd": 0.131
-     }
-    },
-    "used": {
-     "hasla": 0.214,
-     "espn": 0.175,
-     "dratings": 0.201,
-     "massey": 0.241,
-     "cbbd": 0.168
-    },
-    "used_total": {
-     "hasla": 0.341,
-     "dratings": 0.318,
-     "massey": 0.342
-    }
-   },
-   "blend": {
-    "margin": 32.72,
-    "src_sd": 5.29,
-    "model_sd": 11.98,
-    "sd": 13.1,
-    "p_home": 0.9938,
-    "p_sd": 0.0057,
-    "total": 144.5,
-    "total_sd": 16.8,
-    "baseline_total": 150.2,
-    "lean": "near",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "Duke",
-    "dog": "Grambling St.",
-    "p": 0.9938,
-    "margin": 32.72,
-    "lock": true
-   },
-   "momentum": {
-    "Grambling St.": {
-     "n": 5,
-     "avg": 0.4,
-     "last": [
-      -1.1,
-      17.6,
-      -2.8,
-      -3.1,
-      -8.5
-     ],
-     "flag": null,
-     "index": -0.04,
-     "sd": 0.21,
-     "tag": "Steady"
-    },
-    "Duke": {
-     "n": 5,
-     "avg": 1.8,
-     "last": [
-      14.0,
-      13.2,
-      2.5,
-      -1.5,
-      -19.4
-     ],
-     "flag": null,
-     "index": -0.15,
-     "sd": 0.27,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-jackson-st-oklahoma",
-   "away": "Jackson St.",
-   "home": "Oklahoma",
-   "away_conf": "SWAC",
-   "home_conf": "SEC",
-   "short": {},
-   "neutral": false,
-   "site": "at Oklahoma",
-   "tip": "9 PM ET",
-   "tip_sort": 1260,
-   "tv": "SEC Network",
-   "sources": {
-    "hasla": {
-     "margin": 21.08,
-     "total": 133.4,
-     "note": "Published projection: Jackson St. 56.2, Oklahoma 77.2."
-    },
-    "dratings": {
-     "margin": 25.0,
-     "total": 146.2,
-     "note": "Published projection: Jackson St. 60.6, Oklahoma 85.6."
-    },
-    "massey": {
-     "margin": 31.5,
-     "total": 149.5,
-     "note": "Published median margin: Oklahoma by 31.5, total 149.5."
-    },
-    "espn": {
-     "margin": 23.78,
-     "derived": true,
-     "note": "BPI matchup predictor: Oklahoma 98.4% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": null,
-     "note": "CBBD ratings wait until both teams have 5 games."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -26.5,
-    "total": 143.5,
-    "book": "Draft Kings",
-    "ml_home": -10000,
-    "ml_away": 3400,
-    "sp_home": -108,
-    "sp_away": -112
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.194,
-      "espn": 0.149,
-      "dratings": 0.187,
-      "massey": 0.154,
-      "cbbd": 0.15
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.177,
-      "espn": 0.167,
-      "dratings": 0.175,
-      "massey": 0.163,
-      "cbbd": 0.151
-     }
-    },
-    "used": {
-     "hasla": 0.272,
-     "espn": 0.232,
-     "dratings": 0.265,
-     "massey": 0.232
-    },
-    "used_total": {
-     "hasla": 0.333,
-     "dratings": 0.334,
-     "massey": 0.333
-    }
-   },
-   "blend": {
-    "margin": 25.16,
-    "src_sd": 3.83,
-    "model_sd": 11.98,
-    "sd": 12.58,
-    "p_home": 0.9773,
-    "p_sd": 0.0125,
-    "total": 143.0,
-    "total_sd": 16.8,
-    "baseline_total": 145.2,
-    "lean": "near",
-    "n_sources": 4
-   },
-   "pick": {
-    "team": "Oklahoma",
-    "dog": "Jackson St.",
-    "p": 0.9773,
-    "margin": 25.16,
-    "lock": true
-   },
-   "momentum": {
-    "Jackson St.": {
-     "n": 5,
-     "avg": 3.0,
-     "last": [
-      5.7,
-      14.5,
-      -0.6,
-      -5.9,
-      1.3
-     ],
-     "flag": null,
-     "index": -0.08,
-     "sd": 0.25,
-     "tag": "Steady"
-    },
-    "Oklahoma": {
-     "n": 5,
-     "avg": 1.9,
-     "last": [
-      -10.5,
-      -9.1,
-      -5.3,
-      16.6,
-      17.7
-     ],
-     "flag": null,
-     "index": 0.29,
-     "sd": 0.26,
-     "tag": "Warming"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-cleveland-st-oregon-st",
-   "away": "Cleveland St.",
-   "home": "Oregon St.",
-   "away_conf": "Horz",
-   "home_conf": "P12",
-   "short": {},
-   "neutral": false,
-   "site": "at Oregon St.",
-   "tip": "9:30 PM ET",
-   "tip_sort": 1290,
-   "tv": "YouTube",
-   "sources": {
-    "hasla": {
-     "margin": 24.01,
-     "total": 159.4,
-     "note": "Published projection: Cleveland St. 67.7, Oregon St. 91.7."
-    },
-    "dratings": {
-     "margin": 19.7,
-     "total": 158.1,
-     "note": "Published projection: Cleveland St. 69.2, Oregon St. 88.9."
-    },
-    "massey": {
-     "margin": 18.5,
-     "total": 156.5,
-     "note": "Published median margin: Oregon St. by 18.5, total 156.5."
-    },
-    "espn": {
-     "margin": 20.09,
-     "derived": true,
-     "note": "BPI matchup predictor: Oregon St. 96.5% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 21.43,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 69.8 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -22.5,
-    "total": 158.5,
-    "book": "Draft Kings",
-    "ml_home": -4500,
-    "ml_away": 2000,
-    "sp_home": -115,
-    "sp_away": -105
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.167,
-      "espn": 0.161,
-      "dratings": 0.151,
-      "massey": 0.153,
-      "cbbd": 0.204
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.174,
-      "espn": 0.158,
-      "dratings": 0.173,
-      "massey": 0.145,
-      "cbbd": 0.184
-     }
-    },
-    "used": {
-     "hasla": 0.204,
-     "espn": 0.191,
-     "dratings": 0.194,
-     "massey": 0.178,
-     "cbbd": 0.232
-    },
-    "used_total": {
-     "hasla": 0.328,
-     "dratings": 0.356,
-     "massey": 0.315
-    }
-   },
-   "blend": {
-    "margin": 20.84,
-    "src_sd": 1.88,
-    "model_sd": 11.98,
-    "sd": 12.13,
-    "p_home": 0.9572,
-    "p_sd": 0.0131,
-    "total": 158.0,
-    "total_sd": 16.8,
-    "baseline_total": 158.9,
-    "lean": "near",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "Oregon St.",
-    "dog": "Cleveland St.",
-    "p": 0.9572,
-    "margin": 20.84,
-    "lock": true
-   },
-   "momentum": {
-    "Cleveland St.": {
-     "n": 5,
-     "avg": 3.6,
-     "last": [
-      3.4,
-      19.9,
-      -3.9,
-      -10.0,
-      8.7
-     ],
-     "flag": null,
-     "index": 0.12,
-     "sd": 0.18,
-     "tag": "Steady"
-    },
-    "Oregon St.": {
-     "n": 5,
-     "avg": 4.3,
-     "last": [
-      15.9,
-      -5.8,
-      -2.2,
-      14.8,
-      -1.2
-     ],
-     "flag": null,
-     "index": -0.12,
-     "sd": 0.28,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-bethune-cookman-iowa",
-   "away": "Bethune Cookman",
-   "home": "Iowa",
-   "away_conf": "SWAC",
-   "home_conf": "B10",
-   "short": {},
-   "neutral": false,
-   "site": "at Iowa",
-   "tip": "9 PM ET",
-   "tip_sort": 1260,
-   "tv": "BTN",
-   "sources": {
-    "hasla": {
-     "margin": 19.0,
-     "total": 144.2,
-     "note": "Published projection: Bethune Cookman 62.6, Iowa 81.6."
-    },
-    "dratings": {
-     "margin": 21.0,
-     "total": 142.0,
-     "note": "Published projection: Bethune Cookman 60.5, Iowa 81.5."
-    },
-    "massey": {
-     "margin": 30.5,
-     "total": 147.5,
-     "note": "Published median margin: Iowa by 30.5, total 147.5."
-    },
-    "espn": {
-     "margin": 21.37,
-     "derived": true,
-     "note": "BPI matchup predictor: Iowa 97.3% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 14.3,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 56.5 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -24.5,
-    "total": 140.5,
-    "book": "Draft Kings",
-    "ml_home": -8000,
-    "ml_away": 2800,
-    "sp_home": -111,
-    "sp_away": -109
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.194,
-      "espn": 0.149,
-      "dratings": 0.187,
-      "massey": 0.154,
-      "cbbd": 0.15
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.187,
-      "espn": 0.167,
-      "dratings": 0.183,
-      "massey": 0.156,
-      "cbbd": 0.142
-     }
-    },
-    "used": {
-     "hasla": 0.228,
-     "espn": 0.189,
-     "dratings": 0.221,
-     "massey": 0.186,
-     "cbbd": 0.175
-    },
-    "used_total": {
-     "hasla": 0.334,
-     "dratings": 0.338,
-     "massey": 0.328
-    }
-   },
-   "blend": {
-    "margin": 21.21,
-    "src_sd": 5.27,
-    "model_sd": 11.98,
-    "sd": 13.09,
-    "p_home": 0.9474,
-    "p_sd": 0.0366,
-    "total": 144.5,
-    "total_sd": 16.8,
-    "baseline_total": 144.4,
-    "lean": "near",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "Iowa",
-    "dog": "Bethune Cookman",
-    "p": 0.9474,
-    "margin": 21.21,
-    "lock": true
-   },
-   "momentum": {
-    "Bethune Cookman": {
-     "n": 5,
-     "avg": 1.0,
-     "last": [
-      -0.5,
-      3.4,
-      8.4,
-      -5.2,
-      -1.1
-     ],
-     "flag": null,
-     "index": -0.02,
-     "sd": 0.22,
-     "tag": "Steady"
-    },
-    "Iowa": {
-     "n": 5,
-     "avg": 3.0,
-     "last": [
-      13.3,
-      13.7,
-      0.8,
-      -12.4,
-      -0.6
-     ],
-     "flag": null,
-     "index": -0.17,
-     "sd": 0.27,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±4%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-coppin-st-liberty",
-   "away": "Coppin St.",
-   "home": "Liberty",
-   "away_conf": "MEAC",
-   "home_conf": "CUSA",
-   "short": {},
-   "neutral": false,
-   "site": "at Liberty",
-   "tip": "7 PM ET",
-   "tip_sort": 1140,
-   "tv": "ESPN+",
-   "sources": {
-    "hasla": {
-     "margin": 17.88,
-     "total": 133.6,
-     "note": "Published projection: Coppin St. 57.8, Liberty 75.7."
-    },
-    "dratings": {
-     "margin": 16.6,
-     "total": 136.4,
-     "note": "Published projection: Coppin St. 59.9, Liberty 76.5."
-    },
-    "massey": {
-     "margin": 21.5,
-     "total": 144.5,
-     "note": "Published median margin: Liberty by 21.5, total 144.5."
-    },
-    "espn": {
-     "margin": 18.69,
-     "derived": true,
-     "note": "BPI matchup predictor: Liberty 95.4% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 16.8,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 63.3 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -20.5,
-    "total": 134.5,
-    "book": "Draft Kings",
-    "ml_home": -5300,
-    "ml_away": 2200,
-    "sp_home": -114,
-    "sp_away": -106
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.163,
-      "hasla": 0.159,
-      "espn": 0.158,
-      "dratings": 0.21,
-      "massey": 0.19,
-      "cbbd": 0.12
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.156,
-      "espn": 0.198,
-      "dratings": 0.163,
-      "massey": 0.16,
-      "cbbd": 0.156
-     }
-    },
-    "used": {
-     "hasla": 0.189,
-     "espn": 0.213,
-     "dratings": 0.223,
-     "massey": 0.21,
-     "cbbd": 0.165
-    },
-    "used_total": {
-     "hasla": 0.329,
-     "dratings": 0.355,
-     "massey": 0.316
-    }
-   },
-   "blend": {
-    "margin": 18.35,
-    "src_sd": 1.77,
-    "model_sd": 11.98,
-    "sd": 12.11,
-    "p_home": 0.9351,
-    "p_sd": 0.0168,
-    "total": 138.0,
-    "total_sd": 16.8,
-    "baseline_total": 144.1,
-    "lean": "under",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "Liberty",
-    "dog": "Coppin St.",
-    "p": 0.9351,
-    "margin": 18.35,
-    "lock": true
-   },
-   "momentum": {
-    "Coppin St.": {
-     "n": 5,
-     "avg": -1.0,
-     "last": [
-      2.9,
-      11.4,
-      -12.1,
-      1.9,
-      -9.2
-     ],
-     "flag": null,
-     "index": -0.1,
-     "sd": 0.27,
-     "tag": "Steady"
-    },
-    "Liberty": {
-     "n": 5,
-     "avg": -0.6,
-     "last": [
-      7.4,
-      4.2,
-      -3.9,
-      -10.4,
-      -0.1
-     ],
-     "flag": null,
-     "index": 0.01,
-     "sd": 0.12,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null
-  },
-  {
-   "id": "2026-12-17-nicholls-houston-christian",
-   "away": "Nicholls",
-   "home": "Houston Christian",
-   "away_conf": "Slnd",
-   "home_conf": "Slnd",
-   "short": {},
-   "neutral": false,
-   "site": "at Houston Christian",
-   "tip": "8:30 PM ET",
-   "tip_sort": 1230,
-   "tv": "ESPN+",
-   "sources": {
-    "hasla": {
-     "margin": 11.75,
-     "total": 151.4,
-     "note": "Published projection: Nicholls 69.8, Houston Christian 81.6."
-    },
-    "dratings": {
-     "margin": 8.3,
-     "total": 142.9,
-     "note": "Published projection: Nicholls 67.3, Houston Christian 75.6."
-    },
-    "espn": {
-     "margin": 8.9,
-     "derived": true,
-     "note": "BPI matchup predictor: Houston Christian 78.9% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 13.33,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 70.3 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    },
-    "massey": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -8.5,
-    "total": 143.5,
-    "book": "Draft Kings",
-    "ml_home": -464,
-    "ml_away": 361,
-    "sp_home": -115,
-    "sp_away": -105
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "team",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.151,
-      "espn": 0.204,
-      "dratings": 0.156,
-      "massey": 0.183,
-      "cbbd": 0.141
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.153,
-      "espn": 0.193,
-      "dratings": 0.159,
-      "massey": 0.186,
-      "cbbd": 0.144
-     }
-    },
-    "used": {
-     "hasla": 0.233,
-     "espn": 0.305,
-     "dratings": 0.242,
-     "cbbd": 0.219
-    },
-    "used_total": {
-     "hasla": 0.493,
-     "dratings": 0.507
-    }
-   },
-   "blend": {
-    "margin": 10.39,
-    "src_sd": 2.06,
-    "model_sd": 11.98,
-    "sd": 12.16,
-    "p_home": 0.8037,
-    "p_sd": 0.0458,
-    "total": 147.1,
-    "total_sd": 16.8,
-    "baseline_total": 147.0,
-    "lean": "near",
-    "n_sources": 4
-   },
-   "pick": {
-    "team": "Houston Christian",
-    "dog": "Nicholls",
-    "p": 0.8037,
-    "margin": 10.39,
-    "lock": false
-   },
-   "momentum": {
-    "Nicholls": {
-     "n": 5,
-     "avg": -7.6,
-     "last": [
-      4.8,
-      -3.7,
-      -5.3,
-      -16.6,
-      -17.2
-     ],
-     "flag": null,
-     "index": -0.14,
-     "sd": 0.23,
-     "tag": "Steady"
-    },
-    "Houston Christian": {
-     "n": 5,
-     "avg": 3.0,
-     "last": [
-      -10.3,
-      23.8,
-      4.3,
-      7.4,
-      -10.3
-     ],
-     "flag": null,
-     "index": -0.07,
-     "sd": 0.18,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "3 core systems agree (win chance ±5%)",
-   "result": null
-  },
   {
    "id": "2026-12-17-illinois-st-murray-st",
    "away": "Illinois St.",
@@ -1300,6 +153,1153 @@
    "result": null
   },
   {
+   "id": "2026-12-17-holy-cross-texas-a-m",
+   "away": "Holy Cross",
+   "home": "Texas A&M",
+   "away_conf": "PL",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Texas A&M",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "SEC Network",
+   "sources": {
+    "hasla": {
+     "margin": 43.42,
+     "total": 158.9,
+     "note": "Published projection: Holy Cross 57.7, Texas A&M 101.2."
+    },
+    "dratings": {
+     "margin": 43.0,
+     "total": 162.2,
+     "note": "Published projection: Holy Cross 59.6, Texas A&M 102.6."
+    },
+    "massey": {
+     "margin": 41.5,
+     "total": 153.5,
+     "note": "Published median margin: Texas A&M by 41.5, total 153.5."
+    },
+    "espn": {
+     "margin": 29.41,
+     "derived": true,
+     "note": "BPI matchup predictor: Texas A&M 99.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -43.5,
+    "total": 164.5,
+    "book": "DraftKings",
+    "sp_home": -116,
+    "sp_away": -104
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.188,
+      "espn": 0.175,
+      "dratings": 0.188,
+      "massey": 0.167,
+      "cbbd": 0.118
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.177,
+      "espn": 0.167,
+      "dratings": 0.175,
+      "massey": 0.163,
+      "cbbd": 0.151
+     }
+    },
+    "used": {
+     "hasla": 0.261,
+     "espn": 0.244,
+     "dratings": 0.259,
+     "massey": 0.236
+    },
+    "used_total": {
+     "hasla": 0.332,
+     "dratings": 0.356,
+     "massey": 0.312
+    }
+   },
+   "blend": {
+    "margin": 39.44,
+    "src_sd": 5.77,
+    "model_sd": 11.98,
+    "sd": 13.3,
+    "p_home": 0.9985,
+    "p_sd": 0.003,
+    "total": 158.4,
+    "total_sd": 16.8,
+    "baseline_total": 153.7,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Texas A&M",
+    "dog": "Holy Cross",
+    "p": 0.9985,
+    "margin": 39.44,
+    "lock": true
+   },
+   "momentum": {
+    "Holy Cross": {
+     "n": 5,
+     "avg": -1.2,
+     "last": [
+      -2.5,
+      14.1,
+      -1.8,
+      -21.9,
+      5.9
+     ],
+     "flag": null,
+     "index": 0.09,
+     "sd": 0.22,
+     "tag": "Steady"
+    },
+    "Texas A&M": {
+     "n": 5,
+     "avg": 7.8,
+     "last": [
+      4.6,
+      1.7,
+      -7.4,
+      40.0,
+      0.3
+     ],
+     "flag": null,
+     "index": 0.0,
+     "sd": 0.26,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±0%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-mount-st-mary-s-nebraska",
+   "away": "Mount St. Mary's",
+   "home": "Nebraska",
+   "away_conf": "MC",
+   "home_conf": "B10",
+   "short": {},
+   "neutral": false,
+   "site": "at Nebraska",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "BTN",
+   "sources": {
+    "hasla": {
+     "margin": 38.22,
+     "total": 140.8,
+     "note": "Published projection: Mount St. Mary's 51.3, Nebraska 89.5."
+    },
+    "dratings": {
+     "margin": 34.5,
+     "total": 146.1,
+     "note": "Published projection: Mount St. Mary's 55.8, Nebraska 90.3."
+    },
+    "massey": {
+     "margin": 36.5,
+     "total": 139.5,
+     "note": "Published median margin: Nebraska by 36.5, total 139.5."
+    },
+    "espn": {
+     "margin": 29.41,
+     "derived": true,
+     "note": "BPI matchup predictor: Nebraska 99.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 32.09,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -34.5,
+    "total": 143.5,
+    "book": "DraftKings",
+    "ml_away": 7300,
+    "sp_away": -109
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.182,
+      "espn": 0.157,
+      "dratings": 0.179,
+      "massey": 0.17,
+      "cbbd": 0.146
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.187,
+      "espn": 0.167,
+      "dratings": 0.183,
+      "massey": 0.156,
+      "cbbd": 0.142
+     }
+    },
+    "used": {
+     "hasla": 0.221,
+     "espn": 0.194,
+     "dratings": 0.217,
+     "massey": 0.195,
+     "cbbd": 0.173
+    },
+    "used_total": {
+     "hasla": 0.328,
+     "dratings": 0.36,
+     "massey": 0.311
+    }
+   },
+   "blend": {
+    "margin": 34.31,
+    "src_sd": 3.13,
+    "model_sd": 11.98,
+    "sd": 12.38,
+    "p_home": 0.9972,
+    "p_sd": 0.0023,
+    "total": 142.3,
+    "total_sd": 16.8,
+    "baseline_total": 148.1,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Nebraska",
+    "dog": "Mount St. Mary's",
+    "p": 0.9972,
+    "margin": 34.31,
+    "lock": true
+   },
+   "momentum": {
+    "Mount St. Mary's": {
+     "n": 5,
+     "avg": -2.0,
+     "last": [
+      2.3,
+      -5.0,
+      -4.2,
+      -1.9,
+      -1.5
+     ],
+     "flag": null,
+     "index": 0.07,
+     "sd": 0.26,
+     "tag": "Steady"
+    },
+    "Nebraska": {
+     "n": 5,
+     "avg": 1.7,
+     "last": [
+      -1.5,
+      -18.9,
+      5.1,
+      20.9,
+      3.1
+     ],
+     "flag": null,
+     "index": -0.06,
+     "sd": 0.26,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±0%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-grambling-st-duke",
+   "away": "Grambling St.",
+   "home": "Duke",
+   "away_conf": "SWAC",
+   "home_conf": "ACC",
+   "short": {},
+   "neutral": false,
+   "site": "at Duke",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ACC Network",
+   "sources": {
+    "hasla": {
+     "margin": 29.49,
+     "total": 140.7,
+     "note": "Published projection: Grambling St. 55.6, Duke 85.1."
+    },
+    "dratings": {
+     "margin": 34.1,
+     "total": 147.5,
+     "note": "Published projection: Grambling St. 56.7, Duke 90.8."
+    },
+    "massey": {
+     "margin": 40.5,
+     "total": 145.5,
+     "note": "Published median margin: Duke by 40.5, total 145.5."
+    },
+    "espn": {
+     "margin": 29.41,
+     "derived": true,
+     "note": "BPI matchup predictor: Duke 99.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 25.59,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 72.2 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -35.5,
+    "total": 147.5,
+    "book": "DraftKings",
+    "sp_home": -108,
+    "sp_away": -112
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.194,
+      "espn": 0.149,
+      "dratings": 0.187,
+      "massey": 0.154,
+      "cbbd": 0.15
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.161,
+      "hasla": 0.164,
+      "espn": 0.144,
+      "dratings": 0.15,
+      "massey": 0.249,
+      "cbbd": 0.131
+     }
+    },
+    "used": {
+     "hasla": 0.214,
+     "espn": 0.175,
+     "dratings": 0.201,
+     "massey": 0.241,
+     "cbbd": 0.168
+    },
+    "used_total": {
+     "hasla": 0.341,
+     "dratings": 0.318,
+     "massey": 0.342
+    }
+   },
+   "blend": {
+    "margin": 32.4,
+    "src_sd": 5.11,
+    "model_sd": 11.98,
+    "sd": 13.02,
+    "p_home": 0.9936,
+    "p_sd": 0.0055,
+    "total": 144.5,
+    "total_sd": 16.8,
+    "baseline_total": 150.2,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Duke",
+    "dog": "Grambling St.",
+    "p": 0.9936,
+    "margin": 32.4,
+    "lock": true
+   },
+   "momentum": {
+    "Grambling St.": {
+     "n": 5,
+     "avg": 0.4,
+     "last": [
+      -1.1,
+      17.6,
+      -2.8,
+      -3.1,
+      -8.5
+     ],
+     "flag": null,
+     "index": -0.04,
+     "sd": 0.21,
+     "tag": "Steady"
+    },
+    "Duke": {
+     "n": 5,
+     "avg": 1.8,
+     "last": [
+      14.0,
+      13.2,
+      2.5,
+      -1.5,
+      -19.4
+     ],
+     "flag": null,
+     "index": -0.15,
+     "sd": 0.27,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-jackson-st-oklahoma",
+   "away": "Jackson St.",
+   "home": "Oklahoma",
+   "away_conf": "SWAC",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Oklahoma",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "SEC Network",
+   "sources": {
+    "hasla": {
+     "margin": 21.08,
+     "total": 133.4,
+     "note": "Published projection: Jackson St. 56.2, Oklahoma 77.2."
+    },
+    "dratings": {
+     "margin": 25.0,
+     "total": 146.2,
+     "note": "Published projection: Jackson St. 60.6, Oklahoma 85.6."
+    },
+    "massey": {
+     "margin": 31.5,
+     "total": 149.5,
+     "note": "Published median margin: Oklahoma by 31.5, total 149.5."
+    },
+    "espn": {
+     "margin": 23.78,
+     "derived": true,
+     "note": "BPI matchup predictor: Oklahoma 98.4% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -24.5,
+    "total": 141.5,
+    "book": "DraftKings",
+    "ml_home": -10000,
+    "ml_away": 3400,
+    "sp_home": -114,
+    "sp_away": -106
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.194,
+      "espn": 0.149,
+      "dratings": 0.187,
+      "massey": 0.154,
+      "cbbd": 0.15
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.177,
+      "espn": 0.167,
+      "dratings": 0.175,
+      "massey": 0.163,
+      "cbbd": 0.151
+     }
+    },
+    "used": {
+     "hasla": 0.272,
+     "espn": 0.232,
+     "dratings": 0.265,
+     "massey": 0.232
+    },
+    "used_total": {
+     "hasla": 0.333,
+     "dratings": 0.334,
+     "massey": 0.333
+    }
+   },
+   "blend": {
+    "margin": 25.16,
+    "src_sd": 3.83,
+    "model_sd": 11.98,
+    "sd": 12.58,
+    "p_home": 0.9773,
+    "p_sd": 0.0125,
+    "total": 143.0,
+    "total_sd": 16.8,
+    "baseline_total": 145.2,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Oklahoma",
+    "dog": "Jackson St.",
+    "p": 0.9773,
+    "margin": 25.16,
+    "lock": true
+   },
+   "momentum": {
+    "Jackson St.": {
+     "n": 5,
+     "avg": 3.0,
+     "last": [
+      5.7,
+      14.5,
+      -0.6,
+      -5.9,
+      1.3
+     ],
+     "flag": null,
+     "index": -0.08,
+     "sd": 0.25,
+     "tag": "Steady"
+    },
+    "Oklahoma": {
+     "n": 5,
+     "avg": 1.9,
+     "last": [
+      -10.5,
+      -9.1,
+      -5.3,
+      16.6,
+      17.7
+     ],
+     "flag": null,
+     "index": 0.29,
+     "sd": 0.26,
+     "tag": "Warming"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-cleveland-st-oregon-st",
+   "away": "Cleveland St.",
+   "home": "Oregon St.",
+   "away_conf": "Horz",
+   "home_conf": "P12",
+   "short": {},
+   "neutral": false,
+   "site": "at Oregon St.",
+   "tip": "9:30 PM ET",
+   "tip_sort": 1290,
+   "tv": "YouTube",
+   "sources": {
+    "hasla": {
+     "margin": 24.01,
+     "total": 159.4,
+     "note": "Published projection: Cleveland St. 67.7, Oregon St. 91.7."
+    },
+    "dratings": {
+     "margin": 19.7,
+     "total": 158.1,
+     "note": "Published projection: Cleveland St. 69.2, Oregon St. 88.9."
+    },
+    "massey": {
+     "margin": 18.5,
+     "total": 156.5,
+     "note": "Published median margin: Oregon St. by 18.5, total 156.5."
+    },
+    "espn": {
+     "margin": 20.09,
+     "derived": true,
+     "note": "BPI matchup predictor: Oregon St. 96.5% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 21.42,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.8 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -22.5,
+    "total": 157.5,
+    "book": "DraftKings",
+    "ml_home": -4500,
+    "ml_away": 2000,
+    "sp_home": -109,
+    "sp_away": -111
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.167,
+      "espn": 0.161,
+      "dratings": 0.151,
+      "massey": 0.153,
+      "cbbd": 0.204
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.174,
+      "espn": 0.158,
+      "dratings": 0.173,
+      "massey": 0.145,
+      "cbbd": 0.184
+     }
+    },
+    "used": {
+     "hasla": 0.204,
+     "espn": 0.191,
+     "dratings": 0.194,
+     "massey": 0.178,
+     "cbbd": 0.232
+    },
+    "used_total": {
+     "hasla": 0.328,
+     "dratings": 0.356,
+     "massey": 0.315
+    }
+   },
+   "blend": {
+    "margin": 20.84,
+    "src_sd": 1.88,
+    "model_sd": 11.98,
+    "sd": 12.13,
+    "p_home": 0.9572,
+    "p_sd": 0.0131,
+    "total": 158.0,
+    "total_sd": 16.8,
+    "baseline_total": 158.9,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Oregon St.",
+    "dog": "Cleveland St.",
+    "p": 0.9572,
+    "margin": 20.84,
+    "lock": true
+   },
+   "momentum": {
+    "Cleveland St.": {
+     "n": 5,
+     "avg": 3.6,
+     "last": [
+      3.4,
+      19.9,
+      -3.9,
+      -10.0,
+      8.7
+     ],
+     "flag": null,
+     "index": 0.12,
+     "sd": 0.18,
+     "tag": "Steady"
+    },
+    "Oregon St.": {
+     "n": 5,
+     "avg": 4.3,
+     "last": [
+      15.9,
+      -5.8,
+      -2.2,
+      14.8,
+      -1.2
+     ],
+     "flag": null,
+     "index": -0.12,
+     "sd": 0.28,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-bethune-cookman-iowa",
+   "away": "Bethune Cookman",
+   "home": "Iowa",
+   "away_conf": "SWAC",
+   "home_conf": "B10",
+   "short": {},
+   "neutral": false,
+   "site": "at Iowa",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "BTN",
+   "sources": {
+    "hasla": {
+     "margin": 19.0,
+     "total": 144.2,
+     "note": "Published projection: Bethune Cookman 62.6, Iowa 81.6."
+    },
+    "dratings": {
+     "margin": 21.0,
+     "total": 142.0,
+     "note": "Published projection: Bethune Cookman 60.5, Iowa 81.5."
+    },
+    "massey": {
+     "margin": 30.5,
+     "total": 147.5,
+     "note": "Published median margin: Iowa by 30.5, total 147.5."
+    },
+    "espn": {
+     "margin": 21.37,
+     "derived": true,
+     "note": "BPI matchup predictor: Iowa 97.3% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 14.3,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 56.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -24.5,
+    "total": 140.5,
+    "book": "DraftKings",
+    "ml_home": -8000,
+    "ml_away": 2800,
+    "sp_home": -111,
+    "sp_away": -109
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.194,
+      "espn": 0.149,
+      "dratings": 0.187,
+      "massey": 0.154,
+      "cbbd": 0.15
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.187,
+      "espn": 0.167,
+      "dratings": 0.183,
+      "massey": 0.156,
+      "cbbd": 0.142
+     }
+    },
+    "used": {
+     "hasla": 0.228,
+     "espn": 0.189,
+     "dratings": 0.221,
+     "massey": 0.186,
+     "cbbd": 0.175
+    },
+    "used_total": {
+     "hasla": 0.334,
+     "dratings": 0.338,
+     "massey": 0.328
+    }
+   },
+   "blend": {
+    "margin": 21.21,
+    "src_sd": 5.27,
+    "model_sd": 11.98,
+    "sd": 13.09,
+    "p_home": 0.9474,
+    "p_sd": 0.0366,
+    "total": 144.5,
+    "total_sd": 16.8,
+    "baseline_total": 144.4,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Iowa",
+    "dog": "Bethune Cookman",
+    "p": 0.9474,
+    "margin": 21.21,
+    "lock": true
+   },
+   "momentum": {
+    "Bethune Cookman": {
+     "n": 5,
+     "avg": 1.0,
+     "last": [
+      -0.5,
+      3.4,
+      8.4,
+      -5.2,
+      -1.1
+     ],
+     "flag": null,
+     "index": -0.02,
+     "sd": 0.22,
+     "tag": "Steady"
+    },
+    "Iowa": {
+     "n": 5,
+     "avg": 3.0,
+     "last": [
+      13.3,
+      13.7,
+      0.8,
+      -12.4,
+      -0.6
+     ],
+     "flag": null,
+     "index": -0.17,
+     "sd": 0.27,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±4%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-coppin-st-liberty",
+   "away": "Coppin St.",
+   "home": "Liberty",
+   "away_conf": "MEAC",
+   "home_conf": "CUSA",
+   "short": {},
+   "neutral": false,
+   "site": "at Liberty",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 17.88,
+     "total": 133.6,
+     "note": "Published projection: Coppin St. 57.8, Liberty 75.7."
+    },
+    "dratings": {
+     "margin": 16.6,
+     "total": 136.4,
+     "note": "Published projection: Coppin St. 59.9, Liberty 76.5."
+    },
+    "massey": {
+     "margin": 21.5,
+     "total": 144.5,
+     "note": "Published median margin: Liberty by 21.5, total 144.5."
+    },
+    "espn": {
+     "margin": 18.69,
+     "derived": true,
+     "note": "BPI matchup predictor: Liberty 95.4% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 16.8,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 63.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -20.5,
+    "total": 135.5,
+    "book": "DraftKings",
+    "ml_home": -5200,
+    "ml_away": 2200,
+    "sp_home": -114,
+    "sp_away": -106
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.159,
+      "espn": 0.158,
+      "dratings": 0.21,
+      "massey": 0.19,
+      "cbbd": 0.12
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.156,
+      "espn": 0.198,
+      "dratings": 0.163,
+      "massey": 0.16,
+      "cbbd": 0.156
+     }
+    },
+    "used": {
+     "hasla": 0.189,
+     "espn": 0.213,
+     "dratings": 0.223,
+     "massey": 0.21,
+     "cbbd": 0.165
+    },
+    "used_total": {
+     "hasla": 0.329,
+     "dratings": 0.355,
+     "massey": 0.316
+    }
+   },
+   "blend": {
+    "margin": 18.35,
+    "src_sd": 1.77,
+    "model_sd": 11.98,
+    "sd": 12.11,
+    "p_home": 0.9351,
+    "p_sd": 0.0168,
+    "total": 138.0,
+    "total_sd": 16.8,
+    "baseline_total": 144.1,
+    "lean": "under",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Liberty",
+    "dog": "Coppin St.",
+    "p": 0.9351,
+    "margin": 18.35,
+    "lock": true
+   },
+   "momentum": {
+    "Coppin St.": {
+     "n": 5,
+     "avg": -1.0,
+     "last": [
+      2.9,
+      11.4,
+      -12.1,
+      1.9,
+      -9.2
+     ],
+     "flag": null,
+     "index": -0.1,
+     "sd": 0.27,
+     "tag": "Steady"
+    },
+    "Liberty": {
+     "n": 5,
+     "avg": -0.6,
+     "last": [
+      7.4,
+      4.2,
+      -3.9,
+      -10.4,
+      -0.1
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.12,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±2%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-17-nicholls-houston-christian",
+   "away": "Nicholls",
+   "home": "Houston Christian",
+   "away_conf": "Slnd",
+   "home_conf": "Slnd",
+   "short": {},
+   "neutral": false,
+   "site": "at Houston Christian",
+   "tip": "8:30 PM ET",
+   "tip_sort": 1230,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 11.75,
+     "total": 151.4,
+     "note": "Published projection: Nicholls 69.8, Houston Christian 81.6."
+    },
+    "dratings": {
+     "margin": 8.3,
+     "total": 142.9,
+     "note": "Published projection: Nicholls 67.3, Houston Christian 75.6."
+    },
+    "espn": {
+     "margin": 8.9,
+     "derived": true,
+     "note": "BPI matchup predictor: Houston Christian 78.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 13.33,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 70.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -9.5,
+    "total": 143.5,
+    "book": "DraftKings",
+    "ml_home": -458,
+    "ml_away": 357,
+    "sp_home": -103,
+    "sp_away": -117
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.151,
+      "espn": 0.204,
+      "dratings": 0.156,
+      "massey": 0.183,
+      "cbbd": 0.141
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.153,
+      "espn": 0.193,
+      "dratings": 0.159,
+      "massey": 0.186,
+      "cbbd": 0.144
+     }
+    },
+    "used": {
+     "hasla": 0.233,
+     "espn": 0.305,
+     "dratings": 0.242,
+     "cbbd": 0.219
+    },
+    "used_total": {
+     "hasla": 0.493,
+     "dratings": 0.507
+    }
+   },
+   "blend": {
+    "margin": 10.39,
+    "src_sd": 2.06,
+    "model_sd": 11.98,
+    "sd": 12.16,
+    "p_home": 0.8037,
+    "p_sd": 0.0458,
+    "total": 147.1,
+    "total_sd": 16.8,
+    "baseline_total": 147.0,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Houston Christian",
+    "dog": "Nicholls",
+    "p": 0.8037,
+    "margin": 10.39,
+    "lock": false
+   },
+   "momentum": {
+    "Nicholls": {
+     "n": 5,
+     "avg": -7.6,
+     "last": [
+      4.8,
+      -3.7,
+      -5.3,
+      -16.6,
+      -17.2
+     ],
+     "flag": null,
+     "index": -0.14,
+     "sd": 0.23,
+     "tag": "Steady"
+    },
+    "Houston Christian": {
+     "n": 5,
+     "avg": 3.0,
+     "last": [
+      -10.3,
+      23.8,
+      4.3,
+      7.4,
+      -10.3
+     ],
+     "flag": null,
+     "index": -0.07,
+     "sd": 0.18,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±5%)",
+   "result": null
+  },
+  {
    "id": "2026-12-17-north-carolina-a-t-howard",
    "away": "North Carolina A&T",
    "home": "Howard",
@@ -1342,8 +1342,8 @@
    },
    "market": {
     "spread_home": -6.5,
-    "total": 144.5,
-    "book": "Draft Kings",
+    "total": 143.5,
+    "book": "DraftKings",
     "ml_home": -295,
     "ml_away": 238,
     "sp_home": -115,
@@ -1485,7 +1485,7 @@
    "market": {
     "spread_home": -5.5,
     "total": 146.5,
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "ml_home": -226,
     "ml_away": 185,
     "sp_home": -104,
@@ -1628,13 +1628,13 @@
     }
    },
    "market": {
-    "spread_home": -1.5,
-    "total": 136.5,
-    "book": "Draft Kings",
-    "ml_home": -127,
-    "ml_away": 106,
-    "sp_home": -112,
-    "sp_away": -108
+    "spread_home": -2.5,
+    "total": 135.5,
+    "book": "DraftKings",
+    "ml_home": -148,
+    "ml_away": 123,
+    "sp_home": -106,
+    "sp_away": -114
    },
    "injuries": [],
    "weights": {
@@ -1727,18 +1727,7 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null,
-   "hammer": {
-    "id": "2026-12-17-manhattan-wagner",
-    "team": "Wagner",
-    "side": "home",
-    "spread": -1.5,
-    "spread_home": -1.5,
-    "edge": 2.62,
-    "cover_p": 0.5862,
-    "agree": 5,
-    "n": 5
-   }
+   "result": null
   },
   {
    "id": "2026-12-17-middle-tennessee-uab",
@@ -1783,7 +1772,7 @@
    "market": {
     "spread_home": -5.5,
     "total": 149.5,
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "ml_home": -221,
     "ml_away": 181,
     "sp_home": -107,
@@ -1919,13 +1908,13 @@
     }
    },
    "market": {
-    "spread_home": -1.5,
-    "total": 148.5,
-    "book": "Draft Kings",
-    "ml_home": -119,
-    "ml_away": -101,
-    "sp_home": -101,
-    "sp_away": -120
+    "spread_home": 1.5,
+    "total": 151.5,
+    "book": "DraftKings",
+    "ml_home": -105,
+    "ml_away": -115,
+    "sp_home": -120,
+    "sp_away": -101
    },
    "injuries": [],
    "weights": {
@@ -2018,18 +2007,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": null,
+   "hammer": {
+    "id": "2026-12-17-green-bay-north-dakota",
+    "team": "North Dakota",
+    "side": "home",
+    "spread": 1.5,
+    "spread_home": 1.5,
+    "edge": 2.16,
+    "cover_p": 0.5706,
+    "agree": 5,
+    "n": 5
+   }
   }
  ],
  "waiting": [],
  "hammer": {
-  "id": "2026-12-17-manhattan-wagner",
-  "team": "Wagner",
+  "id": "2026-12-17-green-bay-north-dakota",
+  "team": "North Dakota",
   "side": "home",
-  "spread": -1.5,
-  "spread_home": -1.5,
-  "edge": 2.62,
-  "cover_p": 0.5862,
+  "spread": 1.5,
+  "spread_home": 1.5,
+  "edge": 2.16,
+  "cover_p": 0.5706,
   "agree": 5,
   "n": 5
  },
@@ -2045,8 +2045,8 @@
    "mae_ours": 9.6,
    "mae_dk": 9.25
   },
-  "legs": 28,
-  "games": 7,
+  "legs": 24,
+  "games": 6,
   "targets": {
    "500": {
     "pick": {
@@ -2420,92 +2420,6 @@
      {
       "legs": [
        {
-        "id": "2026-12-17-manhattan-wagner",
-        "tip": "7 PM ET",
-        "tip_sort": 1140,
-        "neutral": false,
-        "big": false,
-        "team": "Manhattan",
-        "opp": "Wagner",
-        "site": "away",
-        "kind": "ml",
-        "line": null,
-        "odds": 106,
-        "priced": true,
-        "p": 0.4622,
-        "q": 0.4622,
-        "blend_p": 0.3661,
-        "agree": 0,
-        "n": 5
-       },
-       {
-        "id": "2026-12-17-middle-tennessee-uab",
-        "tip": "7:30 PM ET",
-        "tip_sort": 1170,
-        "neutral": false,
-        "big": false,
-        "team": "UAB",
-        "opp": "Middle Tennessee",
-        "site": "home",
-        "kind": "ml",
-        "line": null,
-        "odds": -221,
-        "priced": true,
-        "p": 0.67,
-        "q": 0.67,
-        "blend_p": 0.6198,
-        "agree": 2,
-        "n": 2
-       },
-       {
-        "id": "2026-12-17-green-bay-north-dakota",
-        "tip": "8 PM ET",
-        "tip_sort": 1200,
-        "neutral": false,
-        "big": false,
-        "team": "Green Bay",
-        "opp": "North Dakota",
-        "site": "away",
-        "kind": "ml",
-        "line": null,
-        "odds": -101,
-        "priced": true,
-        "p": 0.4791,
-        "q": 0.4791,
-        "blend_p": 0.4782,
-        "agree": 2,
-        "n": 5
-       },
-       {
-        "id": "2026-12-17-nicholls-houston-christian",
-        "tip": "8:30 PM ET",
-        "tip_sort": 1230,
-        "neutral": false,
-        "big": false,
-        "team": "Houston Christian",
-        "opp": "Nicholls",
-        "site": "home",
-        "kind": "spread",
-        "line": -8.5,
-        "odds": -115,
-        "priced": true,
-        "p": 0.5116,
-        "q": 0.5116,
-        "blend_p": 0.5618,
-        "agree": 3,
-        "n": 4
-       }
-      ],
-      "odds": 1013,
-      "dec": 11.133,
-      "p": 0.0759,
-      "ev": -0.155,
-      "fair": 1217,
-      "priced": true
-     },
-     {
-      "legs": [
-       {
         "id": "2026-12-17-illinois-st-murray-st",
         "tip": "6 PM ET",
         "tip_sort": 1080,
@@ -2606,6 +2520,92 @@
       "p": 0.07581,
       "ev": -0.1579,
       "fair": 1219,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-17-manhattan-wagner",
+        "tip": "7 PM ET",
+        "tip_sort": 1140,
+        "neutral": false,
+        "big": false,
+        "team": "Manhattan",
+        "opp": "Wagner",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 123,
+        "priced": true,
+        "p": 0.4242,
+        "q": 0.4242,
+        "blend_p": 0.3661,
+        "agree": 0,
+        "n": 5
+       },
+       {
+        "id": "2026-12-17-middle-tennessee-uab",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Middle Tennessee",
+        "opp": "UAB",
+        "site": "away",
+        "kind": "spread",
+        "line": 5.5,
+        "odds": -113,
+        "priced": true,
+        "p": 0.507,
+        "q": 0.507,
+        "blend_p": 0.5604,
+        "agree": 2,
+        "n": 2
+       },
+       {
+        "id": "2026-12-17-green-bay-north-dakota",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "North Dakota",
+        "opp": "Green Bay",
+        "site": "home",
+        "kind": "spread",
+        "line": 1.5,
+        "odds": -120,
+        "priced": true,
+        "p": 0.522,
+        "q": 0.522,
+        "blend_p": 0.5706,
+        "agree": 5,
+        "n": 5
+       },
+       {
+        "id": "2026-12-17-idaho-st-uc-davis",
+        "tip": "9 PM ET",
+        "tip_sort": 1260,
+        "neutral": false,
+        "big": false,
+        "team": "UC Davis",
+        "opp": "Idaho St.",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -226,
+        "priced": true,
+        "p": 0.675,
+        "q": 0.675,
+        "blend_p": 0.6345,
+        "agree": 5,
+        "n": 5
+       }
+      ],
+      "odds": 1012,
+      "dec": 11.116,
+      "p": 0.07578,
+      "ev": -0.1576,
+      "fair": 1220,
       "priced": true
      }
     ]
@@ -3116,10 +3116,10 @@
         "site": "away",
         "kind": "ml",
         "line": null,
-        "odds": 106,
+        "odds": 123,
         "priced": true,
-        "p": 0.4622,
-        "q": 0.4622,
+        "p": 0.4242,
+        "q": 0.4242,
         "blend_p": 0.3661,
         "agree": 0,
         "n": 5
@@ -3133,34 +3133,53 @@
         "team": "Middle Tennessee",
         "opp": "UAB",
         "site": "away",
-        "kind": "ml",
-        "line": null,
-        "odds": 181,
+        "kind": "spread",
+        "line": 5.5,
+        "odds": -113,
         "priced": true,
-        "p": 0.33,
-        "q": 0.33,
-        "blend_p": 0.3802,
-        "agree": 0,
+        "p": 0.507,
+        "q": 0.507,
+        "blend_p": 0.5604,
+        "agree": 2,
         "n": 2
        },
        {
-        "id": "2026-12-17-nicholls-houston-christian",
-        "tip": "8:30 PM ET",
-        "tip_sort": 1230,
+        "id": "2026-12-17-green-bay-north-dakota",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
         "neutral": false,
         "big": false,
-        "team": "Houston Christian",
-        "opp": "Nicholls",
-        "site": "home",
-        "kind": "spread",
-        "line": -8.5,
+        "team": "Green Bay",
+        "opp": "North Dakota",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
         "odds": -115,
         "priced": true,
         "p": 0.5116,
         "q": 0.5116,
-        "blend_p": 0.5618,
-        "agree": 3,
-        "n": 4
+        "blend_p": 0.4782,
+        "agree": 2,
+        "n": 5
+       },
+       {
+        "id": "2026-12-17-north-carolina-a-t-howard",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "Howard",
+        "opp": "North Carolina A&T",
+        "site": "home",
+        "kind": "spread",
+        "line": -6.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5104,
+        "q": 0.5104,
+        "blend_p": 0.4901,
+        "agree": 2,
+        "n": 3
        },
        {
         "id": "2026-12-17-idaho-st-uc-davis",
@@ -3171,22 +3190,22 @@
         "team": "UC Davis",
         "opp": "Idaho St.",
         "site": "home",
-        "kind": "spread",
-        "line": -5.5,
-        "odds": -104,
+        "kind": "ml",
+        "line": null,
+        "odds": -226,
         "priced": true,
-        "p": 0.4861,
-        "q": 0.4861,
-        "blend_p": 0.4581,
-        "agree": 3,
+        "p": 0.675,
+        "q": 0.675,
+        "blend_p": 0.6345,
+        "agree": 5,
         "n": 5
        }
       ],
-      "odds": 2023,
-      "dec": 21.228,
-      "p": 0.03793,
-      "ev": -0.1948,
-      "fair": 2536,
+      "odds": 2019,
+      "dec": 21.193,
+      "p": 0.03791,
+      "ev": -0.1966,
+      "fair": 2538,
       "priced": true
      }
     ]
@@ -3202,10 +3221,10 @@
     "site": "home",
     "kind": "spread",
     "line": -43.5,
-    "odds": -109,
+    "odds": -116,
     "priced": true,
-    "p": 0.4977,
-    "q": 0.4977,
+    "p": 0.5139,
+    "q": 0.5139,
     "blend_p": 0.3801,
     "agree": 0,
     "n": 4
@@ -3219,47 +3238,13 @@
     "site": "away",
     "kind": "spread",
     "line": 43.5,
-    "odds": -111,
+    "odds": -104,
     "priced": true,
-    "p": 0.5023,
-    "q": 0.5023,
+    "p": 0.4861,
+    "q": 0.4861,
     "blend_p": 0.6199,
     "agree": 4,
     "n": 4
-   },
-   {
-    "id": "2026-12-17-mount-st-mary-s-nebraska",
-    "tip_sort": 1140,
-    "big": true,
-    "team": "Nebraska",
-    "opp": "Mount St. Mary's",
-    "site": "home",
-    "kind": "spread",
-    "line": -34.5,
-    "odds": -115,
-    "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
-    "blend_p": 0.4939,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2026-12-17-mount-st-mary-s-nebraska",
-    "tip_sort": 1140,
-    "big": true,
-    "team": "Mount St. Mary's",
-    "opp": "Nebraska",
-    "site": "away",
-    "kind": "spread",
-    "line": 34.5,
-    "odds": -105,
-    "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
-    "blend_p": 0.5061,
-    "agree": 2,
-    "n": 5
    },
    {
     "id": "2026-12-17-grambling-st-duke",
@@ -3274,8 +3259,8 @@
     "priced": true,
     "p": 0.4954,
     "q": 0.4954,
-    "blend_p": 0.416,
-    "agree": 2,
+    "blend_p": 0.4059,
+    "agree": 1,
     "n": 5
    },
    {
@@ -3291,8 +3276,8 @@
     "priced": true,
     "p": 0.5046,
     "q": 0.5046,
-    "blend_p": 0.584,
-    "agree": 3,
+    "blend_p": 0.5941,
+    "agree": 4,
     "n": 5
    },
    {
@@ -3303,13 +3288,13 @@
     "opp": "Jackson St.",
     "site": "home",
     "kind": "spread",
-    "line": -26.5,
-    "odds": -108,
+    "line": -24.5,
+    "odds": -114,
     "priced": true,
-    "p": 0.4954,
-    "q": 0.4954,
-    "blend_p": 0.4576,
-    "agree": 1,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.5209,
+    "agree": 2,
     "n": 4
    },
    {
@@ -3337,13 +3322,13 @@
     "opp": "Oklahoma",
     "site": "away",
     "kind": "spread",
-    "line": 26.5,
-    "odds": -112,
+    "line": 24.5,
+    "odds": -106,
     "priced": true,
-    "p": 0.5046,
-    "q": 0.5046,
-    "blend_p": 0.5424,
-    "agree": 3,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.4791,
+    "agree": 2,
     "n": 4
    },
    {
@@ -3372,10 +3357,10 @@
     "site": "home",
     "kind": "spread",
     "line": -22.5,
-    "odds": -115,
+    "odds": -109,
     "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
+    "p": 0.4977,
+    "q": 0.4977,
     "blend_p": 0.4456,
     "agree": 1,
     "n": 5
@@ -3406,10 +3391,10 @@
     "site": "away",
     "kind": "spread",
     "line": 22.5,
-    "odds": -105,
+    "odds": -111,
     "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
+    "p": 0.5023,
+    "q": 0.5023,
     "blend_p": 0.5544,
     "agree": 4,
     "n": 5
@@ -3525,10 +3510,10 @@
     "site": "home",
     "kind": "ml",
     "line": null,
-    "odds": -5300,
+    "odds": -5200,
     "priced": true,
-    "p": 0.9776,
-    "q": 0.9776,
+    "p": 0.9773,
+    "q": 0.9773,
     "blend_p": 0.9351,
     "agree": 5,
     "n": 5
@@ -3561,8 +3546,8 @@
     "line": null,
     "odds": 2200,
     "priced": true,
-    "p": 0.0224,
-    "q": 0.0224,
+    "p": 0.0227,
+    "q": 0.0227,
     "blend_p": 0.0649,
     "agree": 0,
     "n": 5
@@ -3575,13 +3560,13 @@
     "opp": "Nicholls",
     "site": "home",
     "kind": "spread",
-    "line": -8.5,
-    "odds": -115,
+    "line": -9.5,
+    "odds": -103,
     "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
-    "blend_p": 0.5618,
-    "agree": 3,
+    "p": 0.4837,
+    "q": 0.4837,
+    "blend_p": 0.5292,
+    "agree": 2,
     "n": 4
    },
    {
@@ -3593,10 +3578,10 @@
     "site": "home",
     "kind": "ml",
     "line": null,
-    "odds": -464,
+    "odds": -458,
     "priced": true,
-    "p": 0.8093,
-    "q": 0.8093,
+    "p": 0.8073,
+    "q": 0.8073,
     "blend_p": 0.8037,
     "agree": 4,
     "n": 4
@@ -3609,13 +3594,13 @@
     "opp": "Houston Christian",
     "site": "away",
     "kind": "spread",
-    "line": 8.5,
-    "odds": -105,
+    "line": 9.5,
+    "odds": -117,
     "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
-    "blend_p": 0.4382,
-    "agree": 1,
+    "p": 0.5163,
+    "q": 0.5163,
+    "blend_p": 0.4708,
+    "agree": 2,
     "n": 4
    },
    {
@@ -3627,81 +3612,13 @@
     "site": "away",
     "kind": "ml",
     "line": null,
-    "odds": 361,
+    "odds": 357,
     "priced": true,
-    "p": 0.1907,
-    "q": 0.1907,
+    "p": 0.1927,
+    "q": 0.1927,
     "blend_p": 0.1963,
     "agree": 0,
     "n": 4
-   },
-   {
-    "id": "2026-12-17-illinois-st-murray-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Murray St.",
-    "opp": "Illinois St.",
-    "site": "home",
-    "kind": "spread",
-    "line": -9.5,
-    "odds": -108,
-    "priced": true,
-    "p": 0.4954,
-    "q": 0.4954,
-    "blend_p": 0.4191,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-17-illinois-st-murray-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Murray St.",
-    "opp": "Illinois St.",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -451,
-    "priced": true,
-    "p": 0.8049,
-    "q": 0.8049,
-    "blend_p": 0.7194,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-17-illinois-st-murray-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Illinois St.",
-    "opp": "Murray St.",
-    "site": "away",
-    "kind": "spread",
-    "line": 9.5,
-    "odds": -112,
-    "priced": true,
-    "p": 0.5046,
-    "q": 0.5046,
-    "blend_p": 0.5809,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-17-illinois-st-murray-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Illinois St.",
-    "opp": "Murray St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 352,
-    "priced": true,
-    "p": 0.1951,
-    "q": 0.1951,
-    "blend_p": 0.2806,
-    "agree": 0,
-    "n": 5
    },
    {
     "id": "2026-12-17-north-carolina-a-t-howard",
@@ -3847,12 +3764,12 @@
     "opp": "Manhattan",
     "site": "home",
     "kind": "spread",
-    "line": -1.5,
-    "odds": -112,
+    "line": -2.5,
+    "odds": -106,
     "priced": true,
-    "p": 0.5046,
-    "q": 0.5046,
-    "blend_p": 0.5862,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.5536,
     "agree": 5,
     "n": 5
    },
@@ -3865,10 +3782,10 @@
     "site": "home",
     "kind": "ml",
     "line": null,
-    "odds": -127,
+    "odds": -148,
     "priced": true,
-    "p": 0.5378,
-    "q": 0.5378,
+    "p": 0.5758,
+    "q": 0.5758,
     "blend_p": 0.6339,
     "agree": 5,
     "n": 5
@@ -3881,12 +3798,12 @@
     "opp": "Wagner",
     "site": "away",
     "kind": "spread",
-    "line": 1.5,
-    "odds": -108,
+    "line": 2.5,
+    "odds": -114,
     "priced": true,
-    "p": 0.4954,
-    "q": 0.4954,
-    "blend_p": 0.4138,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.4464,
     "agree": 0,
     "n": 5
    },
@@ -3899,10 +3816,10 @@
     "site": "away",
     "kind": "ml",
     "line": null,
-    "odds": 106,
+    "odds": 123,
     "priced": true,
-    "p": 0.4622,
-    "q": 0.4622,
+    "p": 0.4242,
+    "q": 0.4242,
     "blend_p": 0.3661,
     "agree": 0,
     "n": 5
@@ -3983,13 +3900,13 @@
     "opp": "Green Bay",
     "site": "home",
     "kind": "spread",
-    "line": -1.5,
-    "odds": -101,
+    "line": 1.5,
+    "odds": -120,
     "priced": true,
-    "p": 0.478,
-    "q": 0.478,
-    "blend_p": 0.4724,
-    "agree": 1,
+    "p": 0.522,
+    "q": 0.522,
+    "blend_p": 0.5706,
+    "agree": 5,
     "n": 5
    },
    {
@@ -4001,10 +3918,10 @@
     "site": "home",
     "kind": "ml",
     "line": null,
-    "odds": -119,
+    "odds": -105,
     "priced": true,
-    "p": 0.5209,
-    "q": 0.5209,
+    "p": 0.4884,
+    "q": 0.4884,
     "blend_p": 0.5218,
     "agree": 3,
     "n": 5
@@ -4017,13 +3934,13 @@
     "opp": "North Dakota",
     "site": "away",
     "kind": "spread",
-    "line": 1.5,
-    "odds": -120,
+    "line": -1.5,
+    "odds": -101,
     "priced": true,
-    "p": 0.522,
-    "q": 0.522,
-    "blend_p": 0.5276,
-    "agree": 4,
+    "p": 0.478,
+    "q": 0.478,
+    "blend_p": 0.4294,
+    "agree": 0,
     "n": 5
    },
    {
@@ -4035,10 +3952,10 @@
     "site": "away",
     "kind": "ml",
     "line": null,
-    "odds": -101,
+    "odds": -115,
     "priced": true,
-    "p": 0.4791,
-    "q": 0.4791,
+    "p": 0.5116,
+    "q": 0.5116,
     "blend_p": 0.4782,
     "agree": 2,
     "n": 5
