@@ -1,157 +1,12 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T12:35:25-05:00",
+ "generated_at": "2026-12-23T19:31:23-05:00",
  "notes": [
-  "9 D1 games on the board. Coverage: Torvik 0, Haslametrics 9, ESPN 9, DRatings 9, Massey 7, CBBD 9, DraftKings lines 9.",
+  "9 D1 games on the board (7 locked at tip). Coverage: Torvik 0, Haslametrics 2, ESPN 2, DRatings 2, Massey 2, CBBD 2, DraftKings lines 2.",
   "Torvik is dormant: cbbdata has no 2026-27 T-Rank numbers yet. It rejoins automatically when they appear.",
   "1 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
  ],
  "games": [
-  {
-   "id": "2026-12-23-idaho-arizona-st",
-   "away": "Idaho",
-   "home": "Arizona St.",
-   "away_conf": "BSky",
-   "home_conf": "B12",
-   "short": {},
-   "neutral": false,
-   "site": "at Arizona St.",
-   "tip": "8 PM ET",
-   "tip_sort": 1200,
-   "tv": "ESPN+",
-   "sources": {
-    "hasla": {
-     "margin": 16.65,
-     "total": 143.2,
-     "note": "Published projection: Idaho 63.3, Arizona St. 79.9."
-    },
-    "dratings": {
-     "margin": 19.5,
-     "total": 148.1,
-     "note": "Published projection: Idaho 64.3, Arizona St. 83.8."
-    },
-    "massey": {
-     "margin": 16.5,
-     "total": 149.5,
-     "note": "Published median margin: Arizona St. by 16.5, total 149.5."
-    },
-    "espn": {
-     "margin": 16.88,
-     "derived": true,
-     "note": "BPI matchup predictor: Arizona St. 93.6% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": 13.26,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 65.3 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": -21.5,
-    "total": 145.5,
-    "book": "DraftKings",
-    "ml_home": -4500,
-    "ml_away": 2000,
-    "sp_home": -108,
-    "sp_away": -112
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.212,
-      "espn": 0.159,
-      "dratings": 0.173,
-      "massey": 0.145,
-      "cbbd": 0.147
-     }
-    },
-    "home": {
-     "basis": "conference",
-     "w": {
-      "torvik": 0.167,
-      "hasla": 0.175,
-      "espn": 0.158,
-      "dratings": 0.172,
-      "massey": 0.161,
-      "cbbd": 0.166
-     }
-    },
-    "used": {
-     "hasla": 0.232,
-     "espn": 0.19,
-     "dratings": 0.207,
-     "massey": 0.183,
-     "cbbd": 0.188
-    },
-    "used_total": {
-     "hasla": 0.302,
-     "dratings": 0.332,
-     "massey": 0.366
-    }
-   },
-   "blend": {
-    "margin": 16.62,
-    "src_sd": 1.98,
-    "model_sd": 12.08,
-    "sd": 12.24,
-    "p_home": 0.9127,
-    "p_sd": 0.0268,
-    "total": 147.1,
-    "total_sd": 16.8,
-    "baseline_total": 149.2,
-    "lean": "near",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "Arizona St.",
-    "dog": "Idaho",
-    "p": 0.9127,
-    "margin": 16.62,
-    "lock": true
-   },
-   "momentum": {
-    "Idaho": {
-     "n": 5,
-     "avg": 5.4,
-     "last": [
-      3.6,
-      -1.2,
-      1.3,
-      23.1,
-      0.0
-     ],
-     "flag": null,
-     "index": 0.1,
-     "sd": 0.21,
-     "tag": "Steady"
-    },
-    "Arizona St.": {
-     "n": 5,
-     "avg": 4.9,
-     "last": [
-      -0.3,
-      5.3,
-      10.2,
-      1.2,
-      8.3
-     ],
-     "flag": null,
-     "index": 0.13,
-     "sd": 0.29,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Strong",
-   "tier_reason": "4 core systems agree (win chance ±3%)",
-   "result": null
-  },
   {
    "id": "2026-12-23-georgetown-connecticut",
    "away": "Georgetown",
@@ -295,7 +150,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±4%)",
-   "result": null
+   "result": {
+    "label": "Won by 24, 8.5 better our number",
+    "tags": [],
+    "score": [
+     63,
+     87
+    ],
+    "model_err": 8.46,
+    "src_err": {
+     "market": 10.5,
+     "hasla": 4.68,
+     "espn": 6.57,
+     "dratings": 12.6,
+     "massey": 9.5,
+     "cbbd": 9.39
+    },
+    "src_tot_err": {
+     "hasla": 2.3,
+     "dratings": 2.6,
+     "massey": 0.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.2
+   }
   },
   {
    "id": "2026-12-23-southeastern-louisiana-dayton",
@@ -741,7 +620,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 18, 11.2 better our number",
+    "tags": [],
+    "score": [
+     92,
+     74
+    ],
+    "model_err": 11.2,
+    "src_err": {
+     "market": 11.5,
+     "hasla": 7.68,
+     "espn": 12.75,
+     "dratings": 11.4,
+     "massey": 14.5,
+     "cbbd": 9.32
+    },
+    "src_tot_err": {
+     "hasla": 23.1,
+     "dratings": 17.6,
+     "massey": 16.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 18.9
+   }
   },
   {
    "id": "2026-12-23-njit-wagner",
@@ -886,152 +789,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
-  },
-  {
-   "id": "2026-12-23-st-john-s-seton-hall",
-   "away": "St. John's",
-   "home": "Seton Hall",
-   "away_conf": "BE",
-   "home_conf": "BE",
-   "short": {},
-   "neutral": false,
-   "site": "at Seton Hall",
-   "tip": "8 PM ET",
-   "tip_sort": 1200,
-   "tv": "FS1",
-   "sources": {
-    "hasla": {
-     "margin": -7.92,
-     "total": 139.5,
-     "note": "Published projection: St. John's 73.7, Seton Hall 65.8."
+   "result": {
+    "label": "Won by 2, 3.8 short of our number",
+    "tags": [],
+    "score": [
+     69,
+     71
+    ],
+    "model_err": 3.83,
+    "src_err": {
+     "market": 3.5,
+     "hasla": 1.91,
+     "espn": 6.19,
+     "dratings": 1.5,
+     "massey": 5.5,
+     "cbbd": 4.32
     },
-    "dratings": {
-     "margin": -7.8,
-     "total": 143.8,
-     "note": "Published projection: St. John's 75.8, Seton Hall 68.0."
+    "src_tot_err": {
+     "hasla": 15.7,
+     "dratings": 9.9,
+     "massey": 5.5
     },
-    "massey": {
-     "margin": -4.5,
-     "total": 143.5,
-     "note": "Published median margin: St. John's by 4.5, total 143.5."
-    },
-    "espn": {
-     "margin": -3.98,
-     "derived": true,
-     "note": "BPI matchup predictor: Seton Hall 36.0% to win, converted to points at ±11.09."
-    },
-    "cbbd": {
-     "margin": -2.55,
-     "derived": true,
-     "note": "From CBBD ratings: net rating gap at 70.3 possessions, +3.0 home court (fallback)."
-    },
-    "torvik": {
-     "margin": null,
-     "note": "No number today."
-    }
-   },
-   "market": {
-    "spread_home": 7.5,
-    "total": 141.5,
-    "book": "DraftKings",
-    "ml_home": 278,
-    "ml_away": -349,
-    "sp_home": -103,
-    "sp_away": -117
-   },
-   "injuries": [],
-   "weights": {
-    "away": {
-     "basis": "team",
-     "w": {
-      "torvik": 0.165,
-      "hasla": 0.205,
-      "espn": 0.161,
-      "dratings": 0.146,
-      "massey": 0.159,
-      "cbbd": 0.163
-     }
-    },
-    "home": {
-     "basis": "team",
-     "w": {
-      "torvik": 0.166,
-      "hasla": 0.166,
-      "espn": 0.179,
-      "dratings": 0.153,
-      "massey": 0.166,
-      "cbbd": 0.171
-     }
-    },
-    "used": {
-     "hasla": 0.223,
-     "espn": 0.203,
-     "dratings": 0.179,
-     "massey": 0.194,
-     "cbbd": 0.2
-    },
-    "used_total": {
-     "hasla": 0.316,
-     "dratings": 0.321,
-     "massey": 0.363
-    }
-   },
-   "blend": {
-    "margin": -5.36,
-    "src_sd": 2.15,
-    "model_sd": 12.08,
-    "sd": 12.27,
-    "p_home": 0.3312,
-    "p_sd": 0.0636,
-    "total": 142.3,
-    "total_sd": 16.8,
-    "baseline_total": 146.2,
-    "lean": "near",
-    "n_sources": 5
-   },
-   "pick": {
-    "team": "St. John's",
-    "dog": "Seton Hall",
-    "p": 0.6688,
-    "margin": 5.36,
-    "lock": false
-   },
-   "momentum": {
-    "St. John's": {
-     "n": 5,
-     "avg": -1.1,
-     "last": [
-      13.5,
-      1.0,
-      -5.2,
-      -14.2,
-      -0.8
-     ],
-     "flag": null,
-     "index": -0.15,
-     "sd": 0.3,
-     "tag": "Steady"
-    },
-    "Seton Hall": {
-     "n": 5,
-     "avg": 7.2,
-     "last": [
-      25.9,
-      4.9,
-      8.3,
-      -5.3,
-      2.1
-     ],
-     "flag": null,
-     "index": 0.11,
-     "sd": 0.32,
-     "tag": "Steady"
-    }
-   },
-   "tier": "Mid",
-   "tier_reason": "thin margin",
-   "result": null
+    "won": true,
+    "hammer": null,
+    "total_err": 10.2
+   }
   },
   {
    "id": "2026-12-23-santa-clara-oregon-st",
@@ -1315,7 +1097,330 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
+   "result": {
+    "label": "Won by 12, 10.9 better our number",
+    "tags": [],
+    "score": [
+     73,
+     61
+    ],
+    "model_err": 10.9,
+    "src_err": {
+     "market": 8.5,
+     "hasla": 11.76,
+     "espn": 12.08,
+     "dratings": 8.3,
+     "cbbd": 11.24
+    },
+    "src_tot_err": {
+     "hasla": 27.7,
+     "dratings": 29.1
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 28.4
+   }
+  },
+  {
+   "id": "2026-12-23-idaho-arizona-st",
+   "away": "Idaho",
+   "home": "Arizona St.",
+   "away_conf": "BSky",
+   "home_conf": "B12",
+   "short": {},
+   "neutral": false,
+   "site": "at Arizona St.",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 16.65,
+     "total": 143.2,
+     "note": "Published projection: Idaho 63.3, Arizona St. 79.9."
+    },
+    "dratings": {
+     "margin": 19.5,
+     "total": 148.1,
+     "note": "Published projection: Idaho 64.3, Arizona St. 83.8."
+    },
+    "massey": {
+     "margin": 16.5,
+     "total": 149.5,
+     "note": "Published median margin: Arizona St. by 16.5, total 149.5."
+    },
+    "espn": {
+     "margin": 16.88,
+     "derived": true,
+     "note": "BPI matchup predictor: Arizona St. 93.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 13.32,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 65.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -21.5,
+    "total": 143.5,
+    "book": "DraftKings",
+    "ml_home": -4500,
+    "ml_away": 2000,
+    "sp_home": -108,
+    "sp_away": -112
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.212,
+      "espn": 0.159,
+      "dratings": 0.173,
+      "massey": 0.145,
+      "cbbd": 0.147
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.167,
+      "hasla": 0.175,
+      "espn": 0.158,
+      "dratings": 0.172,
+      "massey": 0.161,
+      "cbbd": 0.166
+     }
+    },
+    "used": {
+     "hasla": 0.232,
+     "espn": 0.19,
+     "dratings": 0.207,
+     "massey": 0.183,
+     "cbbd": 0.188
+    },
+    "used_total": {
+     "hasla": 0.302,
+     "dratings": 0.332,
+     "massey": 0.366
+    }
+   },
+   "blend": {
+    "margin": 16.63,
+    "src_sd": 1.96,
+    "model_sd": 12.08,
+    "sd": 12.24,
+    "p_home": 0.9129,
+    "p_sd": 0.0264,
+    "total": 147.1,
+    "total_sd": 16.8,
+    "baseline_total": 149.2,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Arizona St.",
+    "dog": "Idaho",
+    "p": 0.9129,
+    "margin": 16.63,
+    "lock": true
+   },
+   "momentum": {
+    "Idaho": {
+     "n": 5,
+     "avg": 5.4,
+     "last": [
+      3.6,
+      -1.2,
+      1.3,
+      23.1,
+      0.0
+     ],
+     "flag": null,
+     "index": 0.1,
+     "sd": 0.21,
+     "tag": "Steady"
+    },
+    "Arizona St.": {
+     "n": 5,
+     "avg": 4.9,
+     "last": [
+      -0.3,
+      5.3,
+      10.2,
+      1.2,
+      8.3
+     ],
+     "flag": null,
+     "index": 0.13,
+     "sd": 0.29,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±3%)",
    "result": null
+  },
+  {
+   "id": "2026-12-23-st-john-s-seton-hall",
+   "away": "St. John's",
+   "home": "Seton Hall",
+   "away_conf": "BE",
+   "home_conf": "BE",
+   "short": {},
+   "neutral": false,
+   "site": "at Seton Hall",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "FS1",
+   "sources": {
+    "hasla": {
+     "margin": -7.92,
+     "total": 139.5,
+     "note": "Published projection: St. John's 73.7, Seton Hall 65.8."
+    },
+    "dratings": {
+     "margin": -7.9,
+     "total": 145.3,
+     "note": "Published projection: St. John's 76.6, Seton Hall 68.7."
+    },
+    "massey": {
+     "margin": -4.5,
+     "total": 143.5,
+     "note": "Published median margin: St. John's by 4.5, total 143.5."
+    },
+    "espn": {
+     "margin": -3.98,
+     "derived": true,
+     "note": "BPI matchup predictor: Seton Hall 36.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -2.48,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 70.3 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 8.5,
+    "total": 140.5,
+    "book": "DraftKings",
+    "ml_home": 278,
+    "ml_away": -349,
+    "sp_home": -119,
+    "sp_away": -101
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.207,
+      "espn": 0.161,
+      "dratings": 0.145,
+      "massey": 0.159,
+      "cbbd": 0.163
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.168,
+      "espn": 0.179,
+      "dratings": 0.151,
+      "massey": 0.165,
+      "cbbd": 0.17
+     }
+    },
+    "used": {
+     "hasla": 0.225,
+     "espn": 0.204,
+     "dratings": 0.177,
+     "massey": 0.194,
+     "cbbd": 0.2
+    },
+    "used_total": {
+     "hasla": 0.312,
+     "dratings": 0.321,
+     "massey": 0.368
+    }
+   },
+   "blend": {
+    "margin": -5.36,
+    "src_sd": 2.19,
+    "model_sd": 12.08,
+    "sd": 12.28,
+    "p_home": 0.3312,
+    "p_sd": 0.0648,
+    "total": 142.8,
+    "total_sd": 16.8,
+    "baseline_total": 146.2,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "St. John's",
+    "dog": "Seton Hall",
+    "p": 0.6688,
+    "margin": 5.36,
+    "lock": false
+   },
+   "momentum": {
+    "St. John's": {
+     "n": 5,
+     "avg": -1.1,
+     "last": [
+      13.5,
+      1.0,
+      -5.2,
+      -14.2,
+      -0.8
+     ],
+     "flag": null,
+     "index": -0.15,
+     "sd": 0.3,
+     "tag": "Steady"
+    },
+    "Seton Hall": {
+     "n": 5,
+     "avg": 7.2,
+     "last": [
+      25.9,
+      4.9,
+      8.3,
+      -5.3,
+      2.1
+     ],
+     "flag": null,
+     "index": 0.11,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null,
+   "hammer": {
+    "id": "2026-12-23-st-john-s-seton-hall",
+    "team": "Seton Hall",
+    "side": "home",
+    "spread": 8.5,
+    "spread_home": 8.5,
+    "edge": 3.14,
+    "cover_p": 0.6009,
+    "agree": 5,
+    "n": 5
+   }
   }
  ],
  "waiting": [],
@@ -1342,8 +1447,8 @@
    "mae_ours": 9.68,
    "mae_dk": 9.38
   },
-  "legs": 32,
-  "games": 8,
+  "legs": 4,
+  "games": 1,
   "targets": {
    "500": {
     "pick": {
@@ -2446,7 +2551,7 @@
     "priced": true,
     "p": 0.4954,
     "q": 0.4954,
-    "blend_p": 0.3451,
+    "blend_p": 0.3454,
     "agree": 0,
     "n": 5
    },
@@ -2463,7 +2568,7 @@
     "priced": true,
     "p": 0.974,
     "q": 0.974,
-    "blend_p": 0.9127,
+    "blend_p": 0.9129,
     "agree": 5,
     "n": 5
    },
@@ -2480,7 +2585,7 @@
     "priced": true,
     "p": 0.5046,
     "q": 0.5046,
-    "blend_p": 0.6549,
+    "blend_p": 0.6546,
     "agree": 5,
     "n": 5
    },
@@ -2497,347 +2602,7 @@
     "priced": true,
     "p": 0.026,
     "q": 0.026,
-    "blend_p": 0.0873,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-georgetown-connecticut",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Connecticut",
-    "opp": "Georgetown",
-    "site": "home",
-    "kind": "spread",
-    "line": -13.5,
-    "odds": -105,
-    "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
-    "blend_p": 0.5654,
-    "agree": 4,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-georgetown-connecticut",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Connecticut",
-    "opp": "Georgetown",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -980,
-    "priced": true,
-    "p": 0.8982,
-    "q": 0.8982,
-    "blend_p": 0.8953,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-georgetown-connecticut",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Georgetown",
-    "opp": "Connecticut",
-    "site": "away",
-    "kind": "spread",
-    "line": 13.5,
-    "odds": -115,
-    "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
-    "blend_p": 0.4346,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-georgetown-connecticut",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Georgetown",
-    "opp": "Connecticut",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 690,
-    "priced": true,
-    "p": 0.1018,
-    "q": 0.1018,
-    "blend_p": 0.1047,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-southeastern-louisiana-dayton",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Dayton",
-    "opp": "Southeastern Louisiana",
-    "site": "home",
-    "kind": "spread",
-    "line": -17.5,
-    "odds": -103,
-    "priced": true,
-    "p": 0.4837,
-    "q": 0.4837,
-    "blend_p": 0.3988,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-southeastern-louisiana-dayton",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Dayton",
-    "opp": "Southeastern Louisiana",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -2100,
-    "priced": true,
-    "p": 0.9485,
-    "q": 0.9485,
-    "blend_p": 0.8787,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-southeastern-louisiana-dayton",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Southeastern Louisiana",
-    "opp": "Dayton",
-    "site": "away",
-    "kind": "spread",
-    "line": 17.5,
-    "odds": -117,
-    "priced": true,
-    "p": 0.5163,
-    "q": 0.5163,
-    "blend_p": 0.6012,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-southeastern-louisiana-dayton",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Southeastern Louisiana",
-    "opp": "Dayton",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 1260,
-    "priced": true,
-    "p": 0.0515,
-    "q": 0.0515,
-    "blend_p": 0.1213,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-marquette-butler",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Butler",
-    "opp": "Marquette",
-    "site": "home",
-    "kind": "spread",
-    "line": 8.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5012,
-    "q": 0.5012,
-    "blend_p": 0.5242,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-marquette-butler",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Butler",
-    "opp": "Marquette",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 303,
-    "priced": true,
-    "p": 0.222,
-    "q": 0.222,
-    "blend_p": 0.2656,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-marquette-butler",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Marquette",
-    "opp": "Butler",
-    "site": "away",
-    "kind": "spread",
-    "line": -8.5,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4988,
-    "q": 0.4988,
-    "blend_p": 0.4758,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-marquette-butler",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Marquette",
-    "opp": "Butler",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -382,
-    "priced": true,
-    "p": 0.778,
-    "q": 0.778,
-    "blend_p": 0.7344,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-ohio-robert-morris",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Robert Morris",
-    "opp": "Ohio",
-    "site": "home",
-    "kind": "spread",
-    "line": 6.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5,
-    "q": 0.5,
-    "blend_p": 0.4903,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-ohio-robert-morris",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Robert Morris",
-    "opp": "Ohio",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 215,
-    "priced": true,
-    "p": 0.2912,
-    "q": 0.2912,
-    "blend_p": 0.2905,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-ohio-robert-morris",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Ohio",
-    "opp": "Robert Morris",
-    "site": "away",
-    "kind": "spread",
-    "line": -6.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5,
-    "q": 0.5,
-    "blend_p": 0.5097,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-ohio-robert-morris",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Ohio",
-    "opp": "Robert Morris",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -265,
-    "priced": true,
-    "p": 0.7088,
-    "q": 0.7088,
-    "blend_p": 0.7095,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-njit-wagner",
-    "tip_sort": 780,
-    "big": false,
-    "team": "Wagner",
-    "opp": "NJIT",
-    "site": "home",
-    "kind": "spread",
-    "line": -5.5,
-    "odds": -101,
-    "priced": true,
-    "p": 0.4791,
-    "q": 0.4791,
-    "blend_p": 0.5108,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-njit-wagner",
-    "tip_sort": 780,
-    "big": false,
-    "team": "Wagner",
-    "opp": "NJIT",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -219,
-    "priced": true,
-    "p": 0.6677,
-    "q": 0.6677,
-    "blend_p": 0.6832,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-njit-wagner",
-    "tip_sort": 780,
-    "big": false,
-    "team": "NJIT",
-    "opp": "Wagner",
-    "site": "away",
-    "kind": "spread",
-    "line": 5.5,
-    "odds": -119,
-    "priced": true,
-    "p": 0.5209,
-    "q": 0.5209,
-    "blend_p": 0.4892,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2026-12-23-njit-wagner",
-    "tip_sort": 780,
-    "big": false,
-    "team": "NJIT",
-    "opp": "Wagner",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 179,
-    "priced": true,
-    "p": 0.3323,
-    "q": 0.3323,
-    "blend_p": 0.3168,
+    "blend_p": 0.0871,
     "agree": 0,
     "n": 5
    },
@@ -2849,13 +2614,13 @@
     "opp": "St. John's",
     "site": "home",
     "kind": "spread",
-    "line": 7.5,
-    "odds": -103,
+    "line": 8.5,
+    "odds": -119,
     "priced": true,
-    "p": 0.4837,
-    "q": 0.4837,
-    "blend_p": 0.5692,
-    "agree": 3,
+    "p": 0.5209,
+    "q": 0.5209,
+    "blend_p": 0.6009,
+    "agree": 5,
     "n": 5
    },
    {
@@ -2883,13 +2648,13 @@
     "opp": "Seton Hall",
     "site": "away",
     "kind": "spread",
-    "line": -7.5,
-    "odds": -117,
+    "line": -8.5,
+    "odds": -101,
     "priced": true,
-    "p": 0.5163,
-    "q": 0.5163,
-    "blend_p": 0.4308,
-    "agree": 2,
+    "p": 0.4791,
+    "q": 0.4791,
+    "blend_p": 0.3991,
+    "agree": 0,
     "n": 5
    },
    {
@@ -2908,142 +2673,6 @@
     "blend_p": 0.6688,
     "agree": 5,
     "n": 5
-   },
-   {
-    "id": "2026-12-23-santa-clara-oregon-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Oregon St.",
-    "opp": "Santa Clara",
-    "site": "home",
-    "kind": "spread",
-    "line": -2.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5012,
-    "q": 0.5012,
-    "blend_p": 0.48,
-    "agree": 2,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-santa-clara-oregon-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Oregon St.",
-    "opp": "Santa Clara",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -149,
-    "priced": true,
-    "p": 0.5767,
-    "q": 0.5767,
-    "blend_p": 0.5617,
-    "agree": 4,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-santa-clara-oregon-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Santa Clara",
-    "opp": "Oregon St.",
-    "site": "away",
-    "kind": "spread",
-    "line": 2.5,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4988,
-    "q": 0.4988,
-    "blend_p": 0.52,
-    "agree": 2,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-santa-clara-oregon-st",
-    "tip_sort": 1080,
-    "big": false,
-    "team": "Santa Clara",
-    "opp": "Oregon St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 123,
-    "priced": true,
-    "p": 0.4233,
-    "q": 0.4233,
-    "blend_p": 0.4383,
-    "agree": 0,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-new-mexico-boise-st",
-    "tip_sort": 930,
-    "big": false,
-    "team": "Boise St.",
-    "opp": "New Mexico",
-    "site": "home",
-    "kind": "spread",
-    "line": 3.5,
-    "odds": -113,
-    "priced": true,
-    "p": 0.507,
-    "q": 0.507,
-    "blend_p": 0.5782,
-    "agree": 3,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-new-mexico-boise-st",
-    "tip_sort": 930,
-    "big": false,
-    "team": "Boise St.",
-    "opp": "New Mexico",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 130,
-    "priced": true,
-    "p": 0.4091,
-    "q": 0.4091,
-    "blend_p": 0.4641,
-    "agree": 1,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-new-mexico-boise-st",
-    "tip_sort": 930,
-    "big": false,
-    "team": "New Mexico",
-    "opp": "Boise St.",
-    "site": "away",
-    "kind": "spread",
-    "line": -3.5,
-    "odds": -107,
-    "priced": true,
-    "p": 0.493,
-    "q": 0.493,
-    "blend_p": 0.4218,
-    "agree": 1,
-    "n": 4
-   },
-   {
-    "id": "2026-12-23-new-mexico-boise-st",
-    "tip_sort": 930,
-    "big": false,
-    "team": "New Mexico",
-    "opp": "Boise St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -158,
-    "priced": true,
-    "p": 0.5909,
-    "q": 0.5909,
-    "blend_p": 0.5359,
-    "agree": 3,
-    "n": 4
    }
   ]
  },
