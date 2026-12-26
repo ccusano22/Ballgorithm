@@ -37,11 +37,13 @@ one was missing. `data/raw/<date>/status.json` records what worked on every run.
 - `model/run_daily.py` — grade what finished, build or refresh today's slate
 - `model/momentum.py` — Momentum Index (who is hot or cold, display only); writes `site/data/momentum.json` and a daily snapshot to `data/momentum/`
 - `model/longshots.py` — the Long shots tab (display only): the likeliest parlays at +500 / +1000 / +1500 / +2000 from DraftKings spreads and moneylines, and the legs for the parlay builder. Each leg's chance is DraftKings' no-vig price, moved toward our number only as far as our number has beaten the spread on graded games. Today's are saved on the slate as `longshots`; the season record goes in `state.json` → `longshots`
+- `model/teamlog.py` — every game on the board, rebuilt from the slate files each run, for the board's Teams tab; writes `site/data/teams.json`
 - `model/names.py`, `model/teams.json` — one name per team, plus every alias seen from other sites
 - `site/` — the board page and its data (`site/data/state.json` is the season's single source of truth)
 - `tests/test_engine.py` — simulated season check of the learning loop
 - `tests/test_momentum.py` — simulated checks of the Momentum Index
 - `tests/test_longshots.py` — the long-shot search against brute force, earned trust, devig, grading, freezing
+- `tests/test_teamlog.py` — checks of the Teams tab's game log
 - `research/momentum/` — the two-season backtest behind the Momentum Index, with findings
 - `research/longshots/backfill_odds.py` — one-time recovery of DraftKings prices for slates from before prices were kept, from the scoreboard snapshots in the repo's history; writes `data/odds_backfill.json` for the finder's backtest
 
