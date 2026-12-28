@@ -1,0 +1,3477 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T16:10:32-05:00",
+ "notes": [
+  "11 D1 games on the board. Coverage: Torvik 0, Haslametrics 9, ESPN 11, DRatings 10, Massey 9, CBBD 6, DraftKings lines 11.",
+  "Didn't load this run: Torvik. Those games use the remaining sources.",
+  "25 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
+ ],
+ "games": [
+  {
+   "id": "2026-12-28-jackson-st-mississippi",
+   "away": "Jackson St.",
+   "home": "Mississippi",
+   "away_conf": "SWAC",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Mississippi",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "SECN+",
+   "sources": {
+    "hasla": {
+     "margin": 37.35,
+     "total": 137.1,
+     "note": "Published projection: Jackson St. 49.9, Mississippi 87.2."
+    },
+    "dratings": {
+     "margin": 34.3,
+     "total": 144.5,
+     "note": "Published projection: Jackson St. 55.1, Mississippi 89.4."
+    },
+    "massey": {
+     "margin": 35.5,
+     "total": 147.5,
+     "note": "Published median margin: Mississippi by 35.5, total 147.5."
+    },
+    "espn": {
+     "margin": 29.41,
+     "derived": true,
+     "note": "BPI matchup predictor: Mississippi 99.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -33.5,
+    "total": 139.5,
+    "book": "DraftKings",
+    "ml_away": 7100,
+    "sp_home": -107,
+    "sp_away": -113
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.182,
+      "espn": 0.155,
+      "dratings": 0.179,
+      "massey": 0.177,
+      "cbbd": 0.141
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.173,
+      "espn": 0.165,
+      "dratings": 0.177,
+      "massey": 0.154,
+      "cbbd": 0.164
+     }
+    },
+    "used": {
+     "hasla": 0.261,
+     "espn": 0.235,
+     "dratings": 0.261,
+     "massey": 0.243
+    },
+    "used_total": {
+     "hasla": 0.33,
+     "dratings": 0.33,
+     "massey": 0.34
+    }
+   },
+   "blend": {
+    "margin": 34.24,
+    "src_sd": 2.94,
+    "model_sd": 12.07,
+    "sd": 12.42,
+    "p_home": 0.9971,
+    "p_sd": 0.0025,
+    "total": 143.1,
+    "total_sd": 16.8,
+    "baseline_total": 146.2,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Mississippi",
+    "dog": "Jackson St.",
+    "p": 0.9971,
+    "margin": 34.24,
+    "lock": true
+   },
+   "momentum": {
+    "Jackson St.": {
+     "n": 5,
+     "avg": -1.9,
+     "last": [
+      -5.9,
+      1.3,
+      -16.8,
+      11.8,
+      0.0
+     ],
+     "flag": null,
+     "index": -0.07,
+     "sd": 0.34,
+     "tag": "Steady"
+    },
+    "Mississippi": {
+     "n": 5,
+     "avg": 3.2,
+     "last": [
+      -0.6,
+      -3.7,
+      5.8,
+      12.9,
+      1.6
+     ],
+     "flag": null,
+     "index": -0.01,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±0%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-incarnate-word-arizona",
+   "away": "Incarnate Word",
+   "home": "Arizona",
+   "away_conf": "Slnd",
+   "home_conf": "B12",
+   "short": {},
+   "neutral": false,
+   "site": "at Arizona",
+   "tip": "9 PM ET",
+   "tip_sort": 1260,
+   "tv": "truTV",
+   "sources": {
+    "hasla": {
+     "margin": 43.11,
+     "total": 148.2,
+     "note": "Published projection: Incarnate Word 52.5, Arizona 95.7."
+    },
+    "dratings": {
+     "margin": 34.8,
+     "total": 151.6,
+     "note": "Published projection: Incarnate Word 58.4, Arizona 93.2."
+    },
+    "massey": {
+     "margin": 40.5,
+     "total": 153.5,
+     "note": "Published median margin: Arizona by 40.5, total 153.5."
+    },
+    "espn": {
+     "margin": 29.41,
+     "derived": true,
+     "note": "BPI matchup predictor: Arizona 99.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 33.71,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 71.6 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -36.5,
+    "total": 153.5,
+    "book": "DraftKings",
+    "ml_away": 10000,
+    "sp_home": -115,
+    "sp_away": -105
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.156,
+      "espn": 0.186,
+      "dratings": 0.15,
+      "massey": 0.185,
+      "cbbd": 0.157
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.154,
+      "espn": 0.242,
+      "dratings": 0.151,
+      "massey": 0.142,
+      "cbbd": 0.148
+     }
+    },
+    "used": {
+     "hasla": 0.186,
+     "espn": 0.256,
+     "dratings": 0.18,
+     "massey": 0.196,
+     "cbbd": 0.183
+    },
+    "used_total": {
+     "hasla": 0.348,
+     "dratings": 0.34,
+     "massey": 0.311
+    }
+   },
+   "blend": {
+    "margin": 35.88,
+    "src_sd": 4.91,
+    "model_sd": 12.07,
+    "sd": 13.03,
+    "p_home": 0.9971,
+    "p_sd": 0.0026,
+    "total": 151.0,
+    "total_sd": 16.8,
+    "baseline_total": 150.9,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Arizona",
+    "dog": "Incarnate Word",
+    "p": 0.9971,
+    "margin": 35.88,
+    "lock": true
+   },
+   "momentum": {
+    "Incarnate Word": {
+     "n": 5,
+     "avg": -2.4,
+     "last": [
+      -0.5,
+      10.2,
+      -2.0,
+      -13.1,
+      -6.8
+     ],
+     "flag": null,
+     "index": 0.06,
+     "sd": 0.33,
+     "tag": "Steady"
+    },
+    "Arizona": {
+     "n": 5,
+     "avg": 3.8,
+     "last": [
+      3.5,
+      -1.0,
+      10.8,
+      0.3,
+      5.6
+     ],
+     "flag": null,
+     "index": 0.18,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±0%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-gardner-webb-kentucky",
+   "away": "Gardner Webb",
+   "home": "Kentucky",
+   "away_conf": "BSth",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Kentucky",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "SEC Network",
+   "sources": {
+    "hasla": {
+     "margin": 29.1,
+     "total": 144.1,
+     "note": "Published projection: Gardner Webb 57.5, Kentucky 86.6."
+    },
+    "dratings": {
+     "margin": 32.0,
+     "total": 148.6,
+     "note": "Published projection: Gardner Webb 58.3, Kentucky 90.3."
+    },
+    "massey": {
+     "margin": 37.5,
+     "total": 152.5,
+     "note": "Published median margin: Kentucky by 37.5, total 152.5."
+    },
+    "espn": {
+     "margin": 27.25,
+     "derived": true,
+     "note": "BPI matchup predictor: Kentucky 99.3% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -30.5,
+    "total": 146.5,
+    "book": "DraftKings",
+    "ml_away": 5300,
+    "sp_home": -109,
+    "sp_away": -111
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.162,
+      "hasla": 0.171,
+      "espn": 0.174,
+      "dratings": 0.223,
+      "massey": 0.154,
+      "cbbd": 0.116
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.185,
+      "espn": 0.152,
+      "dratings": 0.172,
+      "massey": 0.157,
+      "cbbd": 0.167
+     }
+    },
+    "used": {
+     "hasla": 0.256,
+     "espn": 0.234,
+     "dratings": 0.285,
+     "massey": 0.224
+    },
+    "used_total": {
+     "hasla": 0.282,
+     "dratings": 0.39,
+     "massey": 0.328
+    }
+   },
+   "blend": {
+    "margin": 31.38,
+    "src_sd": 3.88,
+    "model_sd": 12.07,
+    "sd": 12.68,
+    "p_home": 0.9933,
+    "p_sd": 0.0042,
+    "total": 148.6,
+    "total_sd": 16.8,
+    "baseline_total": 148.9,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Kentucky",
+    "dog": "Gardner Webb",
+    "p": 0.9933,
+    "margin": 31.38,
+    "lock": true
+   },
+   "momentum": {
+    "Gardner Webb": {
+     "n": 5,
+     "avg": -2.9,
+     "last": [
+      -13.2,
+      -2.8,
+      2.1,
+      -7.3,
+      6.9
+     ],
+     "flag": null,
+     "index": 0.05,
+     "sd": 0.28,
+     "tag": "Steady"
+    },
+    "Kentucky": {
+     "n": 5,
+     "avg": 5.5,
+     "last": [
+      -4.7,
+      7.0,
+      1.6,
+      29.2,
+      -5.8
+     ],
+     "flag": null,
+     "index": 0.31,
+     "sd": 0.33,
+     "tag": "Warming"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±0%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-mississippi-valley-st-texas-tech",
+   "away": "Mississippi Valley St.",
+   "home": "Texas Tech",
+   "away_conf": "SWAC",
+   "home_conf": "B12",
+   "short": {},
+   "neutral": false,
+   "site": "at Texas Tech",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "ESPN+",
+   "sources": {
+    "massey": {
+     "margin": 45.5,
+     "total": 137.5,
+     "note": "Published median margin: Texas Tech by 45.5, total 137.5."
+    },
+    "espn": {
+     "margin": 30.47,
+     "derived": true,
+     "note": "BPI matchup predictor: Texas Tech 99.7% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 28.73,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 64.8 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "hasla": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "dratings": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -37.5,
+    "total": 133.5,
+    "book": "DraftKings",
+    "ml_away": 9700,
+    "sp_home": -113,
+    "sp_away": -107
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.182,
+      "espn": 0.209,
+      "dratings": 0.174,
+      "massey": 0.114,
+      "cbbd": 0.159
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.165,
+      "espn": 0.136,
+      "dratings": 0.183,
+      "massey": 0.172,
+      "cbbd": 0.179
+     }
+    },
+    "used": {
+     "espn": 0.356,
+     "massey": 0.295,
+     "cbbd": 0.349
+    },
+    "used_total": {
+     "massey": 1.0
+    }
+   },
+   "blend": {
+    "margin": 34.3,
+    "src_sd": 7.53,
+    "model_sd": 12.07,
+    "sd": 14.23,
+    "p_home": 0.992,
+    "p_sd": 0.0036,
+    "total": 137.5,
+    "total_sd": 16.8,
+    "baseline_total": 137.0,
+    "lean": "near",
+    "n_sources": 3
+   },
+   "pick": {
+    "team": "Texas Tech",
+    "dog": "Mississippi Valley St.",
+    "p": 0.992,
+    "margin": 34.3,
+    "lock": true
+   },
+   "momentum": {
+    "Mississippi Valley St.": {
+     "n": 5,
+     "avg": 5.0,
+     "last": [
+      15.6,
+      -0.7,
+      -8.8,
+      7.2,
+      11.7
+     ],
+     "flag": null,
+     "index": 0.09,
+     "sd": 0.31,
+     "tag": "Steady"
+    },
+    "Texas Tech": {
+     "n": 5,
+     "avg": -0.9,
+     "last": [
+      -4.2,
+      13.3,
+      -7.8,
+      13.1,
+      -18.7
+     ],
+     "flag": null,
+     "index": -0.2,
+     "sd": 0.3,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "2 core systems agree (win chance ±0%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-louisiana-monroe-oklahoma",
+   "away": "Louisiana Monroe",
+   "home": "Oklahoma",
+   "away_conf": "SB",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Oklahoma",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "SECN+",
+   "sources": {
+    "hasla": {
+     "margin": 20.55,
+     "total": 137.5,
+     "note": "Published projection: Louisiana Monroe 58.5, Oklahoma 79.0."
+    },
+    "dratings": {
+     "margin": 26.9,
+     "total": 145.7,
+     "note": "Published projection: Louisiana Monroe 59.4, Oklahoma 86.3."
+    },
+    "espn": {
+     "margin": 24.07,
+     "derived": true,
+     "note": "BPI matchup predictor: Oklahoma 98.5% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -27.5,
+    "total": 143.5,
+    "book": "DraftKings",
+    "ml_home": -7400,
+    "ml_away": 2600,
+    "sp_home": -109,
+    "sp_away": -111
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.164,
+      "espn": 0.176,
+      "dratings": 0.181,
+      "massey": 0.171,
+      "cbbd": 0.142
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.177,
+      "espn": 0.153,
+      "dratings": 0.18,
+      "massey": 0.157,
+      "cbbd": 0.167
+     }
+    },
+    "used": {
+     "hasla": 0.33,
+     "espn": 0.319,
+     "dratings": 0.35
+    },
+    "used_total": {
+     "hasla": 0.494,
+     "dratings": 0.506
+    }
+   },
+   "blend": {
+    "margin": 23.9,
+    "src_sd": 2.6,
+    "model_sd": 12.07,
+    "sd": 12.35,
+    "p_home": 0.9735,
+    "p_sd": 0.0131,
+    "total": 141.6,
+    "total_sd": 16.8,
+    "baseline_total": 146.8,
+    "lean": "near",
+    "n_sources": 3
+   },
+   "pick": {
+    "team": "Oklahoma",
+    "dog": "Louisiana Monroe",
+    "p": 0.9735,
+    "margin": 23.9,
+    "lock": true
+   },
+   "momentum": {
+    "Louisiana Monroe": {
+     "n": 5,
+     "avg": 1.4,
+     "last": [
+      -10.0,
+      -0.8,
+      2.5,
+      3.7,
+      11.7
+     ],
+     "flag": null,
+     "index": 0.09,
+     "sd": 0.29,
+     "tag": "Steady"
+    },
+    "Oklahoma": {
+     "n": 5,
+     "avg": 5.4,
+     "last": [
+      -5.3,
+      16.6,
+      17.7,
+      16.8,
+      -18.8
+     ],
+     "flag": null,
+     "index": 0.33,
+     "sd": 0.32,
+     "tag": "Warming"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-washington-st-lsu",
+   "away": "Washington St.",
+   "home": "LSU",
+   "away_conf": "P12",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at LSU",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "SECN+",
+   "sources": {
+    "hasla": {
+     "margin": 23.29,
+     "total": 152.6,
+     "note": "Published projection: Washington St. 64.7, LSU 88.0."
+    },
+    "dratings": {
+     "margin": 22.3,
+     "total": 153.3,
+     "note": "Published projection: Washington St. 65.5, LSU 87.8."
+    },
+    "massey": {
+     "margin": 12.5,
+     "total": 156.5,
+     "note": "Published median margin: LSU by 12.5, total 156.5."
+    },
+    "espn": {
+     "margin": 18.46,
+     "derived": true,
+     "note": "BPI matchup predictor: LSU 95.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 20.8,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -19.5,
+    "total": 151.5,
+    "book": "DraftKings",
+    "ml_home": -3900,
+    "ml_away": 1900,
+    "sp_home": -111,
+    "sp_away": -108
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.177,
+      "espn": 0.163,
+      "dratings": 0.182,
+      "massey": 0.145,
+      "cbbd": 0.168
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.155,
+      "espn": 0.135,
+      "dratings": 0.145,
+      "massey": 0.194,
+      "cbbd": 0.206
+     }
+    },
+    "used": {
+     "hasla": 0.199,
+     "espn": 0.178,
+     "dratings": 0.196,
+     "massey": 0.203,
+     "cbbd": 0.224
+    },
+    "used_total": {
+     "hasla": 0.314,
+     "dratings": 0.394,
+     "massey": 0.292
+    }
+   },
+   "blend": {
+    "margin": 19.49,
+    "src_sd": 3.85,
+    "model_sd": 12.07,
+    "sd": 12.67,
+    "p_home": 0.938,
+    "p_sd": 0.0453,
+    "total": 154.0,
+    "total_sd": 16.8,
+    "baseline_total": 151.8,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "LSU",
+    "dog": "Washington St.",
+    "p": 0.938,
+    "margin": 19.49,
+    "lock": true
+   },
+   "momentum": {
+    "Washington St.": {
+     "n": 5,
+     "avg": -9.3,
+     "last": [
+      -16.2,
+      -19.4,
+      11.8,
+      -23.7,
+      1.2
+     ],
+     "flag": null,
+     "index": -0.24,
+     "sd": 0.33,
+     "tag": "Steady"
+    },
+    "LSU": {
+     "n": 5,
+     "avg": 9.4,
+     "last": [
+      -2.4,
+      5.1,
+      24.4,
+      29.6,
+      -9.7
+     ],
+     "flag": null,
+     "index": -0.0,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±5%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-campbell-mississippi-st",
+   "away": "Campbell",
+   "home": "Mississippi St.",
+   "away_conf": "CAA",
+   "home_conf": "SEC",
+   "short": {},
+   "neutral": false,
+   "site": "at Mississippi St.",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "SECN+",
+   "sources": {
+    "hasla": {
+     "margin": 16.25,
+     "total": 152.7,
+     "note": "Published projection: Campbell 68.2, Mississippi St. 84.5."
+    },
+    "dratings": {
+     "margin": 16.7,
+     "total": 153.5,
+     "note": "Published projection: Campbell 68.4, Mississippi St. 85.1."
+    },
+    "massey": {
+     "margin": 17.5,
+     "total": 153.5,
+     "note": "Published median margin: Mississippi St. by 17.5, total 153.5."
+    },
+    "espn": {
+     "margin": 17.53,
+     "derived": true,
+     "note": "BPI matchup predictor: Mississippi St. 94.3% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -18.5,
+    "total": 152.5,
+    "book": "DraftKings",
+    "ml_home": -2300,
+    "ml_away": 1320,
+    "sp_home": -109,
+    "sp_away": -111
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.179,
+      "espn": 0.19,
+      "dratings": 0.161,
+      "massey": 0.164,
+      "cbbd": 0.141
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.192,
+      "espn": 0.174,
+      "dratings": 0.167,
+      "massey": 0.146,
+      "cbbd": 0.155
+     }
+    },
+    "used": {
+     "hasla": 0.27,
+     "espn": 0.265,
+     "dratings": 0.239,
+     "massey": 0.225
+    },
+    "used_total": {
+     "hasla": 0.293,
+     "dratings": 0.379,
+     "massey": 0.328
+    }
+   },
+   "blend": {
+    "margin": 16.98,
+    "src_sd": 0.54,
+    "model_sd": 12.07,
+    "sd": 12.08,
+    "p_home": 0.92,
+    "p_sd": 0.0067,
+    "total": 153.3,
+    "total_sd": 16.8,
+    "baseline_total": 149.6,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Mississippi St.",
+    "dog": "Campbell",
+    "p": 0.92,
+    "margin": 16.98,
+    "lock": true
+   },
+   "momentum": {
+    "Campbell": {
+     "n": 5,
+     "avg": 5.3,
+     "last": [
+      -1.4,
+      0.6,
+      -2.1,
+      19.4,
+      9.8
+     ],
+     "flag": null,
+     "index": 0.21,
+     "sd": 0.32,
+     "tag": "Steady"
+    },
+    "Mississippi St.": {
+     "n": 5,
+     "avg": -0.9,
+     "last": [
+      -11.5,
+      -4.1,
+      -2.5,
+      8.8,
+      4.6
+     ],
+     "flag": null,
+     "index": -0.15,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±1%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-stetson-central-arkansas",
+   "away": "Stetson",
+   "home": "Central Arkansas",
+   "away_conf": "ASun",
+   "home_conf": "UAC",
+   "short": {},
+   "neutral": false,
+   "site": "at Central Arkansas",
+   "tip": "7:30 PM ET",
+   "tip_sort": 1170,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 17.96,
+     "total": 156.4,
+     "note": "Published projection: Stetson 69.2, Central Arkansas 87.2."
+    },
+    "dratings": {
+     "margin": 12.7,
+     "total": 155.5,
+     "note": "Published projection: Stetson 71.4, Central Arkansas 84.1."
+    },
+    "espn": {
+     "margin": 13.78,
+     "derived": true,
+     "note": "BPI matchup predictor: Central Arkansas 89.3% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 15.37,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 71.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -14.5,
+    "total": 156.5,
+    "book": "DraftKings",
+    "ml_home": -1120,
+    "ml_away": 770,
+    "sp_home": -106,
+    "sp_away": -114
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.174,
+      "espn": 0.167,
+      "dratings": 0.195,
+      "massey": 0.164,
+      "cbbd": 0.135
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.182,
+      "espn": 0.161,
+      "dratings": 0.197,
+      "massey": 0.154,
+      "cbbd": 0.141
+     }
+    },
+    "used": {
+     "hasla": 0.263,
+     "espn": 0.243,
+     "dratings": 0.29,
+     "cbbd": 0.205
+    },
+    "used_total": {
+     "hasla": 0.512,
+     "dratings": 0.488
+    }
+   },
+   "blend": {
+    "margin": 14.89,
+    "src_sd": 1.98,
+    "model_sd": 12.07,
+    "sd": 12.23,
+    "p_home": 0.8883,
+    "p_sd": 0.0292,
+    "total": 156.0,
+    "total_sd": 16.8,
+    "baseline_total": 155.7,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Central Arkansas",
+    "dog": "Stetson",
+    "p": 0.8883,
+    "margin": 14.89,
+    "lock": false
+   },
+   "momentum": {
+    "Stetson": {
+     "n": 5,
+     "avg": -2.2,
+     "last": [
+      -11.6,
+      2.5,
+      1.9,
+      3.1,
+      -6.8
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.3,
+     "tag": "Steady"
+    },
+    "Central Arkansas": {
+     "n": 5,
+     "avg": 0.4,
+     "last": [
+      7.0,
+      -12.9,
+      13.3,
+      -6.9,
+      1.6
+     ],
+     "flag": null,
+     "index": -0.06,
+     "sd": 0.26,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±3%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-cornell-washington",
+   "away": "Cornell",
+   "home": "Washington",
+   "away_conf": "Ivy",
+   "home_conf": "B10",
+   "short": {},
+   "neutral": false,
+   "site": "at Washington",
+   "tip": "10 PM ET",
+   "tip_sort": 1320,
+   "tv": "NBCSN",
+   "sources": {
+    "hasla": {
+     "margin": 12.37,
+     "total": 160.4,
+     "note": "Published projection: Cornell 74.0, Washington 86.4."
+    },
+    "dratings": {
+     "margin": 12.9,
+     "total": 159.7,
+     "note": "Published projection: Cornell 73.4, Washington 86.3."
+    },
+    "massey": {
+     "margin": 13.5,
+     "total": 161.5,
+     "note": "Published median margin: Washington by 13.5, total 161.5."
+    },
+    "espn": {
+     "margin": 12.08,
+     "derived": true,
+     "note": "BPI matchup predictor: Washington 86.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -16.5,
+    "total": 161.5,
+    "book": "DraftKings",
+    "ml_home": -1500,
+    "ml_away": 970,
+    "sp_home": -103,
+    "sp_away": -118
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.161,
+      "espn": 0.18,
+      "dratings": 0.169,
+      "massey": 0.191,
+      "cbbd": 0.134
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.189,
+      "espn": 0.165,
+      "dratings": 0.185,
+      "massey": 0.148,
+      "cbbd": 0.147
+     }
+    },
+    "used": {
+     "hasla": 0.252,
+     "espn": 0.249,
+     "dratings": 0.255,
+     "massey": 0.244
+    },
+    "used_total": {
+     "hasla": 0.338,
+     "dratings": 0.355,
+     "massey": 0.306
+    }
+   },
+   "blend": {
+    "margin": 12.71,
+    "src_sd": 0.54,
+    "model_sd": 12.07,
+    "sd": 12.08,
+    "p_home": 0.8536,
+    "p_sd": 0.0102,
+    "total": 160.5,
+    "total_sd": 16.8,
+    "baseline_total": 150.6,
+    "lean": "over",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Washington",
+    "dog": "Cornell",
+    "p": 0.8536,
+    "margin": 12.71,
+    "lock": false
+   },
+   "momentum": {
+    "Cornell": {
+     "n": 5,
+     "avg": 2.0,
+     "last": [
+      8.8,
+      7.1,
+      -4.3,
+      4.9,
+      -6.7
+     ],
+     "flag": null,
+     "index": -0.01,
+     "sd": 0.22,
+     "tag": "Steady"
+    },
+    "Washington": {
+     "n": 5,
+     "avg": -0.1,
+     "last": [
+      7.7,
+      -11.5,
+      6.8,
+      -2.8,
+      -0.7
+     ],
+     "flag": null,
+     "index": -0.01,
+     "sd": 0.27,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±1%)",
+   "result": null,
+   "hammer": {
+    "id": "2026-12-28-cornell-washington",
+    "team": "Cornell",
+    "side": "away",
+    "spread": 16.5,
+    "spread_home": -16.5,
+    "edge": 3.79,
+    "cover_p": 0.6231,
+    "agree": 4,
+    "n": 4
+   }
+  },
+  {
+   "id": "2026-12-28-charleston-southern-old-dominion",
+   "away": "Charleston Southern",
+   "home": "Old Dominion",
+   "away_conf": "BSth",
+   "home_conf": "SB",
+   "short": {},
+   "neutral": false,
+   "site": "at Old Dominion",
+   "tip": "5 PM ET",
+   "tip_sort": 1020,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 15.57,
+     "total": 139.9,
+     "note": "Published projection: Charleston Southern 62.2, Old Dominion 77.8."
+    },
+    "dratings": {
+     "margin": 11.2,
+     "total": 144.8,
+     "note": "Published projection: Charleston Southern 66.8, Old Dominion 78.0."
+    },
+    "massey": {
+     "margin": 8.5,
+     "total": 148.5,
+     "note": "Published median margin: Old Dominion by 8.5, total 148.5."
+    },
+    "espn": {
+     "margin": 11.12,
+     "derived": true,
+     "note": "BPI matchup predictor: Old Dominion 84.2% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 12.68,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 65.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -10.5,
+    "total": 145.5,
+    "book": "DraftKings",
+    "ml_home": -770,
+    "ml_away": 563,
+    "sp_home": -118,
+    "sp_away": -102
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.159,
+      "hasla": 0.158,
+      "espn": 0.196,
+      "dratings": 0.236,
+      "massey": 0.143,
+      "cbbd": 0.108
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.162,
+      "hasla": 0.166,
+      "espn": 0.221,
+      "dratings": 0.188,
+      "massey": 0.144,
+      "cbbd": 0.12
+     }
+    },
+    "used": {
+     "hasla": 0.193,
+     "espn": 0.248,
+     "dratings": 0.252,
+     "massey": 0.171,
+     "cbbd": 0.135
+    },
+    "used_total": {
+     "hasla": 0.287,
+     "dratings": 0.347,
+     "massey": 0.366
+    }
+   },
+   "blend": {
+    "margin": 11.76,
+    "src_sd": 2.31,
+    "model_sd": 12.07,
+    "sd": 12.29,
+    "p_home": 0.8307,
+    "p_sd": 0.0463,
+    "total": 144.8,
+    "total_sd": 16.8,
+    "baseline_total": 144.9,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Old Dominion",
+    "dog": "Charleston Southern",
+    "p": 0.8307,
+    "margin": 11.76,
+    "lock": false
+   },
+   "momentum": {
+    "Charleston Southern": {
+     "n": 5,
+     "avg": 2.2,
+     "last": [
+      19.8,
+      -1.2,
+      3.9,
+      -8.2,
+      -3.1
+     ],
+     "flag": null,
+     "index": -0.1,
+     "sd": 0.28,
+     "tag": "Steady"
+    },
+    "Old Dominion": {
+     "n": 5,
+     "avg": 5.3,
+     "last": [
+      4.5,
+      7.5,
+      -1.2,
+      -10.6,
+      26.5
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.3,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±5%)",
+   "result": null
+  },
+  {
+   "id": "2026-12-28-west-florida-tarleton-st",
+   "away": "West Florida",
+   "home": "Tarleton St.",
+   "away_conf": "ASun",
+   "home_conf": "UAC",
+   "short": {},
+   "neutral": false,
+   "site": "at Tarleton St.",
+   "tip": "8 PM ET",
+   "tip_sort": 1200,
+   "tv": "ESPN+",
+   "sources": {
+    "dratings": {
+     "margin": 8.7,
+     "total": 142.9,
+     "note": "Published projection: West Florida 67.1, Tarleton St. 75.8."
+    },
+    "massey": {
+     "margin": 12.5,
+     "total": 149.5,
+     "note": "Published median margin: Tarleton St. by 12.5, total 149.5."
+    },
+    "espn": {
+     "margin": 7.83,
+     "derived": true,
+     "note": "BPI matchup predictor: Tarleton St. 76.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 8.87,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.0 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "hasla": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -8.5,
+    "total": 139.5,
+    "book": "DraftKings",
+    "ml_home": -399,
+    "ml_away": 315,
+    "sp_home": -108,
+    "sp_away": -112
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.162,
+      "hasla": 0.178,
+      "espn": 0.187,
+      "dratings": 0.212,
+      "massey": 0.143,
+      "cbbd": 0.118
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.186,
+      "espn": 0.145,
+      "dratings": 0.202,
+      "massey": 0.158,
+      "cbbd": 0.144
+     }
+    },
+    "used": {
+     "espn": 0.254,
+     "dratings": 0.316,
+     "massey": 0.23,
+     "cbbd": 0.2
+    },
+    "used_total": {
+     "dratings": 0.463,
+     "massey": 0.537
+    }
+   },
+   "blend": {
+    "margin": 9.39,
+    "src_sd": 1.79,
+    "model_sd": 12.07,
+    "sd": 12.2,
+    "p_home": 0.7791,
+    "p_sd": 0.0409,
+    "total": 146.4,
+    "total_sd": 16.8,
+    "baseline_total": 149.9,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Tarleton St.",
+    "dog": "West Florida",
+    "p": 0.7791,
+    "margin": 9.39,
+    "lock": false
+   },
+   "momentum": {
+    "West Florida": {
+     "n": 5,
+     "avg": -8.1,
+     "last": [
+      -14.5,
+      -10.3,
+      -6.8,
+      -4.0,
+      -4.8
+     ],
+     "flag": null,
+     "index": -0.21,
+     "sd": 0.3,
+     "tag": "Steady"
+    },
+    "Tarleton St.": {
+     "n": 5,
+     "avg": -0.7,
+     "last": [
+      16.0,
+      -0.8,
+      0.3,
+      -26.1,
+      6.8
+     ],
+     "flag": null,
+     "index": -0.02,
+     "sd": 0.26,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "3 core systems agree (win chance ±4%)",
+   "result": null
+  }
+ ],
+ "waiting": [],
+ "hammer": {
+  "id": "2026-12-28-cornell-washington",
+  "team": "Cornell",
+  "side": "away",
+  "spread": 16.5,
+  "spread_home": -16.5,
+  "edge": 3.79,
+  "cover_p": 0.6231,
+  "agree": 4,
+  "n": 4
+ },
+ "graded": false,
+ "longshots": {
+  "v": 1,
+  "trust": {
+   "n": 1892,
+   "w": 0.0,
+   "w_raw": -0.1203,
+   "se": 0.0918,
+   "sigma": 11.76,
+   "mae_ours": 9.67,
+   "mae_dk": 9.37
+  },
+  "legs": 24,
+  "games": 6,
+  "targets": {
+   "500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-28-charleston-southern-old-dominion",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Old Dominion",
+       "opp": "Charleston Southern",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -770,
+       "priced": true,
+       "p": 0.8746,
+       "q": 0.8746,
+       "blend_p": 0.8307,
+       "agree": 5,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-campbell-mississippi-st",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Mississippi St.",
+       "opp": "Campbell",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -2300,
+       "priced": true,
+       "p": 0.9523,
+       "q": 0.9523,
+       "blend_p": 0.92,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-stetson-central-arkansas",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Central Arkansas",
+       "opp": "Stetson",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -1120,
+       "priced": true,
+       "p": 0.9094,
+       "q": 0.9094,
+       "blend_p": 0.8883,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-west-florida-tarleton-st",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "Tarleton St.",
+       "opp": "West Florida",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -399,
+       "priced": true,
+       "p": 0.7853,
+       "q": 0.7853,
+       "blend_p": 0.7791,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-washington-st-lsu",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "Washington St.",
+       "opp": "LSU",
+       "site": "away",
+       "kind": "spread",
+       "line": 19.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4965,
+       "q": 0.4965,
+       "blend_p": 0.5003,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-cornell-washington",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "Washington",
+       "opp": "Cornell",
+       "site": "home",
+       "kind": "spread",
+       "line": -16.5,
+       "odds": -103,
+       "priced": true,
+       "p": 0.4826,
+       "q": 0.4826,
+       "blend_p": 0.3769,
+       "agree": 0,
+       "n": 4
+      }
+     ],
+     "odds": 510,
+     "dec": 6.096,
+     "p": 0.14252,
+     "ev": -0.1311,
+     "fair": 602,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-charleston-southern-old-dominion",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Old Dominion",
+        "opp": "Charleston Southern",
+        "site": "home",
+        "kind": "spread",
+        "line": -10.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5186,
+        "q": 0.5186,
+        "blend_p": 0.5408,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Stetson",
+        "opp": "Central Arkansas",
+        "site": "away",
+        "kind": "spread",
+        "line": 14.5,
+        "odds": -114,
+        "priced": true,
+        "p": 0.5093,
+        "q": 0.5093,
+        "blend_p": 0.4873,
+        "agree": 2,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-cornell-washington",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Cornell",
+        "opp": "Washington",
+        "site": "away",
+        "kind": "spread",
+        "line": 16.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5174,
+        "q": 0.5174,
+        "blend_p": 0.6231,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 541,
+      "dec": 6.407,
+      "p": 0.13666,
+      "ev": -0.1244,
+      "fair": 632,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-charleston-southern-old-dominion",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Old Dominion",
+        "opp": "Charleston Southern",
+        "site": "home",
+        "kind": "spread",
+        "line": -10.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5186,
+        "q": 0.5186,
+        "blend_p": 0.5408,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "West Florida",
+        "opp": "Tarleton St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 8.5,
+        "odds": -112,
+        "priced": true,
+        "p": 0.5046,
+        "q": 0.5046,
+        "blend_p": 0.4709,
+        "agree": 1,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-cornell-washington",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Cornell",
+        "opp": "Washington",
+        "site": "away",
+        "kind": "spread",
+        "line": 16.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5174,
+        "q": 0.5174,
+        "blend_p": 0.6231,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 546,
+      "dec": 6.461,
+      "p": 0.1354,
+      "ev": -0.1253,
+      "fair": 639,
+      "priced": true
+     }
+    ]
+   },
+   "1000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-28-charleston-southern-old-dominion",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Old Dominion",
+       "opp": "Charleston Southern",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -770,
+       "priced": true,
+       "p": 0.8746,
+       "q": 0.8746,
+       "blend_p": 0.8307,
+       "agree": 5,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-stetson-central-arkansas",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Central Arkansas",
+       "opp": "Stetson",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -1120,
+       "priced": true,
+       "p": 0.9094,
+       "q": 0.9094,
+       "blend_p": 0.8883,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-campbell-mississippi-st",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Mississippi St.",
+       "opp": "Campbell",
+       "site": "home",
+       "kind": "spread",
+       "line": -18.5,
+       "odds": -109,
+       "priced": true,
+       "p": 0.4977,
+       "q": 0.4977,
+       "blend_p": 0.4499,
+       "agree": 0,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-west-florida-tarleton-st",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "Tarleton St.",
+       "opp": "West Florida",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -399,
+       "priced": true,
+       "p": 0.7853,
+       "q": 0.7853,
+       "blend_p": 0.7791,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-washington-st-lsu",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "Washington St.",
+       "opp": "LSU",
+       "site": "away",
+       "kind": "spread",
+       "line": 19.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4965,
+       "q": 0.4965,
+       "blend_p": 0.5003,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-cornell-washington",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "Washington",
+       "opp": "Cornell",
+       "site": "home",
+       "kind": "spread",
+       "line": -16.5,
+       "odds": -103,
+       "priced": true,
+       "p": 0.4826,
+       "q": 0.4826,
+       "blend_p": 0.3769,
+       "agree": 0,
+       "n": 4
+      }
+     ],
+     "odds": 1020,
+     "dec": 11.203,
+     "p": 0.07449,
+     "ev": -0.1656,
+     "fair": 1243,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Stetson",
+        "opp": "Central Arkansas",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 770,
+        "priced": true,
+        "p": 0.0906,
+        "q": 0.0906,
+        "blend_p": 0.1117,
+        "agree": 0,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-washington-st-lsu",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "LSU",
+        "opp": "Washington St.",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -3900,
+        "priced": true,
+        "p": 0.9706,
+        "q": 0.9706,
+        "blend_p": 0.938,
+        "agree": 5,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "Tarleton St.",
+        "opp": "West Florida",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -399,
+        "priced": true,
+        "p": 0.7853,
+        "q": 0.7853,
+        "blend_p": 0.7791,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 1016,
+      "dec": 11.159,
+      "p": 0.06906,
+      "ev": -0.2294,
+      "fair": 1348,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-charleston-southern-old-dominion",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Old Dominion",
+        "opp": "Charleston Southern",
+        "site": "home",
+        "kind": "spread",
+        "line": -10.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5186,
+        "q": 0.5186,
+        "blend_p": 0.5408,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Stetson",
+        "opp": "Central Arkansas",
+        "site": "away",
+        "kind": "spread",
+        "line": 14.5,
+        "odds": -114,
+        "priced": true,
+        "p": 0.5093,
+        "q": 0.5093,
+        "blend_p": 0.4873,
+        "agree": 2,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "West Florida",
+        "opp": "Tarleton St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 8.5,
+        "odds": -112,
+        "priced": true,
+        "p": 0.5046,
+        "q": 0.5046,
+        "blend_p": 0.4709,
+        "agree": 1,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-cornell-washington",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Cornell",
+        "opp": "Washington",
+        "site": "away",
+        "kind": "spread",
+        "line": 16.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5174,
+        "q": 0.5174,
+        "blend_p": 0.6231,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 1113,
+      "dec": 12.128,
+      "p": 0.06896,
+      "ev": -0.1637,
+      "fair": 1350,
+      "priced": true
+     }
+    ]
+   },
+   "1500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-28-charleston-southern-old-dominion",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Old Dominion",
+       "opp": "Charleston Southern",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -770,
+       "priced": true,
+       "p": 0.8746,
+       "q": 0.8746,
+       "blend_p": 0.8307,
+       "agree": 5,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-stetson-central-arkansas",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Central Arkansas",
+       "opp": "Stetson",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -1120,
+       "priced": true,
+       "p": 0.9094,
+       "q": 0.9094,
+       "blend_p": 0.8883,
+       "agree": 4,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-campbell-mississippi-st",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Mississippi St.",
+       "opp": "Campbell",
+       "site": "home",
+       "kind": "spread",
+       "line": -18.5,
+       "odds": -109,
+       "priced": true,
+       "p": 0.4977,
+       "q": 0.4977,
+       "blend_p": 0.4499,
+       "agree": 0,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-washington-st-lsu",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "Washington St.",
+       "opp": "LSU",
+       "site": "away",
+       "kind": "spread",
+       "line": 19.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4965,
+       "q": 0.4965,
+       "blend_p": 0.5003,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-west-florida-tarleton-st",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "Tarleton St.",
+       "opp": "West Florida",
+       "site": "home",
+       "kind": "spread",
+       "line": -8.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4954,
+       "q": 0.4954,
+       "blend_p": 0.5291,
+       "agree": 3,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-cornell-washington",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "Cornell",
+       "opp": "Washington",
+       "site": "away",
+       "kind": "spread",
+       "line": 16.5,
+       "odds": -118,
+       "priced": true,
+       "p": 0.5174,
+       "q": 0.5174,
+       "blend_p": 0.6231,
+       "agree": 4,
+       "n": 4
+      }
+     ],
+     "odds": 1517,
+     "dec": 16.171,
+     "p": 0.05038,
+     "ev": -0.1853,
+     "fair": 1885,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-charleston-southern-old-dominion",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Charleston Southern",
+        "opp": "Old Dominion",
+        "site": "away",
+        "kind": "spread",
+        "line": 10.5,
+        "odds": -102,
+        "priced": true,
+        "p": 0.4814,
+        "q": 0.4814,
+        "blend_p": 0.4592,
+        "agree": 1,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Central Arkansas",
+        "opp": "Stetson",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -1120,
+        "priced": true,
+        "p": 0.9094,
+        "q": 0.9094,
+        "blend_p": 0.8883,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-campbell-mississippi-st",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Campbell",
+        "opp": "Mississippi St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 18.5,
+        "odds": -111,
+        "priced": true,
+        "p": 0.5023,
+        "q": 0.5023,
+        "blend_p": 0.5501,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-washington-st-lsu",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "Washington St.",
+        "opp": "LSU",
+        "site": "away",
+        "kind": "spread",
+        "line": 19.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4965,
+        "q": 0.4965,
+        "blend_p": 0.5003,
+        "agree": 2,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "Tarleton St.",
+        "opp": "West Florida",
+        "site": "home",
+        "kind": "spread",
+        "line": -8.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.5291,
+        "agree": 3,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-cornell-washington",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Washington",
+        "opp": "Cornell",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -1500,
+        "priced": true,
+        "p": 0.9301,
+        "q": 0.9301,
+        "blend_p": 0.8536,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 1522,
+      "dec": 16.224,
+      "p": 0.05031,
+      "ev": -0.1838,
+      "fair": 1888,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-charleston-southern-old-dominion",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Charleston Southern",
+        "opp": "Old Dominion",
+        "site": "away",
+        "kind": "spread",
+        "line": 10.5,
+        "odds": -102,
+        "priced": true,
+        "p": 0.4814,
+        "q": 0.4814,
+        "blend_p": 0.4592,
+        "agree": 1,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-campbell-mississippi-st",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Mississippi St.",
+        "opp": "Campbell",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -2300,
+        "priced": true,
+        "p": 0.9523,
+        "q": 0.9523,
+        "blend_p": 0.92,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Central Arkansas",
+        "opp": "Stetson",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -1120,
+        "priced": true,
+        "p": 0.9094,
+        "q": 0.9094,
+        "blend_p": 0.8883,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-washington-st-lsu",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "LSU",
+        "opp": "Washington St.",
+        "site": "home",
+        "kind": "spread",
+        "line": -19.5,
+        "odds": -111,
+        "priced": true,
+        "p": 0.5035,
+        "q": 0.5035,
+        "blend_p": 0.4997,
+        "agree": 3,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "Tarleton St.",
+        "opp": "West Florida",
+        "site": "home",
+        "kind": "spread",
+        "line": -8.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.5291,
+        "agree": 3,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-cornell-washington",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Washington",
+        "opp": "Cornell",
+        "site": "home",
+        "kind": "spread",
+        "line": -16.5,
+        "odds": -103,
+        "priced": true,
+        "p": 0.4826,
+        "q": 0.4826,
+        "blend_p": 0.3769,
+        "agree": 0,
+        "n": 4
+       }
+      ],
+      "odds": 1524,
+      "dec": 16.242,
+      "p": 0.05019,
+      "ev": -0.1849,
+      "fair": 1893,
+      "priced": true
+     }
+    ]
+   },
+   "2000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2026-12-28-charleston-southern-old-dominion",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Old Dominion",
+       "opp": "Charleston Southern",
+       "site": "home",
+       "kind": "spread",
+       "line": -10.5,
+       "odds": -118,
+       "priced": true,
+       "p": 0.5186,
+       "q": 0.5186,
+       "blend_p": 0.5408,
+       "agree": 4,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-stetson-central-arkansas",
+       "tip": "7:30 PM ET",
+       "tip_sort": 1170,
+       "neutral": false,
+       "big": false,
+       "team": "Stetson",
+       "opp": "Central Arkansas",
+       "site": "away",
+       "kind": "spread",
+       "line": 14.5,
+       "odds": -114,
+       "priced": true,
+       "p": 0.5093,
+       "q": 0.5093,
+       "blend_p": 0.4873,
+       "agree": 2,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-west-florida-tarleton-st",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "West Florida",
+       "opp": "Tarleton St.",
+       "site": "away",
+       "kind": "spread",
+       "line": 8.5,
+       "odds": -112,
+       "priced": true,
+       "p": 0.5046,
+       "q": 0.5046,
+       "blend_p": 0.4709,
+       "agree": 1,
+       "n": 4
+      },
+      {
+       "id": "2026-12-28-washington-st-lsu",
+       "tip": "8 PM ET",
+       "tip_sort": 1200,
+       "neutral": false,
+       "big": false,
+       "team": "LSU",
+       "opp": "Washington St.",
+       "site": "home",
+       "kind": "spread",
+       "line": -19.5,
+       "odds": -111,
+       "priced": true,
+       "p": 0.5035,
+       "q": 0.5035,
+       "blend_p": 0.4997,
+       "agree": 3,
+       "n": 5
+      },
+      {
+       "id": "2026-12-28-cornell-washington",
+       "tip": "10 PM ET",
+       "tip_sort": 1320,
+       "neutral": false,
+       "big": false,
+       "team": "Cornell",
+       "opp": "Washington",
+       "site": "away",
+       "kind": "spread",
+       "line": 16.5,
+       "odds": -118,
+       "priced": true,
+       "p": 0.5174,
+       "q": 0.5174,
+       "blend_p": 0.6231,
+       "agree": 4,
+       "n": 4
+      }
+     ],
+     "odds": 2205,
+     "dec": 23.053,
+     "p": 0.03472,
+     "ev": -0.1996,
+     "fair": 2780,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-campbell-mississippi-st",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Campbell",
+        "opp": "Mississippi St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 18.5,
+        "odds": -111,
+        "priced": true,
+        "p": 0.5023,
+        "q": 0.5023,
+        "blend_p": 0.5501,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Stetson",
+        "opp": "Central Arkansas",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 770,
+        "priced": true,
+        "p": 0.0906,
+        "q": 0.0906,
+        "blend_p": 0.1117,
+        "agree": 0,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-washington-st-lsu",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "LSU",
+        "opp": "Washington St.",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -3900,
+        "priced": true,
+        "p": 0.9706,
+        "q": 0.9706,
+        "blend_p": 0.938,
+        "agree": 5,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "Tarleton St.",
+        "opp": "West Florida",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -399,
+        "priced": true,
+        "p": 0.7853,
+        "q": 0.7853,
+        "blend_p": 0.7791,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 2021,
+      "dec": 21.213,
+      "p": 0.03469,
+      "ev": -0.2642,
+      "fair": 2783,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2026-12-28-charleston-southern-old-dominion",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Old Dominion",
+        "opp": "Charleston Southern",
+        "site": "home",
+        "kind": "spread",
+        "line": -10.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5186,
+        "q": 0.5186,
+        "blend_p": 0.5408,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2026-12-28-stetson-central-arkansas",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Stetson",
+        "opp": "Central Arkansas",
+        "site": "away",
+        "kind": "spread",
+        "line": 14.5,
+        "odds": -114,
+        "priced": true,
+        "p": 0.5093,
+        "q": 0.5093,
+        "blend_p": 0.4873,
+        "agree": 2,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-campbell-mississippi-st",
+        "tip": "7:30 PM ET",
+        "tip_sort": 1170,
+        "neutral": false,
+        "big": false,
+        "team": "Campbell",
+        "opp": "Mississippi St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 18.5,
+        "odds": -111,
+        "priced": true,
+        "p": 0.5023,
+        "q": 0.5023,
+        "blend_p": 0.5501,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-west-florida-tarleton-st",
+        "tip": "8 PM ET",
+        "tip_sort": 1200,
+        "neutral": false,
+        "big": false,
+        "team": "West Florida",
+        "opp": "Tarleton St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 8.5,
+        "odds": -112,
+        "priced": true,
+        "p": 0.5046,
+        "q": 0.5046,
+        "blend_p": 0.4709,
+        "agree": 1,
+        "n": 4
+       },
+       {
+        "id": "2026-12-28-cornell-washington",
+        "tip": "10 PM ET",
+        "tip_sort": 1320,
+        "neutral": false,
+        "big": false,
+        "team": "Cornell",
+        "opp": "Washington",
+        "site": "away",
+        "kind": "spread",
+        "line": 16.5,
+        "odds": -118,
+        "priced": true,
+        "p": 0.5174,
+        "q": 0.5174,
+        "blend_p": 0.6231,
+        "agree": 4,
+        "n": 4
+       }
+      ],
+      "odds": 2205,
+      "dec": 23.053,
+      "p": 0.03464,
+      "ev": -0.2015,
+      "fair": 2787,
+      "priced": true
+     }
+    ]
+   }
+  },
+  "menu": [
+   {
+    "id": "2026-12-28-jackson-st-mississippi",
+    "tip_sort": 1140,
+    "big": true,
+    "team": "Mississippi",
+    "opp": "Jackson St.",
+    "site": "home",
+    "kind": "spread",
+    "line": -33.5,
+    "odds": -107,
+    "priced": true,
+    "p": 0.493,
+    "q": 0.493,
+    "blend_p": 0.5238,
+    "agree": 3,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-jackson-st-mississippi",
+    "tip_sort": 1140,
+    "big": true,
+    "team": "Jackson St.",
+    "opp": "Mississippi",
+    "site": "away",
+    "kind": "spread",
+    "line": 33.5,
+    "odds": -113,
+    "priced": true,
+    "p": 0.507,
+    "q": 0.507,
+    "blend_p": 0.4762,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-incarnate-word-arizona",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Arizona",
+    "opp": "Incarnate Word",
+    "site": "home",
+    "kind": "spread",
+    "line": -36.5,
+    "odds": -115,
+    "priced": true,
+    "p": 0.5116,
+    "q": 0.5116,
+    "blend_p": 0.481,
+    "agree": 2,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-incarnate-word-arizona",
+    "tip_sort": 1260,
+    "big": true,
+    "team": "Incarnate Word",
+    "opp": "Arizona",
+    "site": "away",
+    "kind": "spread",
+    "line": 36.5,
+    "odds": -105,
+    "priced": true,
+    "p": 0.4884,
+    "q": 0.4884,
+    "blend_p": 0.519,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-gardner-webb-kentucky",
+    "tip_sort": 1140,
+    "big": true,
+    "team": "Kentucky",
+    "opp": "Gardner Webb",
+    "site": "home",
+    "kind": "spread",
+    "line": -30.5,
+    "odds": -109,
+    "priced": true,
+    "p": 0.4977,
+    "q": 0.4977,
+    "blend_p": 0.5277,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-gardner-webb-kentucky",
+    "tip_sort": 1140,
+    "big": true,
+    "team": "Gardner Webb",
+    "opp": "Kentucky",
+    "site": "away",
+    "kind": "spread",
+    "line": 30.5,
+    "odds": -111,
+    "priced": true,
+    "p": 0.5023,
+    "q": 0.5023,
+    "blend_p": 0.4723,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-mississippi-valley-st-texas-tech",
+    "tip_sort": 1170,
+    "big": true,
+    "team": "Texas Tech",
+    "opp": "Mississippi Valley St.",
+    "site": "home",
+    "kind": "spread",
+    "line": -37.5,
+    "odds": -113,
+    "priced": true,
+    "p": 0.507,
+    "q": 0.507,
+    "blend_p": 0.411,
+    "agree": 1,
+    "n": 3
+   },
+   {
+    "id": "2026-12-28-mississippi-valley-st-texas-tech",
+    "tip_sort": 1170,
+    "big": true,
+    "team": "Mississippi Valley St.",
+    "opp": "Texas Tech",
+    "site": "away",
+    "kind": "spread",
+    "line": 37.5,
+    "odds": -107,
+    "priced": true,
+    "p": 0.493,
+    "q": 0.493,
+    "blend_p": 0.589,
+    "agree": 2,
+    "n": 3
+   },
+   {
+    "id": "2026-12-28-louisiana-monroe-oklahoma",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "Oklahoma",
+    "opp": "Louisiana Monroe",
+    "site": "home",
+    "kind": "spread",
+    "line": -27.5,
+    "odds": -109,
+    "priced": true,
+    "p": 0.4977,
+    "q": 0.4977,
+    "blend_p": 0.3853,
+    "agree": 0,
+    "n": 3
+   },
+   {
+    "id": "2026-12-28-louisiana-monroe-oklahoma",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "Oklahoma",
+    "opp": "Louisiana Monroe",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -7400,
+    "priced": true,
+    "p": 0.9834,
+    "q": 0.9834,
+    "blend_p": 0.9735,
+    "agree": 3,
+    "n": 3
+   },
+   {
+    "id": "2026-12-28-louisiana-monroe-oklahoma",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "Louisiana Monroe",
+    "opp": "Oklahoma",
+    "site": "away",
+    "kind": "spread",
+    "line": 27.5,
+    "odds": -111,
+    "priced": true,
+    "p": 0.5023,
+    "q": 0.5023,
+    "blend_p": 0.6147,
+    "agree": 3,
+    "n": 3
+   },
+   {
+    "id": "2026-12-28-louisiana-monroe-oklahoma",
+    "tip_sort": 1200,
+    "big": true,
+    "team": "Louisiana Monroe",
+    "opp": "Oklahoma",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 2600,
+    "priced": true,
+    "p": 0.0166,
+    "q": 0.0166,
+    "blend_p": 0.0265,
+    "agree": 0,
+    "n": 3
+   },
+   {
+    "id": "2026-12-28-washington-st-lsu",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "LSU",
+    "opp": "Washington St.",
+    "site": "home",
+    "kind": "spread",
+    "line": -19.5,
+    "odds": -111,
+    "priced": true,
+    "p": 0.5035,
+    "q": 0.5035,
+    "blend_p": 0.4997,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-washington-st-lsu",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "LSU",
+    "opp": "Washington St.",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -3900,
+    "priced": true,
+    "p": 0.9706,
+    "q": 0.9706,
+    "blend_p": 0.938,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-washington-st-lsu",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "Washington St.",
+    "opp": "LSU",
+    "site": "away",
+    "kind": "spread",
+    "line": 19.5,
+    "odds": -108,
+    "priced": true,
+    "p": 0.4965,
+    "q": 0.4965,
+    "blend_p": 0.5003,
+    "agree": 2,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-washington-st-lsu",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "Washington St.",
+    "opp": "LSU",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 1900,
+    "priced": true,
+    "p": 0.0294,
+    "q": 0.0294,
+    "blend_p": 0.062,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-campbell-mississippi-st",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Mississippi St.",
+    "opp": "Campbell",
+    "site": "home",
+    "kind": "spread",
+    "line": -18.5,
+    "odds": -109,
+    "priced": true,
+    "p": 0.4977,
+    "q": 0.4977,
+    "blend_p": 0.4499,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-campbell-mississippi-st",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Mississippi St.",
+    "opp": "Campbell",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -2300,
+    "priced": true,
+    "p": 0.9523,
+    "q": 0.9523,
+    "blend_p": 0.92,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-campbell-mississippi-st",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Campbell",
+    "opp": "Mississippi St.",
+    "site": "away",
+    "kind": "spread",
+    "line": 18.5,
+    "odds": -111,
+    "priced": true,
+    "p": 0.5023,
+    "q": 0.5023,
+    "blend_p": 0.5501,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-campbell-mississippi-st",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Campbell",
+    "opp": "Mississippi St.",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 1320,
+    "priced": true,
+    "p": 0.0477,
+    "q": 0.0477,
+    "blend_p": 0.08,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-stetson-central-arkansas",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Central Arkansas",
+    "opp": "Stetson",
+    "site": "home",
+    "kind": "spread",
+    "line": -14.5,
+    "odds": -106,
+    "priced": true,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.5127,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-stetson-central-arkansas",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Central Arkansas",
+    "opp": "Stetson",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -1120,
+    "priced": true,
+    "p": 0.9094,
+    "q": 0.9094,
+    "blend_p": 0.8883,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-stetson-central-arkansas",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Stetson",
+    "opp": "Central Arkansas",
+    "site": "away",
+    "kind": "spread",
+    "line": 14.5,
+    "odds": -114,
+    "priced": true,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.4873,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-stetson-central-arkansas",
+    "tip_sort": 1170,
+    "big": false,
+    "team": "Stetson",
+    "opp": "Central Arkansas",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 770,
+    "priced": true,
+    "p": 0.0906,
+    "q": 0.0906,
+    "blend_p": 0.1117,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-cornell-washington",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Washington",
+    "opp": "Cornell",
+    "site": "home",
+    "kind": "spread",
+    "line": -16.5,
+    "odds": -103,
+    "priced": true,
+    "p": 0.4826,
+    "q": 0.4826,
+    "blend_p": 0.3769,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-cornell-washington",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Washington",
+    "opp": "Cornell",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -1500,
+    "priced": true,
+    "p": 0.9301,
+    "q": 0.9301,
+    "blend_p": 0.8536,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-cornell-washington",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Cornell",
+    "opp": "Washington",
+    "site": "away",
+    "kind": "spread",
+    "line": 16.5,
+    "odds": -118,
+    "priced": true,
+    "p": 0.5174,
+    "q": 0.5174,
+    "blend_p": 0.6231,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-cornell-washington",
+    "tip_sort": 1320,
+    "big": false,
+    "team": "Cornell",
+    "opp": "Washington",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 970,
+    "priced": true,
+    "p": 0.0699,
+    "q": 0.0699,
+    "blend_p": 0.1464,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-charleston-southern-old-dominion",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Old Dominion",
+    "opp": "Charleston Southern",
+    "site": "home",
+    "kind": "spread",
+    "line": -10.5,
+    "odds": -118,
+    "priced": true,
+    "p": 0.5186,
+    "q": 0.5186,
+    "blend_p": 0.5408,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-charleston-southern-old-dominion",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Old Dominion",
+    "opp": "Charleston Southern",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -770,
+    "priced": true,
+    "p": 0.8746,
+    "q": 0.8746,
+    "blend_p": 0.8307,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-charleston-southern-old-dominion",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Charleston Southern",
+    "opp": "Old Dominion",
+    "site": "away",
+    "kind": "spread",
+    "line": 10.5,
+    "odds": -102,
+    "priced": true,
+    "p": 0.4814,
+    "q": 0.4814,
+    "blend_p": 0.4592,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-charleston-southern-old-dominion",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Charleston Southern",
+    "opp": "Old Dominion",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 563,
+    "priced": true,
+    "p": 0.1254,
+    "q": 0.1254,
+    "blend_p": 0.1693,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2026-12-28-west-florida-tarleton-st",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "Tarleton St.",
+    "opp": "West Florida",
+    "site": "home",
+    "kind": "spread",
+    "line": -8.5,
+    "odds": -108,
+    "priced": true,
+    "p": 0.4954,
+    "q": 0.4954,
+    "blend_p": 0.5291,
+    "agree": 3,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-west-florida-tarleton-st",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "Tarleton St.",
+    "opp": "West Florida",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -399,
+    "priced": true,
+    "p": 0.7853,
+    "q": 0.7853,
+    "blend_p": 0.7791,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-west-florida-tarleton-st",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "West Florida",
+    "opp": "Tarleton St.",
+    "site": "away",
+    "kind": "spread",
+    "line": 8.5,
+    "odds": -112,
+    "priced": true,
+    "p": 0.5046,
+    "q": 0.5046,
+    "blend_p": 0.4709,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2026-12-28-west-florida-tarleton-st",
+    "tip_sort": 1200,
+    "big": false,
+    "team": "West Florida",
+    "opp": "Tarleton St.",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 315,
+    "priced": true,
+    "p": 0.2147,
+    "q": 0.2147,
+    "blend_p": 0.2209,
+    "agree": 0,
+    "n": 4
+   }
+  ]
+ },
+ "unmatched": [
+  "Benedictine Mesa Redhawks",
+  "Bethel (TN) Wildcats",
+  "Brescia Bearcats",
+  "Cairn Highlanders",
+  "College of Biblical Studies Ambassadors",
+  "Columbia (SC) Fighting Koalas",
+  "Columbia International Rams",
+  "Evergreen State Geoducks",
+  "Florida Tech Panthers",
+  "Fort Lauderdale Eagles",
+  "Johns Hopkins Blue Jays",
+  "Lynchburg Hornets",
+  "Manhattanville Valiants",
+  "Mobile Rams",
+  "Morris Hornets",
+  "Northwest Indian RedHawks",
+  "Notre Dame (MD) Gators",
+  "Pacific Union Pioneers",
+  "Pfeiffer Falcons",
+  "Roberts Wesleyan Redhawks",
+  "Southern New Orleans Knights",
+  "St. Thomas (FL) Bobcats",
+  "Truett McConnell Bears",
+  "UT Southern Firehawks",
+  "Virginia Lynchburg Dragons"
+ ]
+}
