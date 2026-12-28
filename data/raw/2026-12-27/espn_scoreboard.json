@@ -207,7 +207,7 @@
      "id": "401925784",
      "uid": "s:40~l:41~e:401925784~c:401925784",
      "date": "2026-12-27T19:00Z",
-     "attendance": 0,
+     "attendance": 1958,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -215,7 +215,7 @@
      "timeValid": true,
      "neutralSite": false,
      "conferenceCompetition": false,
-     "playByPlayAvailable": false,
+     "playByPlayAvailable": true,
      "recent": true,
      "venue": {
       "id": "1958",
@@ -233,6 +233,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": true,
        "team": {
         "id": "2184",
         "uid": "s:40~l:41~t:2184",
@@ -333,248 +334,282 @@
         "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2184.png",
         "conferenceId": "3"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "100",
+       "linescores": [
+        {
+         "value": 47.0,
+         "displayValue": "47",
+         "period": 1
+        },
+        {
+         "value": 53.0,
+         "displayValue": "53",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "432",
-         "rankDisplayValue": "Tied-619th"
+         "displayValue": "56"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "33.2",
-         "rankDisplayValue": "Tied-382nd"
+         "displayValue": "56.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "176",
-         "rankDisplayValue": "Tied-282nd"
+         "displayValue": "14"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "672",
-         "rankDisplayValue": "Tied-359th"
+         "displayValue": "75"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "331",
-         "rankDisplayValue": "Tied-295th"
+         "displayValue": "36"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "49.3",
-         "rankDisplayValue": "46th"
+         "displayValue": "48.0"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "68.6",
-         "rankDisplayValue": "396th"
+         "displayValue": "58.1"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "299",
-         "rankDisplayValue": "Tied-135th"
+         "displayValue": "31"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "205",
-         "rankDisplayValue": "Tied-158th"
+         "displayValue": "18"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "939",
-         "rankDisplayValue": "Tied-305th"
+         "displayValue": "100"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "227",
-         "rankDisplayValue": "362nd"
+         "displayValue": "30"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "72",
-         "rankDisplayValue": "355th"
+         "displayValue": "10"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "72.2",
-         "rankDisplayValue": "Tied-300th"
+         "displayValue": "100.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "13.5",
-         "rankDisplayValue": "Tied-293rd"
+         "displayValue": "14.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "31.7",
-         "rankDisplayValue": "356th"
+         "displayValue": "33.3"
         }
        ],
+       "leaders": [
+        {
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
+         "leaders": [
+          {
+           "displayValue": "29",
+           "value": 29.0,
+           "athlete": {
+            "id": "5243000",
+            "fullName": "Tarence Guinyard",
+            "displayName": "Tarence Guinyard",
+            "shortName": "T. Guinyard",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5243000/tarence-guinyard"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5243000.png",
+            "jersey": "1",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "2184"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2184"
+           }
+          }
+         ]
+        },
+        {
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
+         "leaders": [
+          {
+           "displayValue": "17",
+           "value": 17.0,
+           "athlete": {
+            "id": "5176335",
+            "fullName": "Stephen Olowoniyi",
+            "displayName": "Stephen Olowoniyi",
+            "shortName": "S. Olowoniyi",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176335/stephen-olowoniyi"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176335.png",
+            "jersey": "3",
+            "position": {
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "2184"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2184"
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "7",
+           "value": 7.0,
+           "athlete": {
+            "id": "5243000",
+            "fullName": "Tarence Guinyard",
+            "displayName": "Tarence Guinyard",
+            "shortName": "T. Guinyard",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5243000/tarence-guinyard"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5243000.png",
+            "jersey": "1",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "2184"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2184"
+           }
+          }
+         ]
+        },
+        {
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
+         "leaders": [
+          {
+           "displayValue": "29 PTS, 7 AST",
+           "value": 43.25,
+           "athlete": {
+            "id": "5243000",
+            "fullName": "Tarence Guinyard",
+            "displayName": "Tarence Guinyard",
+            "shortName": "T. Guinyard",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5243000/tarence-guinyard"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5243000.png",
+            "jersey": "1",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "2184"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2184"
+           }
+          }
+         ]
+        }
+       ],
+       "curatedRank": {
+        "current": 99
+       },
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Season",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "8-5"
+         "summary": "9-5"
         },
         {
          "name": "Home",
-         "abbreviation": "Home",
          "type": "home",
-         "summary": "6-2"
+         "summary": "7-2"
         },
         {
          "name": "Road",
-         "abbreviation": "AWAY",
          "type": "road",
          "summary": "0-0"
         },
         {
          "name": "vs. Conf.",
-         "abbreviation": "VS CONF",
          "type": "vsconf",
          "summary": "0-0"
-        }
-       ],
-       "leaders": [
-        {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
-         "leaders": [
-          {
-           "displayValue": "13.4",
-           "value": 13.384614944458008,
-           "athlete": {
-            "id": "5240006",
-            "fullName": "Yoav Berman",
-            "displayName": "Yoav Berman",
-            "shortName": "Y. Berman",
-            "links": [
-             {
-              "rel": [
-               "playercard",
-               "desktop",
-               "athlete"
-              ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5240006/yoav-berman"
-             }
-            ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240006.png",
-            "jersey": "42",
-            "position": {
-             "abbreviation": "F"
-            },
-            "team": {
-             "id": "2184"
-            },
-            "active": true
-           },
-           "team": {
-            "id": "2184"
-           }
-          }
-         ]
-        },
-        {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
-         "leaders": [
-          {
-           "displayValue": "8.4",
-           "value": 8.384614944458008,
-           "athlete": {
-            "id": "5311955",
-            "fullName": "Kerem Konan",
-            "displayName": "Kerem Konan",
-            "shortName": "K. Konan",
-            "links": [
-             {
-              "rel": [
-               "playercard",
-               "desktop",
-               "athlete"
-              ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5311955/kerem-konan"
-             }
-            ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5311955.png",
-            "jersey": "20",
-            "position": {
-             "abbreviation": "F"
-            },
-            "team": {
-             "id": "2184"
-            },
-            "active": true
-           },
-           "team": {
-            "id": "2184"
-           }
-          }
-         ]
-        },
-        {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
-         "leaders": [
-          {
-           "displayValue": "3.5",
-           "value": 3.538461446762085,
-           "athlete": {
-            "id": "5240006",
-            "fullName": "Yoav Berman",
-            "displayName": "Yoav Berman",
-            "shortName": "Y. Berman",
-            "links": [
-             {
-              "rel": [
-               "playercard",
-               "desktop",
-               "athlete"
-              ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5240006/yoav-berman"
-             }
-            ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240006.png",
-            "jersey": "42",
-            "position": {
-             "abbreviation": "F"
-            },
-            "team": {
-             "id": "2184"
-            },
-            "active": true
-           },
-           "team": {
-            "id": "2184"
-           }
-          }
-         ]
         }
        ]
       },
@@ -584,6 +619,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": false,
        "team": {
         "id": "128438",
         "uid": "s:40~l:41~t:128438",
@@ -597,120 +633,113 @@
         "logo": "https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default.png",
         "logoDark": "https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default-dark.png"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "77",
+       "linescores": [
+        {
+         "value": 43.0,
+         "displayValue": "43",
+         "period": 1
+        },
+        {
+         "value": 34.0,
+         "displayValue": "34",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "31",
-         "rankDisplayValue": "Tied-1,105th"
+         "displayValue": "31"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "31.0",
-         "rankDisplayValue": "Tied-459th"
+         "displayValue": "31.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "18",
-         "rankDisplayValue": "Tied-440th"
+         "displayValue": "9"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "68",
-         "rankDisplayValue": "Tied-496th"
+         "displayValue": "67"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "26",
-         "rankDisplayValue": "Tied-487th"
+         "displayValue": "28"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "38.2",
-         "rankDisplayValue": "Tied-433rd"
+         "displayValue": "41.8"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "33.3",
-         "rankDisplayValue": "Tied-698th"
+         "displayValue": "92.9"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "9",
-         "rankDisplayValue": "Tied-648th"
+         "displayValue": "14"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "3",
-         "rankDisplayValue": "Tied-682nd"
+         "displayValue": "13"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "66",
-         "rankDisplayValue": "Tied-512th"
+         "displayValue": "77"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "26",
-         "rankDisplayValue": "Tied-556th"
+         "displayValue": "20"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "11",
-         "rankDisplayValue": "Tied-454th"
+         "displayValue": "8"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "66.0",
-         "rankDisplayValue": "Tied-386th"
+         "displayValue": "77.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "18.0",
-         "rankDisplayValue": "Tied-39th"
+         "displayValue": "9.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "42.3",
-         "rankDisplayValue": "Tied-13th"
+         "displayValue": "40.0"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "24.0",
-           "value": 24.0,
+           "displayValue": "22",
+           "value": 22.0,
            "athlete": {
-            "id": "5242548",
-            "fullName": "Caleb Pennyfeather",
-            "displayName": "Caleb Pennyfeather",
-            "shortName": "C. Pennyfeather",
+            "id": "5318584",
+            "fullName": "Zane Kemp",
+            "displayName": "Zane Kemp",
+            "shortName": "Z. Kemp",
             "links": [],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5242548.png",
-            "jersey": "32",
+            "jersey": "01",
             "position": {
              "abbreviation": "F"
             },
@@ -726,21 +755,21 @@
          ]
         },
         {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
          "leaders": [
           {
-           "displayValue": "6.0",
-           "value": 6.0,
+           "displayValue": "8",
+           "value": 8.0,
            "athlete": {
-            "id": "5185965",
-            "fullName": "Tim Kewley",
-            "displayName": "Tim Kewley",
-            "shortName": "T. Kewley",
+            "id": "5318584",
+            "fullName": "Zane Kemp",
+            "displayName": "Zane Kemp",
+            "shortName": "Z. Kemp",
             "links": [],
-            "jersey": "23",
+            "jersey": "01",
             "position": {
              "abbreviation": "F"
             },
@@ -756,23 +785,53 @@
          ]
         },
         {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
          "leaders": [
           {
-           "displayValue": "4.0",
-           "value": 4.0,
+           "displayValue": "3",
+           "value": 3.0,
            "athlete": {
-            "id": "5318587",
-            "fullName": "Isaiah Bailey",
-            "displayName": "Isaiah Bailey",
-            "shortName": "I. Bailey",
+            "id": "5318584",
+            "fullName": "Zane Kemp",
+            "displayName": "Zane Kemp",
+            "shortName": "Z. Kemp",
             "links": [],
-            "jersey": "05",
+            "jersey": "01",
             "position": {
-             "abbreviation": "G"
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "128438"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "128438"
+           }
+          }
+         ]
+        },
+        {
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
+         "leaders": [
+          {
+           "displayValue": "22 PTS, 8 REB",
+           "value": 38.70000076293945,
+           "athlete": {
+            "id": "5318584",
+            "fullName": "Zane Kemp",
+            "displayName": "Zane Kemp",
+            "shortName": "Z. Kemp",
+            "links": [],
+            "jersey": "01",
+            "position": {
+             "abbreviation": "F"
             },
             "team": {
              "id": "128438"
@@ -785,22 +844,25 @@
           }
          ]
         }
-       ]
+       ],
+       "curatedRank": {
+        "current": 99
+       }
       }
      ],
      "notes": [],
      "status": {
       "clock": 0.0,
       "displayClock": "0:00",
-      "period": 0,
+      "period": 2,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sun, December 27th at 2:00 PM EST",
-       "shortDetail": "12/27 - 2:00 PM EST"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       }
      },
      "broadcasts": [
@@ -816,20 +878,6 @@
        "periods": 2
       }
      },
-     "tickets": [
-      {
-       "summary": "Tickets as low as $15",
-       "numberAvailable": 7,
-       "links": [
-        {
-         "href": "https://www.vividseats.com/duquesne-dukes-mens-basketball-tickets-upmc-cooper-fieldhouse-12-27-2026--sports-ncaa-basketball/production/7627798?wsUser=717"
-        },
-        {
-         "href": "https://www.vividseats.com/venues/upmc-cooper-fieldhouse-tickets.html?wsUser=717"
-        }
-       ]
-      }
-     ],
      "startDate": "2026-12-27T19:00Z",
      "broadcast": "ESPN+",
      "geoBroadcasts": [
@@ -851,7 +899,208 @@
        "region": "us"
       }
      ],
-     "highlights": []
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "— Tarence Guinyard had 29 points in Duquesne's 100-77 win over Cleary on Sunday.",
+       "shortLinkText": "Duquesne wins 100-77 against Cleary",
+       "video": [
+        {
+         "id": 50894171,
+         "source": "espn",
+         "headline": "Cleary University Cougars vs. Duquesne Dukes: Game Highlights",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.jpg",
+         "duration": 84,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NCAA Men's Basketball",
+          "program": "NCAA Mens Basketball",
+          "sportName": "basketball",
+          "trackingId": "dm_20261227_NCB_cleary_university_cougars_vs_duquesne_dukes_game_highlights",
+          "trackingName": "NCB_One-Play (Cleary University Cougars vs. Duquesne Dukes: Game Highlights) 2026/12/27 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50894171"
+           }
+          },
+          "mobile": {
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50894171"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50894171&videoDSI=4f0518b2e3e55"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50894171/game-highlights",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50894171/game-highlights",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=4f0518b2e3e55"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
+     "highlights": [
+      {
+       "id": 50894171,
+       "cerebroId": "6b317d858d07663292d3d187",
+       "source": "espn",
+       "headline": "Cleary University Cougars vs. Duquesne Dukes: Game Highlights",
+       "description": "Cleary University Cougars vs. Duquesne Dukes: Game Highlights",
+       "lastModified": "2026-12-27T21:05:13Z",
+       "originalPublishDate": "2026-12-27T21:05:09Z",
+       "duration": 84,
+       "timeRestrictions": {
+        "embargoDate": "2026-12-27T21:05:07Z",
+        "expirationDate": "2038-01-01T04:58:00Z"
+       },
+       "deviceRestrictions": {
+        "devices": [
+         "settop",
+         "tablet",
+         "handset",
+         "ipad",
+         "desktop"
+        ],
+        "type": "whitelist"
+       },
+       "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.jpg",
+       "links": {
+        "api": {
+         "self": {
+          "href": "https://content.core.api.espn.com/v1/video/clips/50894171"
+         }
+        },
+        "mobile": {
+         "alert": {
+          "href": "https://m.espn.com/general/video/videoAlert?vid=50894171"
+         },
+         "source": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+         }
+        },
+        "source": {
+         "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4",
+         "HD": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+         },
+         "HLS": {
+          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8",
+          "9x16": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+          },
+          "HD": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+          },
+          "cmaf": {
+           "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8",
+           "9x16": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+           },
+           "cmb": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+           }
+          },
+          "cmb": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/playlist.m3u8"
+          }
+         },
+         "flash": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+         },
+         "full": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+         },
+         "mezzanine": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7/d969c6ab-0e78-4a2a-8cf8-cc59f8113ba7.mp4"
+         }
+        },
+        "sportscenter": {
+         "href": "sportscenter://x-callback-url/showVideo?videoID=50894171&videoDSI=4f0518b2e3e55"
+        },
+        "web": {
+         "href": "https://www.espn.com/video/clip/_/id/50894171/game-highlights",
+         "self": {
+          "href": "https://www.espn.com/video/clip/_/id/50894171/game-highlights",
+          "dsi": {
+           "href": "https://www.espn.com/video/clip?id=4f0518b2e3e55"
+          }
+         },
+         "short": {
+          "href": "https://www.espn.com/video/clip/_/id/50894171/game-highlights"
+         }
+        }
+       },
+       "ad": {
+        "bundle": "sportscenter",
+        "sport": "ncb"
+       },
+       "tracking": {
+        "coverageType": "Final Game Highlight",
+        "leagueName": "NCAA Men's Basketball",
+        "program": "NCAA Mens Basketball",
+        "sportName": "basketball",
+        "trackingId": "dm_20261227_NCB_cleary_university_cougars_vs_duquesne_dukes_game_highlights",
+        "trackingName": "NCB_One-Play (Cleary University Cougars vs. Duquesne Dukes: Game Highlights) 2026/12/27 ESHEET"
+       }
+      }
+     ]
     }
    ],
    "links": [
@@ -867,20 +1116,71 @@
      "shortText": "Gamecast",
      "isExternal": false,
      "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401925784",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/video?gameId=401925784",
+     "text": "Highlights",
+     "shortText": "Highlights",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401925784",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "recap",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/recap?gameId=401925784",
+     "text": "Recap",
+     "shortText": "Recap",
+     "isExternal": false,
+     "isPremium": false
     }
    ],
    "status": {
     "clock": 0.0,
     "displayClock": "0:00",
-    "period": 0,
+    "period": 2,
     "type": {
-     "id": "1",
-     "name": "STATUS_SCHEDULED",
-     "state": "pre",
-     "completed": false,
-     "description": "Scheduled",
-     "detail": "Sun, December 27th at 2:00 PM EST",
-     "shortDetail": "12/27 - 2:00 PM EST"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   },
@@ -900,7 +1200,7 @@
      "id": "401911260",
      "uid": "s:40~l:41~e:401911260~c:401911260",
      "date": "2026-12-27T20:00Z",
-     "attendance": 0,
+     "attendance": 6205,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -908,7 +1208,7 @@
      "timeValid": true,
      "neutralSite": false,
      "conferenceCompetition": false,
-     "playByPlayAvailable": false,
+     "playByPlayAvailable": true,
      "recent": true,
      "venue": {
       "id": "1947",
@@ -926,6 +1226,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": true,
        "team": {
         "id": "139",
         "uid": "s:40~l:41~t:139",
@@ -1026,143 +1327,111 @@
         "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/139.png",
         "conferenceId": "3"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "104",
+       "linescores": [
+        {
+         "value": 46.0,
+         "displayValue": "46",
+         "period": 1
+        },
+        {
+         "value": 58.0,
+         "displayValue": "58",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "455",
-         "rankDisplayValue": "169th"
+         "displayValue": "45"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "35.0",
-         "rankDisplayValue": "Tied-293rd"
+         "displayValue": "45.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "249",
-         "rankDisplayValue": "38th"
+         "displayValue": "20"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "766",
-         "rankDisplayValue": "Tied-275th"
+         "displayValue": "68"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "403",
-         "rankDisplayValue": "Tied-71st"
+         "displayValue": "36"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "52.6",
-         "rankDisplayValue": "8th"
+         "displayValue": "52.9"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "72.5",
-         "rankDisplayValue": "220th"
+         "displayValue": "73.1"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "284",
-         "rankDisplayValue": "Tied-176th"
+         "displayValue": "26"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "206",
-         "rankDisplayValue": "Tied-153rd"
+         "displayValue": "19"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "1147",
-         "rankDisplayValue": "Tied-80th"
+         "displayValue": "104"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "351",
-         "rankDisplayValue": "Tied-135th"
+         "displayValue": "34"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "135",
-         "rankDisplayValue": "Tied-61st"
+         "displayValue": "13"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "88.2",
-         "rankDisplayValue": "24th"
+         "displayValue": "104.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "19.2",
-         "rankDisplayValue": "20th"
+         "displayValue": "20.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "38.5",
-         "rankDisplayValue": "53rd"
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Season",
-         "type": "total",
-         "summary": "9-4"
-        },
-        {
-         "name": "Home",
-         "abbreviation": "Home",
-         "type": "home",
-         "summary": "7-1"
-        },
-        {
-         "name": "Road",
-         "abbreviation": "AWAY",
-         "type": "road",
-         "summary": "0-1"
-        },
-        {
-         "name": "vs. Conf.",
-         "abbreviation": "VS CONF",
-         "type": "vsconf",
-         "summary": "0-0"
+         "displayValue": "38.2"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "13.5",
-           "value": 13.461538314819336,
+           "displayValue": "16",
+           "value": 16.0,
            "athlete": {
-            "id": "5239707",
-            "fullName": "Amari McCottry",
-            "displayName": "Amari McCottry",
-            "shortName": "A. McCottry",
+            "id": "4711258",
+            "fullName": "Trey Green",
+            "displayName": "Trey Green",
+            "shortName": "T. Green",
             "links": [
              {
               "rel": [
@@ -1170,11 +1439,11 @@
                "desktop",
                "athlete"
               ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5239707/amari-mccottry"
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/4711258/trey-green"
              }
             ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239707.png",
-            "jersey": "4",
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4711258.png",
+            "jersey": "3",
             "position": {
              "abbreviation": "G"
             },
@@ -1190,14 +1459,54 @@
          ]
         },
         {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
          "leaders": [
           {
-           "displayValue": "6.1",
-           "value": 6.07692289352417,
+           "displayValue": "10",
+           "value": 10.0,
+           "athlete": {
+            "id": "5236225",
+            "fullName": "Jax Kerr",
+            "displayName": "Jax Kerr",
+            "shortName": "J. Kerr",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5236225/jax-kerr"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5236225.png",
+            "jersey": "15",
+            "position": {
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "139"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "139"
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "5",
+           "value": 5.0,
            "athlete": {
             "id": "5105980",
             "fullName": "Kellen Thames",
@@ -1230,19 +1539,19 @@
          ]
         },
         {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
          "leaders": [
           {
-           "displayValue": "4.5",
-           "value": 4.461538314819336,
+           "displayValue": "14 PTS, 3 STL",
+           "value": 29.100000381469727,
            "athlete": {
-            "id": "5175171",
-            "fullName": "Quentin Jones",
-            "displayName": "Quentin Jones",
-            "shortName": "Q. Jones",
+            "id": "5105980",
+            "fullName": "Kellen Thames",
+            "displayName": "Kellen Thames",
+            "shortName": "K. Thames",
             "links": [
              {
               "rel": [
@@ -1250,11 +1559,11 @@
                "desktop",
                "athlete"
               ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5175171/quentin-jones"
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5105980/kellen-thames"
              }
             ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175171.png",
-            "jersey": "1",
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105980.png",
+            "jersey": "0",
             "position": {
              "abbreviation": "G"
             },
@@ -1269,6 +1578,32 @@
           }
          ]
         }
+       ],
+       "curatedRank": {
+        "current": 99
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Game",
+         "type": "total",
+         "summary": "10-4"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "8-1"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "0-1"
+        },
+        {
+         "name": "vs. Conf.",
+         "type": "vsconf",
+         "summary": "0-0"
+        }
        ]
       },
       {
@@ -1277,6 +1612,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": false,
        "team": {
         "id": "2880",
         "uid": "s:40~l:41~t:2880",
@@ -1290,119 +1626,143 @@
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2880.png"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "62",
+       "linescores": [
+        {
+         "value": 31.0,
+         "displayValue": "31",
+         "period": 1
+        },
+        {
+         "value": 31.0,
+         "displayValue": "31",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "23",
-         "rankDisplayValue": "Tied-1,292nd"
+         "displayValue": "26"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "23.0",
-         "rankDisplayValue": "Tied-654th"
+         "displayValue": "26.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "7",
-         "rankDisplayValue": "Tied-664th"
+         "displayValue": "9"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "60",
-         "rankDisplayValue": "Tied-571st"
+         "displayValue": "57"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "16",
-         "rankDisplayValue": "Tied-649th"
+         "displayValue": "22"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "26.7",
-         "rankDisplayValue": "Tied-675th"
+         "displayValue": "38.6"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "75.0",
-         "rankDisplayValue": "Tied-128th"
+         "displayValue": "78.6"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "4",
-         "rankDisplayValue": "Tied-695th"
+         "displayValue": "14"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "3",
-         "rankDisplayValue": "Tied-682nd"
+         "displayValue": "11"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "38",
-         "rankDisplayValue": "Tied-700th"
+         "displayValue": "62"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "19",
-         "rankDisplayValue": "Tied-663rd"
+         "displayValue": "24"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "3",
-         "rankDisplayValue": "Tied-684th"
+         "displayValue": "7"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "38.0",
-         "rankDisplayValue": "Tied-699th"
+         "displayValue": "62.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "7.0",
-         "rankDisplayValue": "Tied-646th"
+         "displayValue": "9.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "15.8",
-         "rankDisplayValue": "686th"
+         "displayValue": "29.2"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "11.0",
-           "value": 11.0,
+           "displayValue": "12",
+           "value": 12.0,
            "athlete": {
-            "id": "5472677",
-            "fullName": "Jaxon Hardaway",
-            "displayName": "Jaxon Hardaway",
-            "shortName": "J. Hardaway",
+            "id": "5241660",
+            "fullName": "Drew Kegerreis",
+            "displayName": "Drew Kegerreis",
+            "shortName": "D. Kegerreis",
             "links": [],
-            "jersey": "12",
+            "jersey": "10",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "2880"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2880"
+           }
+          }
+         ]
+        },
+        {
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
+         "leaders": [
+          {
+           "displayValue": "6",
+           "value": 6.0,
+           "athlete": {
+            "id": "5472679",
+            "fullName": "Ismael Isidor",
+            "displayName": "Ismael Isidor",
+            "shortName": "I. Isidor",
+            "links": [],
+            "jersey": "32",
             "position": {
              "abbreviation": "F"
             },
@@ -1418,23 +1778,23 @@
          ]
         },
         {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
          "leaders": [
           {
-           "displayValue": "4.0",
-           "value": 4.0,
+           "displayValue": "2",
+           "value": 2.0,
            "athlete": {
-            "id": "5320282",
-            "fullName": "Nehemiah Lewis",
-            "displayName": "Nehemiah Lewis",
-            "shortName": "N. Lewis",
+            "id": "5320280",
+            "fullName": "Isaiah Dixon",
+            "displayName": "Isaiah Dixon",
+            "shortName": "I. Dixon",
             "links": [],
-            "jersey": "13",
+            "jersey": "11",
             "position": {
-             "abbreviation": "G"
+             "abbreviation": "F"
             },
             "team": {
              "id": "2880"
@@ -1448,21 +1808,21 @@
          ]
         },
         {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
          "leaders": [
           {
-           "displayValue": "2.0",
-           "value": 2.0,
+           "displayValue": "12 PTS",
+           "value": 18.5,
            "athlete": {
-            "id": "5472674",
-            "fullName": "Jayden Banks",
-            "displayName": "Jayden Banks",
-            "shortName": "J. Banks",
+            "id": "5320275",
+            "fullName": "Tristan Wiggins",
+            "displayName": "Tristan Wiggins",
+            "shortName": "T. Wiggins",
             "links": [],
-            "jersey": "1",
+            "jersey": "5",
             "position": {
              "abbreviation": "G"
             },
@@ -1477,22 +1837,25 @@
           }
          ]
         }
-       ]
+       ],
+       "curatedRank": {
+        "current": 99
+       }
       }
      ],
      "notes": [],
      "status": {
       "clock": 0.0,
       "displayClock": "0:00",
-      "period": 0,
+      "period": 2,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sun, December 27th at 3:00 PM EST",
-       "shortDetail": "12/27 - 3:00 PM EST"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       }
      },
      "broadcasts": [
@@ -1508,20 +1871,6 @@
        "periods": 2
       }
      },
-     "tickets": [
-      {
-       "summary": "Tickets as low as $24",
-       "numberAvailable": 14,
-       "links": [
-        {
-         "href": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-27-2026--sports-ncaa-basketball/production/7400633?wsUser=717"
-        },
-        {
-         "href": "https://www.vividseats.com/chaifetz-arena-tickets/venue/5668?wsUser=717"
-        }
-       ]
-      }
-     ],
      "startDate": "2026-12-27T20:00Z",
      "broadcast": "ESPN+",
      "geoBroadcasts": [
@@ -1543,7 +1892,208 @@
        "region": "us"
       }
      ],
-     "highlights": []
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "— Trey Green's 16 points helped Saint Louis defeat Missouri Baptist 104-62 on Sunday.",
+       "shortLinkText": "Green scores 16 as Saint Louis beats Missouri Baptist 104-62",
+       "video": [
+        {
+         "id": 50894869,
+         "source": "espn",
+         "headline": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.jpg",
+         "duration": 84,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NCAA Men's Basketball",
+          "program": "NCAA Mens Basketball",
+          "sportName": "basketball",
+          "trackingId": "dm_20261227_NCB_missouri_baptist_spartans_vs_saint_louis_billikens_game_highlights",
+          "trackingName": "NCB_One-Play (Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights) 2026/12/27 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50894869"
+           }
+          },
+          "mobile": {
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50894869"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50894869&videoDSI=473f1ce4cab36"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=473f1ce4cab36"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
+     "highlights": [
+      {
+       "id": 50894869,
+       "cerebroId": "6b318c56140ad91568ca6ecc",
+       "source": "espn",
+       "headline": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
+       "description": "Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights",
+       "lastModified": "2026-12-27T22:08:27Z",
+       "originalPublishDate": "2026-12-27T22:08:22Z",
+       "duration": 84,
+       "timeRestrictions": {
+        "embargoDate": "2026-12-27T22:08:20Z",
+        "expirationDate": "2038-01-01T04:58:00Z"
+       },
+       "deviceRestrictions": {
+        "devices": [
+         "settop",
+         "tablet",
+         "handset",
+         "ipad",
+         "desktop"
+        ],
+        "type": "whitelist"
+       },
+       "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.jpg",
+       "links": {
+        "api": {
+         "self": {
+          "href": "https://content.core.api.espn.com/v1/video/clips/50894869"
+         }
+        },
+        "mobile": {
+         "alert": {
+          "href": "https://m.espn.com/general/video/videoAlert?vid=50894869"
+         },
+         "source": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+         }
+        },
+        "source": {
+         "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4",
+         "HD": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+         },
+         "HLS": {
+          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8",
+          "9x16": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+          },
+          "HD": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+          },
+          "cmaf": {
+           "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8",
+           "9x16": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+           },
+           "cmb": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+           }
+          },
+          "cmb": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804/playlist.m3u8"
+          }
+         },
+         "flash": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+         },
+         "full": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+         },
+         "mezzanine": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec54a193-c91b-41cd-8c24-768eed015804/ec54a193-c91b-41cd-8c24-768eed015804.mp4"
+         }
+        },
+        "sportscenter": {
+         "href": "sportscenter://x-callback-url/showVideo?videoID=50894869&videoDSI=473f1ce4cab36"
+        },
+        "web": {
+         "href": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
+         "self": {
+          "href": "https://www.espn.com/video/clip/_/id/50894869/game-highlights",
+          "dsi": {
+           "href": "https://www.espn.com/video/clip?id=473f1ce4cab36"
+          }
+         },
+         "short": {
+          "href": "https://www.espn.com/video/clip/_/id/50894869/game-highlights"
+         }
+        }
+       },
+       "ad": {
+        "bundle": "sportscenter",
+        "sport": "ncb"
+       },
+       "tracking": {
+        "coverageType": "Final Game Highlight",
+        "leagueName": "NCAA Men's Basketball",
+        "program": "NCAA Mens Basketball",
+        "sportName": "basketball",
+        "trackingId": "dm_20261227_NCB_missouri_baptist_spartans_vs_saint_louis_billikens_game_highlights",
+        "trackingName": "NCB_One-Play (Missouri Baptist Spartans vs. Saint Louis Billikens: Game Highlights) 2026/12/27 ESHEET"
+       }
+      }
+     ]
     }
    ],
    "links": [
@@ -1559,20 +2109,71 @@
      "shortText": "Gamecast",
      "isExternal": false,
      "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911260",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/video?gameId=401911260",
+     "text": "Highlights",
+     "shortText": "Highlights",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401911260",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "recap",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/recap?gameId=401911260",
+     "text": "Recap",
+     "shortText": "Recap",
+     "isExternal": false,
+     "isPremium": false
     }
    ],
    "status": {
     "clock": 0.0,
     "displayClock": "0:00",
-    "period": 0,
+    "period": 2,
     "type": {
-     "id": "1",
-     "name": "STATUS_SCHEDULED",
-     "state": "pre",
-     "completed": false,
-     "description": "Scheduled",
-     "detail": "Sun, December 27th at 3:00 PM EST",
-     "shortDetail": "12/27 - 3:00 PM EST"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   },
@@ -1592,7 +2193,7 @@
      "id": "401928799",
      "uid": "s:40~l:41~e:401928799~c:401928799",
      "date": "2026-12-27T20:30Z",
-     "attendance": 0,
+     "attendance": 703,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -1600,7 +2201,7 @@
      "timeValid": true,
      "neutralSite": false,
      "conferenceCompetition": false,
-     "playByPlayAvailable": false,
+     "playByPlayAvailable": true,
      "recent": true,
      "venue": {
       "id": "4585",
@@ -1618,6 +2219,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": true,
        "team": {
         "id": "2534",
         "uid": "s:40~l:41~t:2534",
@@ -1718,143 +2320,111 @@
         "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2534.png",
         "conferenceId": "11"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "94",
+       "linescores": [
+        {
+         "value": 51.0,
+         "displayValue": "51",
+         "period": 1
+        },
+        {
+         "value": 43.0,
+         "displayValue": "43",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "526",
-         "rankDisplayValue": "Tied-270th"
+         "displayValue": "56"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "40.5",
-         "rankDisplayValue": "Tied-47th"
+         "displayValue": "56.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "203",
-         "rankDisplayValue": "Tied-175th"
+         "displayValue": "18"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "790",
-         "rankDisplayValue": "Tied-226th"
+         "displayValue": "74"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "357",
-         "rankDisplayValue": "Tied-223rd"
+         "displayValue": "36"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "45.2",
-         "rankDisplayValue": "201st"
+         "displayValue": "48.6"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "69.1",
-         "rankDisplayValue": "374th"
+         "displayValue": "63.3"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "262",
-         "rankDisplayValue": "Tied-243rd"
+         "displayValue": "30"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "181",
-         "rankDisplayValue": "Tied-253rd"
+         "displayValue": "19"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "1017",
-         "rankDisplayValue": "Tied-228th"
+         "displayValue": "94"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "338",
-         "rankDisplayValue": "Tied-168th"
+         "displayValue": "18"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "122",
-         "rankDisplayValue": "Tied-114th"
+         "displayValue": "3"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "78.2",
-         "rankDisplayValue": "Tied-173rd"
+         "displayValue": "94.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "15.6",
-         "rankDisplayValue": "Tied-149th"
+         "displayValue": "18.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "36.1",
-         "rankDisplayValue": "Tied-131st"
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Season",
-         "type": "total",
-         "summary": "7-6"
-        },
-        {
-         "name": "Home",
-         "abbreviation": "Home",
-         "type": "home",
-         "summary": "3-0"
-        },
-        {
-         "name": "Road",
-         "abbreviation": "AWAY",
-         "type": "road",
-         "summary": "3-6"
-        },
-        {
-         "name": "vs. Conf.",
-         "abbreviation": "VS CONF",
-         "type": "vsconf",
-         "summary": "0-0"
+         "displayValue": "16.7"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "15.4",
-           "value": 15.384614944458008,
+           "displayValue": "23",
+           "value": 23.0,
            "athlete": {
-            "id": "5241724",
-            "fullName": "Jacobe Coleman",
-            "displayName": "Jacobe Coleman",
-            "shortName": "J. Coleman",
+            "id": "5314534",
+            "fullName": "Matt Dann",
+            "displayName": "Matt Dann",
+            "shortName": "M. Dann",
             "links": [
              {
               "rel": [
@@ -1862,51 +2432,11 @@
                "desktop",
                "athlete"
               ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5241724/jacobe-coleman"
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5314534/matt-dann"
              }
             ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5241724.png",
-            "jersey": "2",
-            "position": {
-             "abbreviation": "G"
-            },
-            "team": {
-             "id": "2534"
-            },
-            "active": true
-           },
-           "team": {
-            "id": "2534"
-           }
-          }
-         ]
-        },
-        {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
-         "leaders": [
-          {
-           "displayValue": "6.5",
-           "value": 6.538461685180664,
-           "athlete": {
-            "id": "5313861",
-            "fullName": "Enel St. Bernard",
-            "displayName": "Enel St. Bernard",
-            "shortName": "E. St. Bernard",
-            "links": [
-             {
-              "rel": [
-               "playercard",
-               "desktop",
-               "athlete"
-              ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313861/enel-st-bernard"
-             }
-            ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313861.png",
-            "jersey": "10",
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5314534.png",
+            "jersey": "12",
             "position": {
              "abbreviation": "F"
             },
@@ -1922,14 +2452,54 @@
          ]
         },
         {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
          "leaders": [
           {
-           "displayValue": "5.2",
-           "value": 5.166666507720947,
+           "displayValue": "13",
+           "value": 13.0,
+           "athlete": {
+            "id": "5314534",
+            "fullName": "Matt Dann",
+            "displayName": "Matt Dann",
+            "shortName": "M. Dann",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5314534/matt-dann"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5314534.png",
+            "jersey": "12",
+            "position": {
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "2534"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2534"
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "9",
+           "value": 9.0,
            "athlete": {
             "id": "5060702",
             "fullName": "Justin Begg",
@@ -1960,6 +2530,72 @@
            }
           }
          ]
+        },
+        {
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
+         "leaders": [
+          {
+           "displayValue": "23 PTS, 13 REB",
+           "value": 45.75,
+           "athlete": {
+            "id": "5314534",
+            "fullName": "Matt Dann",
+            "displayName": "Matt Dann",
+            "shortName": "M. Dann",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5314534/matt-dann"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5314534.png",
+            "jersey": "12",
+            "position": {
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "2534"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2534"
+           }
+          }
+         ]
+        }
+       ],
+       "curatedRank": {
+        "current": 99
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Game",
+         "type": "total",
+         "summary": "8-6"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "4-0"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "3-6"
+        },
+        {
+         "name": "vs. Conf.",
+         "type": "vsconf",
+         "summary": "0-0"
         }
        ]
       },
@@ -1969,6 +2605,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": false,
        "team": {
         "id": "3158",
         "uid": "s:40~l:41~t:3158",
@@ -1980,119 +2617,113 @@
         "isActive": false,
         "links": []
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "70",
+       "linescores": [
+        {
+         "value": 37.0,
+         "displayValue": "37",
+         "period": 1
+        },
+        {
+         "value": 33.0,
+         "displayValue": "33",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "31",
-         "rankDisplayValue": "Tied-1,112th"
+         "displayValue": "29"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "31.0",
-         "rankDisplayValue": "Tied-459th"
+         "displayValue": "29.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "11",
-         "rankDisplayValue": "Tied-545th"
+         "displayValue": "12"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "62",
-         "rankDisplayValue": "Tied-547th"
+         "displayValue": "63"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "19",
-         "rankDisplayValue": "Tied-599th"
+         "displayValue": "23"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "30.6",
-         "rankDisplayValue": "Tied-614th"
+         "displayValue": "36.5"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "55.0",
-         "rankDisplayValue": "Tied-629th"
+         "displayValue": "70.6"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "20",
-         "rankDisplayValue": "Tied-497th"
+         "displayValue": "17"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "11",
-         "rankDisplayValue": "Tied-535th"
+         "displayValue": "12"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "55",
-         "rankDisplayValue": "Tied-595th"
+         "displayValue": "70"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "23",
-         "rankDisplayValue": "Tied-598th"
+         "displayValue": "35"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "6",
-         "rankDisplayValue": "Tied-579th"
+         "displayValue": "12"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "55.0",
-         "rankDisplayValue": "Tied-553rd"
+         "displayValue": "70.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "11.0",
-         "rankDisplayValue": "Tied-447th"
+         "displayValue": "12.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "26.1",
-         "rankDisplayValue": "Tied-545th"
+         "displayValue": "34.3"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "12.0",
-           "value": 12.0,
+           "displayValue": "18",
+           "value": 18.0,
            "athlete": {
-            "id": "5259030",
-            "fullName": "Santiago Ochoa",
-            "displayName": "Santiago Ochoa",
-            "shortName": "S. Ochoa",
+            "id": "5471902",
+            "fullName": "Arlind Kohnjuhi",
+            "displayName": "Arlind Kohnjuhi",
+            "shortName": "A. Kohnjuhi",
             "links": [],
-            "jersey": "30",
+            "jersey": "11",
             "position": {
              "abbreviation": "G"
             },
@@ -2108,44 +2739,74 @@
          ]
         },
         {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
          "leaders": [
           {
-           "displayValue": "4.0",
-           "value": 4.0,
-           "athlete": {
-            "id": "5320373",
-            "fullName": "Maleek Clark",
-            "displayName": "Maleek Clark",
-            "shortName": "M. Clark",
-            "links": [],
-            "jersey": "12",
-            "position": {
-             "abbreviation": "G"
-            },
-            "team": {
-             "id": "3158"
-            },
-            "active": true
-           },
-           "team": {
-            "id": "3158"
-           }
-          }
-         ]
-        },
-        {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
-         "leaders": [
-          {
-           "displayValue": "5.0",
+           "displayValue": "5",
            "value": 5.0,
+           "athlete": {
+            "id": "5471898",
+            "fullName": "Martez James",
+            "displayName": "Martez James",
+            "shortName": "M. James",
+            "links": [],
+            "jersey": "0",
+            "position": {
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "3158"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "3158"
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "2",
+           "value": 2.0,
+           "athlete": {
+            "id": "5471902",
+            "fullName": "Arlind Kohnjuhi",
+            "displayName": "Arlind Kohnjuhi",
+            "shortName": "A. Kohnjuhi",
+            "links": [],
+            "jersey": "11",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "3158"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "3158"
+           }
+          }
+         ]
+        },
+        {
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
+         "leaders": [
+          {
+           "displayValue": "18 PTS",
+           "value": 23.399999618530273,
            "athlete": {
             "id": "5471902",
             "fullName": "Arlind Kohnjuhi",
@@ -2167,22 +2828,25 @@
           }
          ]
         }
-       ]
+       ],
+       "curatedRank": {
+        "current": 99
+       }
       }
      ],
      "notes": [],
      "status": {
       "clock": 0.0,
       "displayClock": "0:00",
-      "period": 0,
+      "period": 2,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sun, December 27th at 3:30 PM EST",
-       "shortDetail": "12/27 - 3:30 PM EST"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       }
      },
      "broadcasts": [],
@@ -2210,20 +2874,46 @@
      "shortText": "Gamecast",
      "isExternal": false,
      "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401928799",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401928799",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
     }
    ],
    "status": {
     "clock": 0.0,
     "displayClock": "0:00",
-    "period": 0,
+    "period": 2,
     "type": {
-     "id": "1",
-     "name": "STATUS_SCHEDULED",
-     "state": "pre",
-     "completed": false,
-     "description": "Scheduled",
-     "detail": "Sun, December 27th at 3:30 PM EST",
-     "shortDetail": "12/27 - 3:30 PM EST"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   },
@@ -2243,7 +2933,7 @@
      "id": "401920083",
      "uid": "s:40~l:41~e:401920083~c:401920083",
      "date": "2026-12-27T21:00Z",
-     "attendance": 0,
+     "attendance": 4046,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -2251,7 +2941,7 @@
      "timeValid": true,
      "neutralSite": false,
      "conferenceCompetition": false,
-     "playByPlayAvailable": false,
+     "playByPlayAvailable": true,
      "recent": true,
      "venue": {
       "id": "2167",
@@ -2269,6 +2959,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": true,
        "team": {
         "id": "2244",
         "uid": "s:40~l:41~t:2244",
@@ -2369,143 +3060,111 @@
         "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2244.png",
         "conferenceId": "3"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "93",
+       "linescores": [
+        {
+         "value": 45.0,
+         "displayValue": "45",
+         "period": 1
+        },
+        {
+         "value": 48.0,
+         "displayValue": "48",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "486",
-         "rankDisplayValue": "Tied-413th"
+         "displayValue": "50"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "37.4",
-         "rankDisplayValue": "174th"
+         "displayValue": "50.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "167",
-         "rankDisplayValue": "Tied-307th"
+         "displayValue": "21"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "696",
-         "rankDisplayValue": "348th"
+         "displayValue": "65"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "305",
-         "rankDisplayValue": "Tied-345th"
+         "displayValue": "39"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "43.8",
-         "rankDisplayValue": "Tied-263rd"
+         "displayValue": "60.0"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "74.2",
-         "rankDisplayValue": "159th"
+         "displayValue": "50.0"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "384",
-         "rankDisplayValue": "10th"
+         "displayValue": "12"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "285",
-         "rankDisplayValue": "Tied-10th"
+         "displayValue": "6"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "975",
-         "rankDisplayValue": "Tied-272nd"
+         "displayValue": "93"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "263",
-         "rankDisplayValue": "329th"
+         "displayValue": "27"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "80",
-         "rankDisplayValue": "Tied-338th"
+         "displayValue": "9"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "75.0",
-         "rankDisplayValue": "Tied-235th"
+         "displayValue": "93.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "12.8",
-         "rankDisplayValue": "355th"
+         "displayValue": "21.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "30.4",
-         "rankDisplayValue": "415th"
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Season",
-         "type": "total",
-         "summary": "11-2"
-        },
-        {
-         "name": "Home",
-         "abbreviation": "Home",
-         "type": "home",
-         "summary": "9-0"
-        },
-        {
-         "name": "Road",
-         "abbreviation": "AWAY",
-         "type": "road",
-         "summary": "0-1"
-        },
-        {
-         "name": "vs. Conf.",
-         "abbreviation": "VS CONF",
-         "type": "vsconf",
-         "summary": "0-0"
+         "displayValue": "33.3"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "12.5",
-           "value": 12.461538314819336,
+           "displayValue": "20",
+           "value": 20.0,
            "athlete": {
-            "id": "5174594",
-            "fullName": "Baraka Okojie",
-            "displayName": "Baraka Okojie",
-            "shortName": "B. Okojie",
+            "id": "5308445",
+            "fullName": "Shane Pendergrass",
+            "displayName": "Shane Pendergrass",
+            "shortName": "S. Pendergrass",
             "links": [
              {
               "rel": [
@@ -2513,13 +3172,13 @@
                "desktop",
                "athlete"
               ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5174594/baraka-okojie"
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5308445/shane-pendergrass"
              }
             ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174594.png",
-            "jersey": "6",
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5308445.png",
+            "jersey": "5",
             "position": {
-             "abbreviation": "G"
+             "abbreviation": "F"
             },
             "team": {
              "id": "2244"
@@ -2533,14 +3192,54 @@
          ]
         },
         {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
          "leaders": [
           {
-           "displayValue": "4.4",
-           "value": 4.384615421295166,
+           "displayValue": "10",
+           "value": 10.0,
+           "athlete": {
+            "id": "5239587",
+            "fullName": "Michael Marcus Jr.",
+            "displayName": "Michael Marcus Jr.",
+            "shortName": "M. Marcus Jr.",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5239587/michael-marcus-jr"
+             }
+            ],
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239587.png",
+            "jersey": "44",
+            "position": {
+             "abbreviation": "F"
+            },
+            "team": {
+             "id": "2244"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "2244"
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "7",
+           "value": 7.0,
            "athlete": {
             "id": "5107269",
             "fullName": "Brayden O'Connor",
@@ -2573,19 +3272,19 @@
          ]
         },
         {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
          "leaders": [
           {
-           "displayValue": "4.5",
-           "value": 4.461538314819336,
+           "displayValue": "18 PTS, 6 REB",
+           "value": 34.599998474121094,
            "athlete": {
-            "id": "5174594",
-            "fullName": "Baraka Okojie",
-            "displayName": "Baraka Okojie",
-            "shortName": "B. Okojie",
+            "id": "5241390",
+            "fullName": "Makhai Valentine",
+            "displayName": "Makhai Valentine",
+            "shortName": "M. Valentine",
             "links": [
              {
               "rel": [
@@ -2593,11 +3292,11 @@
                "desktop",
                "athlete"
               ],
-              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5174594/baraka-okojie"
+              "href": "https://www.espn.com/mens-college-basketball/player/_/id/5241390/makhai-valentine"
              }
             ],
-            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174594.png",
-            "jersey": "6",
+            "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5241390.png",
+            "jersey": "0",
             "position": {
              "abbreviation": "G"
             },
@@ -2612,6 +3311,32 @@
           }
          ]
         }
+       ],
+       "curatedRank": {
+        "current": 99
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Game",
+         "type": "total",
+         "summary": "12-2"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "10-0"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "0-1"
+        },
+        {
+         "name": "vs. Conf.",
+         "type": "vsconf",
+         "summary": "0-0"
+        }
        ]
       },
       {
@@ -2620,6 +3345,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": false,
        "team": {
         "id": "14632",
         "uid": "s:40~l:41~t:14632",
@@ -2633,112 +3359,166 @@
         "logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
         "logoDark": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default-dark.png"
        },
-       "score": "0",
-       "curatedRank": {
-        "current": 99
-       },
+       "score": "33",
+       "linescores": [
+        {
+         "value": 18.0,
+         "displayValue": "18",
+         "period": 1
+        },
+        {
+         "value": 15.0,
+         "displayValue": "15",
+         "period": 2
+        }
+       ],
        "statistics": [
         {
          "name": "rebounds",
          "abbreviation": "REB",
-         "displayValue": "36",
-         "rankDisplayValue": "Tied-1,100th"
+         "displayValue": "18"
         },
         {
          "name": "avgRebounds",
          "abbreviation": "REB",
-         "displayValue": "36.0",
-         "rankDisplayValue": "Tied-239th"
+         "displayValue": "18.0"
         },
         {
          "name": "assists",
          "abbreviation": "AST",
-         "displayValue": "13",
-         "rankDisplayValue": "Tied-498th"
+         "displayValue": "3"
         },
         {
          "name": "fieldGoalsAttempted",
          "abbreviation": "FGA",
-         "displayValue": "68",
-         "rankDisplayValue": "Tied-496th"
+         "displayValue": "51"
         },
         {
          "name": "fieldGoalsMade",
          "abbreviation": "FGM",
-         "displayValue": "25",
-         "rankDisplayValue": "Tied-495th"
+         "displayValue": "11"
         },
         {
          "name": "fieldGoalPct",
          "abbreviation": "FG%",
-         "displayValue": "36.8",
-         "rankDisplayValue": "Tied-466th"
+         "displayValue": "21.6"
         },
         {
          "name": "freeThrowPct",
          "abbreviation": "FT%",
-         "displayValue": "66.7",
-         "rankDisplayValue": "Tied-440th"
+         "displayValue": "87.5"
         },
         {
          "name": "freeThrowsAttempted",
          "abbreviation": "FTA",
-         "displayValue": "6",
-         "rankDisplayValue": "Tied-678th"
+         "displayValue": "8"
         },
         {
          "name": "freeThrowsMade",
          "abbreviation": "FTM",
-         "displayValue": "4",
-         "rankDisplayValue": "Tied-666th"
+         "displayValue": "7"
         },
         {
          "name": "points",
          "abbreviation": "PTS",
-         "displayValue": "61",
-         "rankDisplayValue": "Tied-548th"
+         "displayValue": "33"
         },
         {
          "name": "threePointFieldGoalsAttempted",
          "abbreviation": "3PA",
-         "displayValue": "27",
-         "rankDisplayValue": "Tied-539th"
+         "displayValue": "24"
         },
         {
          "name": "threePointFieldGoalsMade",
          "abbreviation": "3PM",
-         "displayValue": "7",
-         "rankDisplayValue": "Tied-543rd"
+         "displayValue": "4"
         },
         {
          "name": "avgPoints",
          "abbreviation": "PTS",
-         "displayValue": "61.0",
-         "rankDisplayValue": "Tied-466th"
+         "displayValue": "33.0"
         },
         {
          "name": "avgAssists",
          "abbreviation": "AST",
-         "displayValue": "13.0",
-         "rankDisplayValue": "Tied-330th"
+         "displayValue": "3.0"
         },
         {
          "name": "threePointFieldGoalPct",
          "abbreviation": "3P%",
-         "displayValue": "25.9",
-         "rankDisplayValue": "Tied-549th"
+         "displayValue": "16.7"
         }
        ],
        "leaders": [
         {
-         "name": "pointsPerGame",
-         "displayName": "Points Per Game",
-         "shortDisplayName": "PPG",
-         "abbreviation": "PTS",
+         "name": "points",
+         "displayName": "Points",
+         "shortDisplayName": "Pts",
+         "abbreviation": "Pts",
          "leaders": [
           {
-           "displayValue": "15.0",
-           "value": 15.0,
+           "displayValue": "11",
+           "value": 11.0,
+           "athlete": {
+            "id": "5467146",
+            "fullName": "Ryan Shaffer",
+            "displayName": "Ryan Shaffer",
+            "shortName": "R. Shaffer",
+            "links": [],
+            "jersey": "5",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "14632"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "14632"
+           }
+          }
+         ]
+        },
+        {
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "shortDisplayName": "Reb",
+         "abbreviation": "Reb",
+         "leaders": [
+          {
+           "displayValue": "3",
+           "value": 3.0,
+           "athlete": {
+            "id": "5467146",
+            "fullName": "Ryan Shaffer",
+            "displayName": "Ryan Shaffer",
+            "shortName": "R. Shaffer",
+            "links": [],
+            "jersey": "5",
+            "position": {
+             "abbreviation": "G"
+            },
+            "team": {
+             "id": "14632"
+            },
+            "active": true
+           },
+           "team": {
+            "id": "14632"
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "shortDisplayName": "Ast",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "1",
+           "value": 1.0,
            "athlete": {
             "id": "5467148",
             "fullName": "Kyle Harvin",
@@ -2761,51 +3541,21 @@
          ]
         },
         {
-         "name": "reboundsPerGame",
-         "displayName": "Rebounds Per Game",
-         "shortDisplayName": "RPG",
-         "abbreviation": "REB",
+         "name": "rating",
+         "displayName": "Rating",
+         "shortDisplayName": "RAT",
+         "abbreviation": "RAT",
          "leaders": [
           {
-           "displayValue": "5.0",
-           "value": 5.0,
+           "displayValue": "11 PTS",
+           "value": 18.700000762939453,
            "athlete": {
-            "id": "5467142",
-            "fullName": "Bruce Black",
-            "displayName": "Bruce Black",
-            "shortName": "B. Black",
+            "id": "5467146",
+            "fullName": "Ryan Shaffer",
+            "displayName": "Ryan Shaffer",
+            "shortName": "R. Shaffer",
             "links": [],
-            "jersey": "1",
-            "position": {
-             "abbreviation": "G"
-            },
-            "team": {
-             "id": "14632"
-            },
-            "active": true
-           },
-           "team": {
-            "id": "14632"
-           }
-          }
-         ]
-        },
-        {
-         "name": "assistsPerGame",
-         "displayName": "Assists Per Game",
-         "shortDisplayName": "APG",
-         "abbreviation": "AST",
-         "leaders": [
-          {
-           "displayValue": "3.0",
-           "value": 3.0,
-           "athlete": {
-            "id": "5467144",
-            "fullName": "Dallas George",
-            "displayName": "Dallas George",
-            "shortName": "D. George",
-            "links": [],
-            "jersey": "3",
+            "jersey": "5",
             "position": {
              "abbreviation": "G"
             },
@@ -2820,22 +3570,25 @@
           }
          ]
         }
-       ]
+       ],
+       "curatedRank": {
+        "current": 99
+       }
       }
      ],
      "notes": [],
      "status": {
       "clock": 0.0,
       "displayClock": "0:00",
-      "period": 0,
+      "period": 2,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sun, December 27th at 4:00 PM EST",
-       "shortDetail": "12/27 - 4:00 PM EST"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       }
      },
      "broadcasts": [
@@ -2851,20 +3604,6 @@
        "periods": 2
       }
      },
-     "tickets": [
-      {
-       "summary": "Tickets as low as $14",
-       "numberAvailable": 2199,
-       "links": [
-        {
-         "href": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-27-2026--sports-ncaa-basketball/production/7627457?wsUser=717"
-        },
-        {
-         "href": "https://www.vividseats.com/eaglebank-arena-tickets/venue/1301?wsUser=717"
-        }
-       ]
-      }
-     ],
      "startDate": "2026-12-27T21:00Z",
      "broadcast": "ESPN+",
      "geoBroadcasts": [
@@ -2886,7 +3625,108 @@
        "region": "us"
       }
      ],
-     "highlights": []
+     "highlights": [
+      {
+       "id": 50895219,
+       "cerebroId": "6b3195b8140ad91568ca6f61",
+       "source": "espn",
+       "headline": "McDaniel Green Terror vs. George Mason Patriots: Game Highlights",
+       "description": "McDaniel Green Terror vs. George Mason Patriots: Game Highlights",
+       "lastModified": "2026-12-27T22:48:28Z",
+       "originalPublishDate": "2026-12-27T22:48:24Z",
+       "duration": 84,
+       "timeRestrictions": {
+        "embargoDate": "2026-12-27T22:48:22Z",
+        "expirationDate": "2038-01-01T04:58:00Z"
+       },
+       "deviceRestrictions": {
+        "devices": [
+         "settop",
+         "tablet",
+         "handset",
+         "ipad",
+         "desktop"
+        ],
+        "type": "whitelist"
+       },
+       "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.jpg",
+       "links": {
+        "api": {
+         "self": {
+          "href": "https://content.core.api.espn.com/v1/video/clips/50895219"
+         }
+        },
+        "mobile": {
+         "alert": {
+          "href": "https://m.espn.com/general/video/videoAlert?vid=50895219"
+         },
+         "source": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.mp4"
+         }
+        },
+        "source": {
+         "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.mp4",
+         "HD": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.mp4"
+         },
+         "HLS": {
+          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8",
+          "9x16": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8"
+          },
+          "HD": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8"
+          },
+          "cmaf": {
+           "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8",
+           "9x16": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8"
+           },
+           "cmb": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8"
+           }
+          },
+          "cmb": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc/playlist.m3u8"
+          }
+         },
+         "flash": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.mp4"
+         },
+         "full": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.mp4"
+         },
+         "mezzanine": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f70c12a7-c505-4601-b0c2-1f72d19e12cc/f70c12a7-c505-4601-b0c2-1f72d19e12cc.mp4"
+         }
+        },
+        "sportscenter": {
+         "href": "sportscenter://x-callback-url/showVideo?videoID=50895219&videoDSI=98acf859d80ea"
+        },
+        "web": {
+         "href": "https://www.espn.com/video/clip/_/id/50895219/game-highlights",
+         "self": {
+          "href": "https://www.espn.com/video/clip/_/id/50895219/game-highlights",
+          "dsi": {
+           "href": "https://www.espn.com/video/clip?id=98acf859d80ea"
+          }
+         }
+        }
+       },
+       "ad": {
+        "bundle": "sportscenter",
+        "sport": "ncb"
+       },
+       "tracking": {
+        "coverageType": "Final Game Highlight",
+        "leagueName": "NCAA Men's Basketball",
+        "program": "NCAA Mens Basketball",
+        "sportName": "basketball",
+        "trackingId": "dm_20261227_NCB_mcdaniel_green_terror_vs_george_mason_patriots_game_highlights",
+        "trackingName": "NCB_One-Play (McDaniel Green Terror vs. George Mason Patriots: Game Highlights) 2026/12/27 ESHEET"
+       }
+      }
+     ]
     }
    ],
    "links": [
@@ -2902,20 +3742,58 @@
      "shortText": "Gamecast",
      "isExternal": false,
      "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920083",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/video?gameId=401920083",
+     "text": "Highlights",
+     "shortText": "Highlights",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401920083",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
     }
    ],
    "status": {
     "clock": 0.0,
     "displayClock": "0:00",
-    "period": 0,
+    "period": 2,
     "type": {
-     "id": "1",
-     "name": "STATUS_SCHEDULED",
-     "state": "pre",
-     "completed": false,
-     "description": "Scheduled",
-     "detail": "Sun, December 27th at 4:00 PM EST",
-     "shortDetail": "12/27 - 4:00 PM EST"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   }
