@@ -2,6 +2,7 @@
  "date": "2026-12-28",
  "generated_at": "2026-12-28T22:05:10-05:00",
  "notes": [
+  "GRADED: 11-0 picking winners (100%), average margin miss 8.8. Hammer Cornell +16.5: loss.",
   "11 D1 games on the board (11 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "Didn't load this run: Torvik. Those games use the remaining sources.",
   "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
@@ -315,7 +316,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±0%)",
-   "result": null
+   "result": {
+    "label": "Won by 30, 5.9 short of our number",
+    "tags": [],
+    "score": [
+     61,
+     91
+    ],
+    "model_err": 5.88,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 13.11,
+     "espn": 0.59,
+     "dratings": 4.8,
+     "massey": 10.5,
+     "cbbd": 3.71
+    },
+    "src_tot_err": {
+     "hasla": 3.8,
+     "dratings": 0.4,
+     "massey": 1.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.0
+   }
   },
   {
    "id": "2026-12-28-gardner-webb-kentucky",
@@ -1441,7 +1466,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null,
+   "result": {
+    "label": "Won by 21, 8.3 better our number",
+    "tags": [],
+    "score": [
+     64,
+     85
+    ],
+    "model_err": 8.29,
+    "src_err": {
+     "market": 4.5,
+     "hasla": 8.63,
+     "espn": 8.92,
+     "dratings": 8.1,
+     "massey": 7.5
+    },
+    "src_tot_err": {
+     "hasla": 11.4,
+     "dratings": 10.7,
+     "massey": 12.5
+    },
+    "won": true,
+    "hammer": "loss",
+    "total_err": 11.5
+   },
    "hammer": {
     "id": "2026-12-28-cornell-washington",
     "team": "Cornell",
@@ -1763,7 +1811,29 @@
    },
    "tier": "Strong",
    "tier_reason": "3 core systems agree (win chance ±4%)",
-   "result": null
+   "result": {
+    "label": "Won by 7, 2.4 short of our number",
+    "tags": [],
+    "score": [
+     70,
+     77
+    ],
+    "model_err": 2.39,
+    "src_err": {
+     "market": 1.5,
+     "espn": 0.83,
+     "dratings": 1.7,
+     "massey": 5.5,
+     "cbbd": 1.87
+    },
+    "src_tot_err": {
+     "dratings": 4.1,
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.6
+   }
   }
  ],
  "waiting": [],
@@ -1778,7 +1848,7 @@
   "agree": 4,
   "n": 4
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
