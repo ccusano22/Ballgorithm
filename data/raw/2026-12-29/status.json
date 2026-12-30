@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-29T13:18:03-05:00",
+ "collected_at": "2026-12-29T20:24:45-05:00",
  "date": "2026-12-29",
  "espn_finals_2026-12-28": {
   "ok": true,
@@ -21,44 +21,44 @@
  },
  "espn": {
   "ok": true,
-  "secs": 25.9,
+  "secs": 6.6,
   "games": 77,
-  "predictors": 76
+  "predictors": 16
  },
  "torvik": {
   "ok": false,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f272a06a720>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))",
-  "trace": "data, json=json, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f272a06a720>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))\n"
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f4fefa081a0>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))",
+  "trace": "data, json=json, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f4fefa081a0>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))\n"
  },
  "cbbd": {
   "ok": true,
   "secs": 1.1,
   "teams_rated": 365,
-  "teams_with_stats": 717
+  "teams_with_stats": 723
  },
  "haslametrics": {
   "ok": true,
-  "secs": 11.8,
+  "secs": 12.1,
   "chars": 73256,
   "has_outcomes": true
  },
  "hasla_xml": {
   "ok": true,
-  "secs": 0.2,
+  "secs": 0.8,
   "via": "direct",
   "teams": 365,
   "has_momentum": true
  },
  "dratings": {
   "ok": true,
-  "secs": 3.5,
+  "secs": 4.7,
   "pages": 2,
-  "chars": 245063
+  "chars": 247883
  },
  "massey": {
   "ok": true,
-  "secs": 9.8,
-  "chars": 8454,
+  "secs": 10.7,
+  "chars": 8386,
   "json_responses": 6
  }
 }
