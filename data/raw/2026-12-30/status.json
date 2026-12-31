@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-30T13:01:40-05:00",
+ "collected_at": "2026-12-30T20:09:59-05:00",
  "date": "2026-12-30",
  "espn_finals_2026-12-29": {
   "ok": true,
@@ -9,42 +9,42 @@
  },
  "espn_finals_2026-12-28": {
   "ok": true,
-  "secs": 0.2,
+  "secs": 0.1,
   "games": 36,
   "final": 35
  },
  "espn_finals_2026-12-27": {
   "ok": true,
-  "secs": 0.2,
+  "secs": 0.1,
   "games": 4,
   "final": 4
  },
  "espn": {
   "ok": true,
-  "secs": 23.6,
+  "secs": 2.8,
   "games": 51,
-  "predictors": 49
+  "predictors": 8
  },
  "torvik": {
   "ok": false,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f4b44c817f0>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))",
-  "trace": "data, json=json, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f4b44c817f0>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))\n"
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7fc62eb88350>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))",
+  "trace": "data, json=json, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7fc62eb88350>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))\n"
  },
  "cbbd": {
   "ok": true,
-  "secs": 0.8,
+  "secs": 1.4,
   "teams_rated": 365,
-  "teams_with_stats": 730
+  "teams_with_stats": 731
  },
  "haslametrics": {
   "ok": true,
-  "secs": 12.0,
+  "secs": 11.9,
   "chars": 72408,
   "has_outcomes": true
  },
  "hasla_xml": {
   "ok": true,
-  "secs": 1.0,
+  "secs": 0.8,
   "via": "direct",
   "teams": 365,
   "has_momentum": true
@@ -57,8 +57,8 @@
  },
  "massey": {
   "ok": true,
-  "secs": 16.6,
-  "chars": 5702,
+  "secs": 12.1,
+  "chars": 5695,
   "json_responses": 6
  }
 }
