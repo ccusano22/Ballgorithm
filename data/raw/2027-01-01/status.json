@@ -1,0 +1,64 @@
+{
+ "collected_at": "2027-01-01T13:31:42-05:00",
+ "date": "2027-01-01",
+ "espn_finals_2026-12-31": {
+  "ok": true,
+  "secs": 0.2,
+  "games": 47,
+  "final": 47
+ },
+ "espn_finals_2026-12-30": {
+  "ok": true,
+  "secs": 0.2,
+  "games": 51,
+  "final": 51
+ },
+ "espn_finals_2026-12-29": {
+  "ok": true,
+  "secs": 0.2,
+  "games": 77,
+  "final": 77
+ },
+ "espn": {
+  "ok": true,
+  "secs": 4.5,
+  "games": 13,
+  "predictors": 13
+ },
+ "torvik": {
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f142aa07b30>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))",
+  "trace": "data, json=json, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cbbdata.com', port=443): Max retries exceeded with url: /api/auth/login (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbbdata.com', port=443) at 0x7f142aa07b30>, 'Connection to www.cbbdata.com timed out. (connect timeout=30)'))\n"
+ },
+ "cbbd": {
+  "ok": true,
+  "secs": 0.8,
+  "teams_rated": 365,
+  "teams_with_stats": 739
+ },
+ "haslametrics": {
+  "ok": true,
+  "secs": 11.4,
+  "chars": 70434,
+  "has_outcomes": true
+ },
+ "hasla_xml": {
+  "ok": true,
+  "secs": 0.3,
+  "via": "direct",
+  "teams": 365,
+  "has_momentum": true
+ },
+ "dratings": {
+  "ok": true,
+  "secs": 2.6,
+  "pages": 2,
+  "chars": 321246
+ },
+ "massey": {
+  "ok": true,
+  "secs": 9.4,
+  "chars": 1729,
+  "json_responses": 6
+ }
+}

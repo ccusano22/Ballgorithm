@@ -1,0 +1,3674 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T13:32:42-05:00",
+ "notes": [
+  "12 D1 games on the board. Coverage: Torvik 0, Haslametrics 12, ESPN 12, DRatings 12, Massey 11, CBBD 11, DraftKings lines 12.",
+  "Didn't load this run: Torvik. Those games use the remaining sources.",
+  "1 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
+ ],
+ "games": [
+  {
+   "id": "2027-01-01-canisius-marist",
+   "away": "Canisius",
+   "home": "Marist",
+   "away_conf": "MC",
+   "home_conf": "MC",
+   "short": {},
+   "neutral": false,
+   "site": "at Marist",
+   "tip": "2 PM ET",
+   "tip_sort": 840,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 11.01,
+     "total": 132.5,
+     "note": "Published projection: Canisius 60.8, Marist 71.8."
+    },
+    "dratings": {
+     "margin": 10.4,
+     "total": 130.6,
+     "note": "Published projection: Canisius 60.1, Marist 70.5."
+    },
+    "massey": {
+     "margin": 10.5,
+     "total": 130.5,
+     "note": "Published median margin: Marist by 10.5, total 130.5."
+    },
+    "espn": {
+     "margin": 13.03,
+     "derived": true,
+     "note": "BPI matchup predictor: Marist 88.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 11.16,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 63.7 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -13.5,
+    "total": 133.5,
+    "book": "DraftKings",
+    "ml_home": -960,
+    "ml_away": 680,
+    "sp_home": -107,
+    "sp_away": -113
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.179,
+      "espn": 0.156,
+      "dratings": 0.189,
+      "massey": 0.164,
+      "cbbd": 0.146
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.191,
+      "espn": 0.168,
+      "dratings": 0.186,
+      "massey": 0.173,
+      "cbbd": 0.118
+     }
+    },
+    "used": {
+     "hasla": 0.222,
+     "espn": 0.194,
+     "dratings": 0.224,
+     "massey": 0.201,
+     "cbbd": 0.158
+    },
+    "used_total": {
+     "hasla": 0.293,
+     "dratings": 0.367,
+     "massey": 0.34
+    }
+   },
+   "blend": {
+    "margin": 11.19,
+    "src_sd": 0.95,
+    "model_sd": 12.05,
+    "sd": 12.09,
+    "p_home": 0.8226,
+    "p_sd": 0.0195,
+    "total": 131.1,
+    "total_sd": 16.8,
+    "baseline_total": 135.2,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Marist",
+    "dog": "Canisius",
+    "p": 0.8226,
+    "margin": 11.19,
+    "lock": false
+   },
+   "momentum": {
+    "Canisius": {
+     "n": 5,
+     "avg": -7.1,
+     "last": [
+      9.8,
+      -15.2,
+      2.6,
+      -26.8,
+      -6.0
+     ],
+     "flag": null,
+     "index": -0.11,
+     "sd": 0.31,
+     "tag": "Steady"
+    },
+    "Marist": {
+     "n": 5,
+     "avg": -5.8,
+     "last": [
+      -18.2,
+      -13.5,
+      0.5,
+      9.5,
+      -7.4
+     ],
+     "flag": null,
+     "index": -0.03,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Strong",
+   "tier_reason": "4 core systems agree (win chance ±2%)",
+   "result": null,
+   "hammer": {
+    "id": "2027-01-01-canisius-marist",
+    "team": "Canisius",
+    "side": "away",
+    "spread": 13.5,
+    "spread_home": -13.5,
+    "edge": 2.31,
+    "cover_p": 0.5758,
+    "agree": 5,
+    "n": 5
+   }
+  },
+  {
+   "id": "2027-01-01-drake-murray-st",
+   "away": "Drake",
+   "home": "Murray St.",
+   "away_conf": "MVC",
+   "home_conf": "MVC",
+   "short": {},
+   "neutral": false,
+   "site": "at Murray St.",
+   "tip": "4 PM ET",
+   "tip_sort": 960,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 16.38,
+     "total": 150.3,
+     "note": "Published projection: Drake 67.0, Murray St. 83.4."
+    },
+    "dratings": {
+     "margin": 14.7,
+     "total": 154.3,
+     "note": "Published projection: Drake 69.8, Murray St. 84.5."
+    },
+    "massey": {
+     "margin": 7.5,
+     "total": 152.5,
+     "note": "Published median margin: Murray St. by 7.5, total 152.5."
+    },
+    "espn": {
+     "margin": 14.21,
+     "derived": true,
+     "note": "BPI matchup predictor: Murray St. 90.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 18.45,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 70.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -15.5,
+    "total": 155.5,
+    "book": "DraftKings",
+    "ml_home": -1620,
+    "ml_away": 1020,
+    "sp_home": -110,
+    "sp_away": -110
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.154,
+      "espn": 0.176,
+      "dratings": 0.207,
+      "massey": 0.154,
+      "cbbd": 0.144
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.14,
+      "espn": 0.128,
+      "dratings": 0.203,
+      "massey": 0.189,
+      "cbbd": 0.176
+     }
+    },
+    "used": {
+     "hasla": 0.176,
+     "espn": 0.182,
+     "dratings": 0.245,
+     "massey": 0.205,
+     "cbbd": 0.192
+    },
+    "used_total": {
+     "hasla": 0.252,
+     "dratings": 0.362,
+     "massey": 0.386
+    }
+   },
+   "blend": {
+    "margin": 14.15,
+    "src_sd": 3.69,
+    "model_sd": 12.05,
+    "sd": 12.6,
+    "p_home": 0.8692,
+    "p_sd": 0.0715,
+    "total": 152.6,
+    "total_sd": 16.8,
+    "baseline_total": 150.3,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Murray St.",
+    "dog": "Drake",
+    "p": 0.8692,
+    "margin": 14.15,
+    "lock": false
+   },
+   "momentum": {
+    "Drake": {
+     "n": 5,
+     "avg": -1.0,
+     "last": [
+      3.2,
+      3.3,
+      -5.9,
+      5.9,
+      -11.3
+     ],
+     "flag": null,
+     "index": 0.08,
+     "sd": 0.34,
+     "tag": "Steady"
+    },
+    "Murray St.": {
+     "n": 5,
+     "avg": 16.0,
+     "last": [
+      0.9,
+      17.8,
+      19.0,
+      16.1,
+      26.1
+     ],
+     "flag": null,
+     "index": 0.28,
+     "sd": 0.37,
+     "tag": "Warming"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±7%)",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-iona-siena",
+   "away": "Iona",
+   "home": "Siena",
+   "away_conf": "MC",
+   "home_conf": "MC",
+   "short": {},
+   "neutral": false,
+   "site": "at Siena",
+   "tip": "3 PM ET",
+   "tip_sort": 900,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 10.4,
+     "total": 162.1,
+     "note": "Published projection: Iona 75.9, Siena 86.3."
+    },
+    "dratings": {
+     "margin": 8.0,
+     "total": 160.0,
+     "note": "Published projection: Iona 76.0, Siena 84.0."
+    },
+    "massey": {
+     "margin": 4.5,
+     "total": 151.5,
+     "note": "Published median margin: Siena by 4.5, total 151.5."
+    },
+    "espn": {
+     "margin": 6.43,
+     "derived": true,
+     "note": "BPI matchup predictor: Siena 71.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 9.98,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 70.5 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -7.5,
+    "total": 165.5,
+    "book": "DraftKings",
+    "ml_home": -353,
+    "ml_away": 281,
+    "sp_home": -111,
+    "sp_away": -109
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.173,
+      "espn": 0.146,
+      "dratings": 0.205,
+      "massey": 0.191,
+      "cbbd": 0.122
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.154,
+      "espn": 0.135,
+      "dratings": 0.175,
+      "massey": 0.196,
+      "cbbd": 0.175
+     }
+    },
+    "used": {
+     "hasla": 0.195,
+     "espn": 0.168,
+     "dratings": 0.227,
+     "massey": 0.232,
+     "cbbd": 0.178
+    },
+    "used_total": {
+     "hasla": 0.302,
+     "dratings": 0.319,
+     "massey": 0.379
+    }
+   },
+   "blend": {
+    "margin": 7.75,
+    "src_sd": 2.2,
+    "model_sd": 12.05,
+    "sd": 12.25,
+    "p_home": 0.7364,
+    "p_sd": 0.0597,
+    "total": 157.4,
+    "total_sd": 16.8,
+    "baseline_total": 153.9,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Siena",
+    "dog": "Iona",
+    "p": 0.7364,
+    "margin": 7.75,
+    "lock": false
+   },
+   "momentum": {
+    "Iona": {
+     "n": 5,
+     "avg": 8.0,
+     "last": [
+      0.6,
+      26.4,
+      -1.0,
+      12.6,
+      1.4
+     ],
+     "flag": null,
+     "index": 0.21,
+     "sd": 0.37,
+     "tag": "Steady"
+    },
+    "Siena": {
+     "n": 5,
+     "avg": 4.0,
+     "last": [
+      18.9,
+      20.6,
+      -5.0,
+      -18.7,
+      4.1
+     ],
+     "flag": null,
+     "index": 0.06,
+     "sd": 0.36,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-fairfield-rider",
+   "away": "Fairfield",
+   "home": "Rider",
+   "away_conf": "MC",
+   "home_conf": "MC",
+   "short": {},
+   "neutral": false,
+   "site": "at Rider",
+   "tip": "7 PM ET",
+   "tip_sort": 1140,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": -10.26,
+     "total": 137.3,
+     "note": "Published projection: Fairfield 73.8, Rider 63.5."
+    },
+    "dratings": {
+     "margin": -9.2,
+     "total": 137.2,
+     "note": "Published projection: Fairfield 73.2, Rider 64.0."
+    },
+    "massey": {
+     "margin": -3.5,
+     "total": 140.5,
+     "note": "Published median margin: Fairfield by 3.5, total 140.5."
+    },
+    "espn": {
+     "margin": -7.52,
+     "derived": true,
+     "note": "BPI matchup predictor: Rider 24.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": -6.67,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 64.4 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 9.5,
+    "total": 138.5,
+    "book": "DraftKings",
+    "ml_home": 351,
+    "ml_away": -450,
+    "sp_home": -116,
+    "sp_away": -104
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.178,
+      "espn": 0.149,
+      "dratings": 0.178,
+      "massey": 0.174,
+      "cbbd": 0.155
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.185,
+      "espn": 0.137,
+      "dratings": 0.202,
+      "massey": 0.179,
+      "cbbd": 0.134
+     }
+    },
+    "used": {
+     "hasla": 0.217,
+     "espn": 0.172,
+     "dratings": 0.227,
+     "massey": 0.211,
+     "cbbd": 0.173
+    },
+    "used_total": {
+     "hasla": 0.285,
+     "dratings": 0.408,
+     "massey": 0.306
+    }
+   },
+   "blend": {
+    "margin": -7.5,
+    "src_sd": 2.33,
+    "model_sd": 12.05,
+    "sd": 12.27,
+    "p_home": 0.2706,
+    "p_sd": 0.0653,
+    "total": 138.2,
+    "total_sd": 16.8,
+    "baseline_total": 137.5,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Fairfield",
+    "dog": "Rider",
+    "p": 0.7294,
+    "margin": 7.5,
+    "lock": false
+   },
+   "momentum": {
+    "Fairfield": {
+     "n": 5,
+     "avg": -2.5,
+     "last": [
+      2.5,
+      -19.5,
+      5.5,
+      3.1,
+      -4.1
+     ],
+     "flag": null,
+     "index": 0.15,
+     "sd": 0.32,
+     "tag": "Steady"
+    },
+    "Rider": {
+     "n": 5,
+     "avg": 0.1,
+     "last": [
+      8.0,
+      -18.6,
+      15.2,
+      1.4,
+      -5.6
+     ],
+     "flag": null,
+     "index": 0.06,
+     "sd": 0.31,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-gardner-webb-winthrop",
+   "away": "Gardner Webb",
+   "home": "Winthrop",
+   "away_conf": "BSth",
+   "home_conf": "BSth",
+   "short": {},
+   "neutral": false,
+   "site": "at Winthrop",
+   "tip": "2 PM ET",
+   "tip_sort": 840,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 3.59,
+     "total": 159.2,
+     "note": "Published projection: Gardner Webb 77.8, Winthrop 81.4."
+    },
+    "dratings": {
+     "margin": 5.7,
+     "total": 159.3,
+     "note": "Published projection: Gardner Webb 76.8, Winthrop 82.5."
+    },
+    "massey": {
+     "margin": 9.5,
+     "total": 160.5,
+     "note": "Published median margin: Winthrop by 9.5, total 160.5."
+    },
+    "espn": {
+     "margin": 9.29,
+     "derived": true,
+     "note": "BPI matchup predictor: Winthrop 79.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 5.87,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 73.7 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 156.5,
+    "book": "DraftKings",
+    "ml_home": -245,
+    "ml_away": 200,
+    "sp_home": -115,
+    "sp_away": -105
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.162,
+      "hasla": 0.162,
+      "espn": 0.203,
+      "dratings": 0.212,
+      "massey": 0.147,
+      "cbbd": 0.114
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.168,
+      "espn": 0.174,
+      "dratings": 0.204,
+      "massey": 0.162,
+      "cbbd": 0.127
+     }
+    },
+    "used": {
+     "hasla": 0.197,
+     "espn": 0.225,
+     "dratings": 0.249,
+     "massey": 0.184,
+     "cbbd": 0.144
+    },
+    "used_total": {
+     "hasla": 0.285,
+     "dratings": 0.373,
+     "massey": 0.342
+    }
+   },
+   "blend": {
+    "margin": 6.82,
+    "src_sd": 2.27,
+    "model_sd": 12.05,
+    "sd": 12.26,
+    "p_home": 0.7109,
+    "p_sd": 0.0639,
+    "total": 159.7,
+    "total_sd": 16.8,
+    "baseline_total": 158.8,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Winthrop",
+    "dog": "Gardner Webb",
+    "p": 0.7109,
+    "margin": 6.82,
+    "lock": false
+   },
+   "momentum": {
+    "Gardner Webb": {
+     "n": 5,
+     "avg": 3.4,
+     "last": [
+      -2.8,
+      2.1,
+      -7.3,
+      6.9,
+      18.4
+     ],
+     "flag": null,
+     "index": 0.18,
+     "sd": 0.31,
+     "tag": "Steady"
+    },
+    "Winthrop": {
+     "n": 5,
+     "avg": -2.7,
+     "last": [
+      -0.9,
+      -6.4,
+      -24.4,
+      11.9,
+      6.3
+     ],
+     "flag": null,
+     "index": 0.07,
+     "sd": 0.3,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-niagara-sacred-heart",
+   "away": "Niagara",
+   "home": "Sacred Heart",
+   "away_conf": "MC",
+   "home_conf": "MC",
+   "short": {},
+   "neutral": false,
+   "site": "at Sacred Heart",
+   "tip": "2 PM ET",
+   "tip_sort": 840,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 4.64,
+     "total": 161.5,
+     "note": "Published projection: Niagara 78.4, Sacred Heart 83.1."
+    },
+    "dratings": {
+     "margin": 4.9,
+     "total": 151.3,
+     "note": "Published projection: Niagara 73.2, Sacred Heart 78.1."
+    },
+    "massey": {
+     "margin": 5.5,
+     "total": 154.5,
+     "note": "Published median margin: Sacred Heart by 5.5, total 154.5."
+    },
+    "espn": {
+     "margin": 6.96,
+     "derived": true,
+     "note": "BPI matchup predictor: Sacred Heart 73.5% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 3.48,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 68.7 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -5.5,
+    "total": 154.5,
+    "book": "DraftKings",
+    "ml_home": -239,
+    "ml_away": 195,
+    "sp_home": -114,
+    "sp_away": -106
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.177,
+      "espn": 0.18,
+      "dratings": 0.181,
+      "massey": 0.157,
+      "cbbd": 0.14
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.173,
+      "espn": 0.173,
+      "dratings": 0.19,
+      "massey": 0.166,
+      "cbbd": 0.133
+     }
+    },
+    "used": {
+     "hasla": 0.209,
+     "espn": 0.212,
+     "dratings": 0.222,
+     "massey": 0.193,
+     "cbbd": 0.164
+    },
+    "used_total": {
+     "hasla": 0.312,
+     "dratings": 0.359,
+     "massey": 0.329
+    }
+   },
+   "blend": {
+    "margin": 5.17,
+    "src_sd": 1.14,
+    "model_sd": 12.05,
+    "sd": 12.1,
+    "p_home": 0.6652,
+    "p_sd": 0.0342,
+    "total": 155.5,
+    "total_sd": 16.8,
+    "baseline_total": 156.5,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Sacred Heart",
+    "dog": "Niagara",
+    "p": 0.6652,
+    "margin": 5.17,
+    "lock": false
+   },
+   "momentum": {
+    "Niagara": {
+     "n": 5,
+     "avg": 1.2,
+     "last": [
+      -5.4,
+      4.2,
+      -1.4,
+      -10.6,
+      19.1
+     ],
+     "flag": null,
+     "index": 0.15,
+     "sd": 0.29,
+     "tag": "Steady"
+    },
+    "Sacred Heart": {
+     "n": 5,
+     "avg": -4.8,
+     "last": [
+      -14.7,
+      2.2,
+      2.5,
+      -19.9,
+      5.8
+     ],
+     "flag": null,
+     "index": -0.07,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-charleston-southern-longwood",
+   "away": "Charleston Southern",
+   "home": "Longwood",
+   "away_conf": "BSth",
+   "home_conf": "BSth",
+   "short": {},
+   "neutral": false,
+   "site": "at Longwood",
+   "tip": "5 PM ET",
+   "tip_sort": 1020,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 4.4,
+     "total": 163.8,
+     "note": "Published projection: Charleston Southern 79.7, Longwood 84.1."
+    },
+    "dratings": {
+     "margin": 4.0,
+     "total": 160.8,
+     "note": "Published projection: Charleston Southern 78.4, Longwood 82.4."
+    },
+    "massey": {
+     "margin": 5.5,
+     "total": 159.5,
+     "note": "Published median margin: Longwood by 5.5, total 159.5."
+    },
+    "espn": {
+     "margin": 6.76,
+     "derived": true,
+     "note": "BPI matchup predictor: Longwood 72.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 3.59,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 74.2 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -4.5,
+    "total": 162.5,
+    "book": "DraftKings",
+    "ml_home": -198,
+    "ml_away": 162,
+    "sp_home": -114,
+    "sp_away": -106
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.16,
+      "hasla": 0.177,
+      "espn": 0.19,
+      "dratings": 0.225,
+      "massey": 0.14,
+      "cbbd": 0.108
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.158,
+      "hasla": 0.172,
+      "espn": 0.199,
+      "dratings": 0.172,
+      "massey": 0.199,
+      "cbbd": 0.1
+     }
+    },
+    "used": {
+     "hasla": 0.208,
+     "espn": 0.232,
+     "dratings": 0.236,
+     "massey": 0.201,
+     "cbbd": 0.124
+    },
+    "used_total": {
+     "hasla": 0.31,
+     "dratings": 0.267,
+     "massey": 0.423
+    }
+   },
+   "blend": {
+    "margin": 4.97,
+    "src_sd": 1.15,
+    "model_sd": 12.05,
+    "sd": 12.1,
+    "p_home": 0.6594,
+    "p_sd": 0.0346,
+    "total": 161.2,
+    "total_sd": 16.8,
+    "baseline_total": 154.6,
+    "lean": "over",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Longwood",
+    "dog": "Charleston Southern",
+    "p": 0.6594,
+    "margin": 4.97,
+    "lock": false
+   },
+   "momentum": {
+    "Charleston Southern": {
+     "n": 5,
+     "avg": 0.4,
+     "last": [
+      -1.2,
+      3.9,
+      -8.2,
+      -3.1,
+      10.8
+     ],
+     "flag": null,
+     "index": -0.03,
+     "sd": 0.31,
+     "tag": "Steady"
+    },
+    "Longwood": {
+     "n": 5,
+     "avg": 0.6,
+     "last": [
+      13.4,
+      -15.8,
+      1.1,
+      6.8,
+      -2.3
+     ],
+     "flag": null,
+     "index": 0.03,
+     "sd": 0.29,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-merrimack-manhattan",
+   "away": "Merrimack",
+   "home": "Manhattan",
+   "away_conf": "MC",
+   "home_conf": "MC",
+   "short": {},
+   "neutral": false,
+   "site": "at Manhattan",
+   "tip": "2 PM ET",
+   "tip_sort": 840,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": -3.45,
+     "total": 133.9,
+     "note": "Published projection: Merrimack 68.7, Manhattan 65.2."
+    },
+    "dratings": {
+     "margin": -4.6,
+     "total": 133.6,
+     "note": "Published projection: Merrimack 69.1, Manhattan 64.5."
+    },
+    "massey": {
+     "margin": -4.5,
+     "total": 139.5,
+     "note": "Published median margin: Merrimack by 4.5, total 139.5."
+    },
+    "espn": {
+     "margin": -2.87,
+     "derived": true,
+     "note": "BPI matchup predictor: Manhattan 39.8% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": null,
+     "note": "CBBD ratings wait until both teams have 5 games."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 4.5,
+    "total": 133.5,
+    "book": "DraftKings",
+    "ml_home": 147,
+    "ml_away": -179,
+    "sp_home": -117,
+    "sp_away": -103
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.179,
+      "espn": 0.156,
+      "dratings": 0.189,
+      "massey": 0.164,
+      "cbbd": 0.146
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.187,
+      "espn": 0.148,
+      "dratings": 0.176,
+      "massey": 0.153,
+      "cbbd": 0.171
+     }
+    },
+    "used": {
+     "hasla": 0.271,
+     "espn": 0.225,
+     "dratings": 0.27,
+     "massey": 0.234
+    },
+    "used_total": {
+     "hasla": 0.292,
+     "dratings": 0.374,
+     "massey": 0.334
+    }
+   },
+   "blend": {
+    "margin": -3.88,
+    "src_sd": 0.73,
+    "model_sd": 12.05,
+    "sd": 12.07,
+    "p_home": 0.3741,
+    "p_sd": 0.0229,
+    "total": 135.7,
+    "total_sd": 16.8,
+    "baseline_total": 138.9,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "Merrimack",
+    "dog": "Manhattan",
+    "p": 0.6259,
+    "margin": 3.88,
+    "lock": false
+   },
+   "momentum": {
+    "Merrimack": {
+     "n": 5,
+     "avg": -1.9,
+     "last": [
+      14.6,
+      0.9,
+      -15.8,
+      -7.7,
+      -1.4
+     ],
+     "flag": null,
+     "index": 0.08,
+     "sd": 0.34,
+     "tag": "Steady"
+    },
+    "Manhattan": {
+     "n": 5,
+     "avg": 3.8,
+     "last": [
+      -11.2,
+      -2.5,
+      4.4,
+      14.1,
+      14.0
+     ],
+     "flag": null,
+     "index": 0.29,
+     "sd": 0.31,
+     "tag": "Warming"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-saint-peter-s-quinnipiac",
+   "away": "Saint Peter's",
+   "home": "Quinnipiac",
+   "away_conf": "MC",
+   "home_conf": "MC",
+   "short": {},
+   "neutral": false,
+   "site": "at Quinnipiac",
+   "tip": "2 PM ET",
+   "tip_sort": 840,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 2.14,
+     "total": 124.4,
+     "note": "Published projection: Saint Peter's 61.1, Quinnipiac 63.3."
+    },
+    "dratings": {
+     "margin": 4.1,
+     "total": 131.1,
+     "note": "Published projection: Saint Peter's 63.5, Quinnipiac 67.6."
+    },
+    "massey": {
+     "margin": 4.5,
+     "total": 137.5,
+     "note": "Published median margin: Quinnipiac by 4.5, total 137.5."
+    },
+    "espn": {
+     "margin": 5.16,
+     "derived": true,
+     "note": "BPI matchup predictor: Quinnipiac 67.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 2.88,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 59.8 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -3.5,
+    "total": 131.5,
+    "book": "DraftKings",
+    "ml_home": -185,
+    "ml_away": 152,
+    "sp_home": -115,
+    "sp_away": -105
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.179,
+      "espn": 0.156,
+      "dratings": 0.189,
+      "massey": 0.164,
+      "cbbd": 0.146
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.165,
+      "hasla": 0.192,
+      "espn": 0.145,
+      "dratings": 0.188,
+      "massey": 0.163,
+      "cbbd": 0.146
+     }
+    },
+    "used": {
+     "hasla": 0.223,
+     "espn": 0.181,
+     "dratings": 0.226,
+     "massey": 0.196,
+     "cbbd": 0.175
+    },
+    "used_total": {
+     "hasla": 0.313,
+     "dratings": 0.359,
+     "massey": 0.329
+    }
+   },
+   "blend": {
+    "margin": 3.72,
+    "src_sd": 1.1,
+    "model_sd": 12.05,
+    "sd": 12.1,
+    "p_home": 0.6207,
+    "p_sd": 0.0347,
+    "total": 131.1,
+    "total_sd": 16.8,
+    "baseline_total": 137.0,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Quinnipiac",
+    "dog": "Saint Peter's",
+    "p": 0.6207,
+    "margin": 3.72,
+    "lock": false
+   },
+   "momentum": {
+    "Saint Peter's": {
+     "n": 5,
+     "avg": 1.3,
+     "last": [
+      -11.7,
+      11.2,
+      14.7,
+      6.4,
+      -14.1
+     ],
+     "flag": null,
+     "index": 0.11,
+     "sd": 0.28,
+     "tag": "Steady"
+    },
+    "Quinnipiac": {
+     "n": 5,
+     "avg": -11.5,
+     "last": [
+      -18.9,
+      4.9,
+      -37.3,
+      -11.5,
+      5.6
+     ],
+     "flag": null,
+     "index": -0.26,
+     "sd": 0.34,
+     "tag": "Cooling"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-presbyterian-radford",
+   "away": "Presbyterian",
+   "home": "Radford",
+   "away_conf": "BSth",
+   "home_conf": "BSth",
+   "short": {},
+   "neutral": false,
+   "site": "at Radford",
+   "tip": "4 PM ET",
+   "tip_sort": 960,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 0.54,
+     "total": 141.4,
+     "note": "Published projection: Presbyterian 70.4, Radford 71.0."
+    },
+    "dratings": {
+     "margin": 3.0,
+     "total": 142.6,
+     "note": "Published projection: Presbyterian 69.8, Radford 72.8."
+    },
+    "massey": {
+     "margin": 4.5,
+     "total": 148.5,
+     "note": "Published median margin: Radford by 4.5, total 148.5."
+    },
+    "espn": {
+     "margin": 4.88,
+     "derived": true,
+     "note": "BPI matchup predictor: Radford 67.0% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 2.13,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 67.2 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -1.5,
+    "total": 139.5,
+    "book": "DraftKings",
+    "ml_home": -120,
+    "ml_away": -101,
+    "sp_home": -106,
+    "sp_away": -114
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.162,
+      "hasla": 0.168,
+      "espn": 0.187,
+      "dratings": 0.216,
+      "massey": 0.15,
+      "cbbd": 0.116
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.169,
+      "espn": 0.175,
+      "dratings": 0.221,
+      "massey": 0.153,
+      "cbbd": 0.119
+     }
+    },
+    "used": {
+     "hasla": 0.201,
+     "espn": 0.216,
+     "dratings": 0.261,
+     "massey": 0.181,
+     "cbbd": 0.14
+    },
+    "used_total": {
+     "hasla": 0.278,
+     "dratings": 0.349,
+     "massey": 0.373
+    }
+   },
+   "blend": {
+    "margin": 3.06,
+    "src_sd": 1.59,
+    "model_sd": 12.05,
+    "sd": 12.15,
+    "p_home": 0.5994,
+    "p_sd": 0.0509,
+    "total": 144.5,
+    "total_sd": 16.8,
+    "baseline_total": 146.2,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Radford",
+    "dog": "Presbyterian",
+    "p": 0.5994,
+    "margin": 3.06,
+    "lock": false
+   },
+   "momentum": {
+    "Presbyterian": {
+     "n": 5,
+     "avg": 3.7,
+     "last": [
+      -9.9,
+      1.1,
+      18.5,
+      7.9,
+      0.8
+     ],
+     "flag": null,
+     "index": 0.19,
+     "sd": 0.3,
+     "tag": "Steady"
+    },
+    "Radford": {
+     "n": 5,
+     "avg": -8.6,
+     "last": [
+      -4.6,
+      -21.1,
+      -18.9,
+      3.0,
+      -1.4
+     ],
+     "flag": null,
+     "index": -0.12,
+     "sd": 0.3,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-illinois-chicago-belmont",
+   "away": "Illinois Chicago",
+   "home": "Belmont",
+   "away_conf": "MVC",
+   "home_conf": "MVC",
+   "short": {},
+   "neutral": false,
+   "site": "at Belmont",
+   "tip": "5 PM ET",
+   "tip_sort": 1020,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 1.8,
+     "total": 133.1,
+     "note": "Published projection: Illinois Chicago 65.6, Belmont 67.4."
+    },
+    "dratings": {
+     "margin": -1.6,
+     "total": 138.6,
+     "note": "Published projection: Illinois Chicago 70.1, Belmont 68.5."
+    },
+    "massey": {
+     "margin": 5.5,
+     "total": 143.5,
+     "note": "Published median margin: Belmont by 5.5, total 143.5."
+    },
+    "espn": {
+     "margin": 0.17,
+     "derived": true,
+     "note": "BPI matchup predictor: Belmont 50.6% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 1.91,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 63.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": 1.5,
+    "total": 136.5,
+    "book": "DraftKings",
+    "ml_home": -101,
+    "ml_away": -120,
+    "sp_home": -112,
+    "sp_away": -108
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.155,
+      "espn": 0.182,
+      "dratings": 0.177,
+      "massey": 0.165,
+      "cbbd": 0.154
+     }
+    },
+    "home": {
+     "basis": "conference",
+     "w": {
+      "torvik": 0.166,
+      "hasla": 0.155,
+      "espn": 0.182,
+      "dratings": 0.177,
+      "massey": 0.165,
+      "cbbd": 0.154
+     }
+    },
+    "used": {
+     "hasla": 0.186,
+     "espn": 0.218,
+     "dratings": 0.213,
+     "massey": 0.198,
+     "cbbd": 0.185
+    },
+    "used_total": {
+     "hasla": 0.264,
+     "dratings": 0.34,
+     "massey": 0.396
+    }
+   },
+   "blend": {
+    "margin": 1.48,
+    "src_sd": 2.35,
+    "model_sd": 12.05,
+    "sd": 12.28,
+    "p_home": 0.5478,
+    "p_sd": 0.0757,
+    "total": 139.1,
+    "total_sd": 16.8,
+    "baseline_total": 141.2,
+    "lean": "near",
+    "n_sources": 5
+   },
+   "pick": {
+    "team": "Belmont",
+    "dog": "Illinois Chicago",
+    "p": 0.5478,
+    "margin": 1.48,
+    "lock": false
+   },
+   "momentum": {
+    "Illinois Chicago": {
+     "n": 5,
+     "avg": -2.8,
+     "last": [
+      5.6,
+      4.2,
+      7.0,
+      -4.7,
+      -26.1
+     ],
+     "flag": null,
+     "index": 0.01,
+     "sd": 0.33,
+     "tag": "Steady"
+    },
+    "Belmont": {
+     "n": 5,
+     "avg": -0.2,
+     "last": [
+      9.8,
+      4.4,
+      3.5,
+      -0.5,
+      -18.0
+     ],
+     "flag": null,
+     "index": -0.06,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "some source disagreement (win chance ±8%)",
+   "result": null
+  },
+  {
+   "id": "2027-01-01-unc-asheville-usc-upstate",
+   "away": "UNC Asheville",
+   "home": "USC Upstate",
+   "away_conf": "BSth",
+   "home_conf": "BSth",
+   "short": {},
+   "neutral": false,
+   "site": "at USC Upstate",
+   "tip": "2 PM ET",
+   "tip_sort": 840,
+   "tv": "ESPN+",
+   "sources": {
+    "hasla": {
+     "margin": 1.65,
+     "total": 140.7,
+     "note": "Published projection: UNC Asheville 69.5, USC Upstate 71.2."
+    },
+    "dratings": {
+     "margin": -0.6,
+     "total": 146.2,
+     "note": "Published projection: UNC Asheville 73.4, USC Upstate 72.8."
+    },
+    "espn": {
+     "margin": -1.42,
+     "derived": true,
+     "note": "BPI matchup predictor: USC Upstate 44.9% to win, converted to points at ±11.09."
+    },
+    "cbbd": {
+     "margin": 0.62,
+     "derived": true,
+     "note": "From CBBD ratings: net rating gap at 69.9 possessions, +3.0 home court (fallback)."
+    },
+    "torvik": {
+     "margin": null,
+     "note": "No number today."
+    },
+    "massey": {
+     "margin": null,
+     "note": "No number today."
+    }
+   },
+   "market": {
+    "spread_home": -1.5,
+    "total": 143.5,
+    "book": "DraftKings",
+    "ml_home": -118,
+    "ml_away": -102,
+    "sp_home": -104,
+    "sp_away": -117
+   },
+   "injuries": [],
+   "weights": {
+    "away": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.164,
+      "hasla": 0.145,
+      "espn": 0.144,
+      "dratings": 0.215,
+      "massey": 0.188,
+      "cbbd": 0.145
+     }
+    },
+    "home": {
+     "basis": "team",
+     "w": {
+      "torvik": 0.163,
+      "hasla": 0.173,
+      "espn": 0.161,
+      "dratings": 0.226,
+      "massey": 0.157,
+      "cbbd": 0.121
+     }
+    },
+    "used": {
+     "hasla": 0.239,
+     "espn": 0.23,
+     "dratings": 0.331,
+     "cbbd": 0.201
+    },
+    "used_total": {
+     "hasla": 0.435,
+     "dratings": 0.565
+    }
+   },
+   "blend": {
+    "margin": -0.01,
+    "src_sd": 1.17,
+    "model_sd": 12.05,
+    "sd": 12.11,
+    "p_home": 0.4998,
+    "p_sd": 0.0386,
+    "total": 143.8,
+    "total_sd": 16.8,
+    "baseline_total": 147.2,
+    "lean": "near",
+    "n_sources": 4
+   },
+   "pick": {
+    "team": "UNC Asheville",
+    "dog": "USC Upstate",
+    "p": 0.5002,
+    "margin": 0.01,
+    "lock": false
+   },
+   "momentum": {
+    "UNC Asheville": {
+     "n": 5,
+     "avg": -2.3,
+     "last": [
+      6.9,
+      23.1,
+      4.3,
+      -8.7,
+      -37.0
+     ],
+     "flag": null,
+     "index": -0.15,
+     "sd": 0.32,
+     "tag": "Steady"
+    },
+    "USC Upstate": {
+     "n": 5,
+     "avg": 5.4,
+     "last": [
+      10.5,
+      11.6,
+      6.7,
+      15.3,
+      -17.2
+     ],
+     "flag": null,
+     "index": 0.22,
+     "sd": 0.32,
+     "tag": "Steady"
+    }
+   },
+   "tier": "Mid",
+   "tier_reason": "thin margin",
+   "result": null
+  }
+ ],
+ "waiting": [],
+ "hammer": {
+  "id": "2027-01-01-canisius-marist",
+  "team": "Canisius",
+  "side": "away",
+  "spread": 13.5,
+  "spread_home": -13.5,
+  "edge": 2.31,
+  "cover_p": 0.5758,
+  "agree": 5,
+  "n": 5
+ },
+ "graded": false,
+ "longshots": {
+  "v": 1,
+  "trust": {
+   "n": 2036,
+   "w": 0.0,
+   "w_raw": -0.1528,
+   "se": 0.0894,
+   "sigma": 11.73,
+   "mae_ours": 9.66,
+   "mae_dk": 9.34
+  },
+  "legs": 48,
+  "games": 12,
+  "targets": {
+   "500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2027-01-01-saint-peter-s-quinnipiac",
+       "tip": "2 PM ET",
+       "tip_sort": 840,
+       "neutral": false,
+       "big": false,
+       "team": "Quinnipiac",
+       "opp": "Saint Peter's",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -185,
+       "priced": true,
+       "p": 0.629,
+       "q": 0.629,
+       "blend_p": 0.6207,
+       "agree": 5,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-unc-asheville-usc-upstate",
+       "tip": "2 PM ET",
+       "tip_sort": 840,
+       "neutral": false,
+       "big": false,
+       "team": "UNC Asheville",
+       "opp": "USC Upstate",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": -102,
+       "priced": true,
+       "p": 0.4814,
+       "q": 0.4814,
+       "blend_p": 0.5002,
+       "agree": 2,
+       "n": 4
+      },
+      {
+       "id": "2027-01-01-presbyterian-radford",
+       "tip": "4 PM ET",
+       "tip_sort": 960,
+       "neutral": false,
+       "big": false,
+       "team": "Presbyterian",
+       "opp": "Radford",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": -101,
+       "priced": true,
+       "p": 0.478,
+       "q": 0.478,
+       "blend_p": 0.4006,
+       "agree": 0,
+       "n": 5
+      }
+     ],
+     "odds": 507,
+     "dec": 6.072,
+     "p": 0.14474,
+     "ev": -0.1212,
+     "fair": 591,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-saint-peter-s-quinnipiac",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Quinnipiac",
+        "opp": "Saint Peter's",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -185,
+        "priced": true,
+        "p": 0.629,
+        "q": 0.629,
+        "blend_p": 0.6207,
+        "agree": 5,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-unc-asheville-usc-upstate",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "UNC Asheville",
+        "opp": "USC Upstate",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -102,
+        "priced": true,
+        "p": 0.4814,
+        "q": 0.4814,
+        "blend_p": 0.5002,
+        "agree": 2,
+        "n": 4
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Belmont",
+        "opp": "Illinois Chicago",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -101,
+        "priced": true,
+        "p": 0.478,
+        "q": 0.478,
+        "blend_p": 0.5478,
+        "agree": 4,
+        "n": 5
+       }
+      ],
+      "odds": 507,
+      "dec": 6.072,
+      "p": 0.14474,
+      "ev": -0.1212,
+      "fair": 591,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-gardner-webb-winthrop",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Winthrop",
+        "opp": "Gardner Webb",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -245,
+        "priced": true,
+        "p": 0.6925,
+        "q": 0.6925,
+        "blend_p": 0.7109,
+        "agree": 5,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-iona-siena",
+        "tip": "3 PM ET",
+        "tip_sort": 900,
+        "neutral": false,
+        "big": false,
+        "team": "Iona",
+        "opp": "Siena",
+        "site": "away",
+        "kind": "spread",
+        "line": 7.5,
+        "odds": -109,
+        "priced": true,
+        "p": 0.4977,
+        "q": 0.4977,
+        "blend_p": 0.4919,
+        "agree": 2,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-presbyterian-radford",
+        "tip": "4 PM ET",
+        "tip_sort": 960,
+        "neutral": false,
+        "big": false,
+        "team": "Radford",
+        "opp": "Presbyterian",
+        "site": "home",
+        "kind": "ml",
+        "line": null,
+        "odds": -120,
+        "priced": true,
+        "p": 0.522,
+        "q": 0.522,
+        "blend_p": 0.5994,
+        "agree": 5,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-fairfield-rider",
+        "tip": "7 PM ET",
+        "tip_sort": 1140,
+        "neutral": false,
+        "big": false,
+        "team": "Fairfield",
+        "opp": "Rider",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -450,
+        "priced": true,
+        "p": 0.8045,
+        "q": 0.8045,
+        "blend_p": 0.7294,
+        "agree": 5,
+        "n": 5
+       }
+      ],
+      "odds": 505,
+      "dec": 6.05,
+      "p": 0.14474,
+      "ev": -0.1243,
+      "fair": 591,
+      "priced": true
+     }
+    ]
+   },
+   "1000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2027-01-01-gardner-webb-winthrop",
+       "tip": "2 PM ET",
+       "tip_sort": 840,
+       "neutral": false,
+       "big": false,
+       "team": "Gardner Webb",
+       "opp": "Winthrop",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": 200,
+       "priced": true,
+       "p": 0.3075,
+       "q": 0.3075,
+       "blend_p": 0.2891,
+       "agree": 0,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-iona-siena",
+       "tip": "3 PM ET",
+       "tip_sort": 900,
+       "neutral": false,
+       "big": false,
+       "team": "Iona",
+       "opp": "Siena",
+       "site": "away",
+       "kind": "spread",
+       "line": 7.5,
+       "odds": -109,
+       "priced": true,
+       "p": 0.4977,
+       "q": 0.4977,
+       "blend_p": 0.4919,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-illinois-chicago-belmont",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Illinois Chicago",
+       "opp": "Belmont",
+       "site": "away",
+       "kind": "spread",
+       "line": -1.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4954,
+       "q": 0.4954,
+       "blend_p": 0.4041,
+       "agree": 1,
+       "n": 5
+      }
+     ],
+     "odds": 1008,
+     "dec": 11.078,
+     "p": 0.07582,
+     "ev": -0.1601,
+     "fair": 1219,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-merrimack-manhattan",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Merrimack",
+        "opp": "Manhattan",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -179,
+        "priced": true,
+        "p": 0.6211,
+        "q": 0.6211,
+        "blend_p": 0.6259,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2027-01-01-gardner-webb-winthrop",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Winthrop",
+        "opp": "Gardner Webb",
+        "site": "home",
+        "kind": "spread",
+        "line": -5.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.5429,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-unc-asheville-usc-upstate",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "UNC Asheville",
+        "opp": "USC Upstate",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -102,
+        "priced": true,
+        "p": 0.4814,
+        "q": 0.4814,
+        "blend_p": 0.5002,
+        "agree": 2,
+        "n": 4
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Illinois Chicago",
+        "opp": "Belmont",
+        "site": "away",
+        "kind": "spread",
+        "line": -1.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.4041,
+        "agree": 1,
+        "n": 5
+       }
+      ],
+      "odds": 1011,
+      "dec": 11.114,
+      "p": 0.07578,
+      "ev": -0.1578,
+      "fair": 1220,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-merrimack-manhattan",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Merrimack",
+        "opp": "Manhattan",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -179,
+        "priced": true,
+        "p": 0.6211,
+        "q": 0.6211,
+        "blend_p": 0.6259,
+        "agree": 4,
+        "n": 4
+       },
+       {
+        "id": "2027-01-01-saint-peter-s-quinnipiac",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Quinnipiac",
+        "opp": "Saint Peter's",
+        "site": "home",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.5073,
+        "agree": 3,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-unc-asheville-usc-upstate",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "UNC Asheville",
+        "opp": "USC Upstate",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -102,
+        "priced": true,
+        "p": 0.4814,
+        "q": 0.4814,
+        "blend_p": 0.5002,
+        "agree": 2,
+        "n": 4
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Illinois Chicago",
+        "opp": "Belmont",
+        "site": "away",
+        "kind": "spread",
+        "line": -1.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.4041,
+        "agree": 1,
+        "n": 5
+       }
+      ],
+      "odds": 1011,
+      "dec": 11.114,
+      "p": 0.07578,
+      "ev": -0.1578,
+      "fair": 1220,
+      "priced": true
+     }
+    ]
+   },
+   "1500": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2027-01-01-gardner-webb-winthrop",
+       "tip": "2 PM ET",
+       "tip_sort": 840,
+       "neutral": false,
+       "big": false,
+       "team": "Winthrop",
+       "opp": "Gardner Webb",
+       "site": "home",
+       "kind": "spread",
+       "line": -5.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.5429,
+       "agree": 4,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-iona-siena",
+       "tip": "3 PM ET",
+       "tip_sort": 900,
+       "neutral": false,
+       "big": false,
+       "team": "Iona",
+       "opp": "Siena",
+       "site": "away",
+       "kind": "spread",
+       "line": 7.5,
+       "odds": -109,
+       "priced": true,
+       "p": 0.4977,
+       "q": 0.4977,
+       "blend_p": 0.4919,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-drake-murray-st",
+       "tip": "4 PM ET",
+       "tip_sort": 960,
+       "neutral": false,
+       "big": false,
+       "team": "Murray St.",
+       "opp": "Drake",
+       "site": "home",
+       "kind": "spread",
+       "line": -15.5,
+       "odds": -110,
+       "priced": true,
+       "p": 0.5,
+       "q": 0.5,
+       "blend_p": 0.4573,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-illinois-chicago-belmont",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Illinois Chicago",
+       "opp": "Belmont",
+       "site": "away",
+       "kind": "spread",
+       "line": -1.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4954,
+       "q": 0.4954,
+       "blend_p": 0.4041,
+       "agree": 1,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-fairfield-rider",
+       "tip": "7 PM ET",
+       "tip_sort": 1140,
+       "neutral": false,
+       "big": false,
+       "team": "Fairfield",
+       "opp": "Rider",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": -450,
+       "priced": true,
+       "p": 0.8045,
+       "q": 0.8045,
+       "blend_p": 0.7294,
+       "agree": 5,
+       "n": 5
+      }
+     ],
+     "odds": 1511,
+     "dec": 16.109,
+     "p": 0.05074,
+     "ev": -0.1826,
+     "fair": 1871,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-gardner-webb-winthrop",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Winthrop",
+        "opp": "Gardner Webb",
+        "site": "home",
+        "kind": "spread",
+        "line": -5.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.5429,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-iona-siena",
+        "tip": "3 PM ET",
+        "tip_sort": 900,
+        "neutral": false,
+        "big": false,
+        "team": "Iona",
+        "opp": "Siena",
+        "site": "away",
+        "kind": "spread",
+        "line": 7.5,
+        "odds": -109,
+        "priced": true,
+        "p": 0.4977,
+        "q": 0.4977,
+        "blend_p": 0.4919,
+        "agree": 2,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-drake-murray-st",
+        "tip": "4 PM ET",
+        "tip_sort": 960,
+        "neutral": false,
+        "big": false,
+        "team": "Drake",
+        "opp": "Murray St.",
+        "site": "away",
+        "kind": "spread",
+        "line": 15.5,
+        "odds": -110,
+        "priced": true,
+        "p": 0.5,
+        "q": 0.5,
+        "blend_p": 0.5427,
+        "agree": 3,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Illinois Chicago",
+        "opp": "Belmont",
+        "site": "away",
+        "kind": "spread",
+        "line": -1.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.4041,
+        "agree": 1,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-fairfield-rider",
+        "tip": "7 PM ET",
+        "tip_sort": 1140,
+        "neutral": false,
+        "big": false,
+        "team": "Fairfield",
+        "opp": "Rider",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -450,
+        "priced": true,
+        "p": 0.8045,
+        "q": 0.8045,
+        "blend_p": 0.7294,
+        "agree": 5,
+        "n": 5
+       }
+      ],
+      "odds": 1511,
+      "dec": 16.109,
+      "p": 0.05074,
+      "ev": -0.1826,
+      "fair": 1871,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-saint-peter-s-quinnipiac",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Quinnipiac",
+        "opp": "Saint Peter's",
+        "site": "home",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.5073,
+        "agree": 3,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-iona-siena",
+        "tip": "3 PM ET",
+        "tip_sort": 900,
+        "neutral": false,
+        "big": false,
+        "team": "Iona",
+        "opp": "Siena",
+        "site": "away",
+        "kind": "spread",
+        "line": 7.5,
+        "odds": -109,
+        "priced": true,
+        "p": 0.4977,
+        "q": 0.4977,
+        "blend_p": 0.4919,
+        "agree": 2,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-drake-murray-st",
+        "tip": "4 PM ET",
+        "tip_sort": 960,
+        "neutral": false,
+        "big": false,
+        "team": "Murray St.",
+        "opp": "Drake",
+        "site": "home",
+        "kind": "spread",
+        "line": -15.5,
+        "odds": -110,
+        "priced": true,
+        "p": 0.5,
+        "q": 0.5,
+        "blend_p": 0.4573,
+        "agree": 2,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Illinois Chicago",
+        "opp": "Belmont",
+        "site": "away",
+        "kind": "spread",
+        "line": -1.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.4041,
+        "agree": 1,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-fairfield-rider",
+        "tip": "7 PM ET",
+        "tip_sort": 1140,
+        "neutral": false,
+        "big": false,
+        "team": "Fairfield",
+        "opp": "Rider",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -450,
+        "priced": true,
+        "p": 0.8045,
+        "q": 0.8045,
+        "blend_p": 0.7294,
+        "agree": 5,
+        "n": 5
+       }
+      ],
+      "odds": 1511,
+      "dec": 16.109,
+      "p": 0.05074,
+      "ev": -0.1826,
+      "fair": 1871,
+      "priced": true
+     }
+    ]
+   },
+   "2000": {
+    "pick": {
+     "legs": [
+      {
+       "id": "2027-01-01-saint-peter-s-quinnipiac",
+       "tip": "2 PM ET",
+       "tip_sort": 840,
+       "neutral": false,
+       "big": false,
+       "team": "Quinnipiac",
+       "opp": "Saint Peter's",
+       "site": "home",
+       "kind": "ml",
+       "line": null,
+       "odds": -185,
+       "priced": true,
+       "p": 0.629,
+       "q": 0.629,
+       "blend_p": 0.6207,
+       "agree": 5,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-gardner-webb-winthrop",
+       "tip": "2 PM ET",
+       "tip_sort": 840,
+       "neutral": false,
+       "big": false,
+       "team": "Winthrop",
+       "opp": "Gardner Webb",
+       "site": "home",
+       "kind": "spread",
+       "line": -5.5,
+       "odds": -115,
+       "priced": true,
+       "p": 0.5116,
+       "q": 0.5116,
+       "blend_p": 0.5429,
+       "agree": 4,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-iona-siena",
+       "tip": "3 PM ET",
+       "tip_sort": 900,
+       "neutral": false,
+       "big": false,
+       "team": "Iona",
+       "opp": "Siena",
+       "site": "away",
+       "kind": "spread",
+       "line": 7.5,
+       "odds": -109,
+       "priced": true,
+       "p": 0.4977,
+       "q": 0.4977,
+       "blend_p": 0.4919,
+       "agree": 2,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-presbyterian-radford",
+       "tip": "4 PM ET",
+       "tip_sort": 960,
+       "neutral": false,
+       "big": false,
+       "team": "Presbyterian",
+       "opp": "Radford",
+       "site": "away",
+       "kind": "ml",
+       "line": null,
+       "odds": -101,
+       "priced": true,
+       "p": 0.478,
+       "q": 0.478,
+       "blend_p": 0.4006,
+       "agree": 0,
+       "n": 5
+      },
+      {
+       "id": "2027-01-01-illinois-chicago-belmont",
+       "tip": "5 PM ET",
+       "tip_sort": 1020,
+       "neutral": false,
+       "big": false,
+       "team": "Illinois Chicago",
+       "opp": "Belmont",
+       "site": "away",
+       "kind": "spread",
+       "line": -1.5,
+       "odds": -108,
+       "priced": true,
+       "p": 0.4954,
+       "q": 0.4954,
+       "blend_p": 0.4041,
+       "agree": 1,
+       "n": 5
+      }
+     ],
+     "odds": 2017,
+     "dec": 21.166,
+     "p": 0.03793,
+     "ev": -0.1972,
+     "fair": 2537,
+     "priced": true
+    },
+    "alts": [
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-gardner-webb-winthrop",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Winthrop",
+        "opp": "Gardner Webb",
+        "site": "home",
+        "kind": "spread",
+        "line": -5.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.5429,
+        "agree": 4,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-niagara-sacred-heart",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Niagara",
+        "opp": "Sacred Heart",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 195,
+        "priced": true,
+        "p": 0.313,
+        "q": 0.313,
+        "blend_p": 0.3348,
+        "agree": 0,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-presbyterian-radford",
+        "tip": "4 PM ET",
+        "tip_sort": 960,
+        "neutral": false,
+        "big": false,
+        "team": "Presbyterian",
+        "opp": "Radford",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -101,
+        "priced": true,
+        "p": 0.478,
+        "q": 0.478,
+        "blend_p": 0.4006,
+        "agree": 0,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Illinois Chicago",
+        "opp": "Belmont",
+        "site": "away",
+        "kind": "spread",
+        "line": -1.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.4041,
+        "agree": 1,
+        "n": 5
+       }
+      ],
+      "odds": 2014,
+      "dec": 21.139,
+      "p": 0.03792,
+      "ev": -0.1984,
+      "fair": 2537,
+      "priced": true
+     },
+     {
+      "legs": [
+       {
+        "id": "2027-01-01-saint-peter-s-quinnipiac",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Quinnipiac",
+        "opp": "Saint Peter's",
+        "site": "home",
+        "kind": "spread",
+        "line": -3.5,
+        "odds": -115,
+        "priced": true,
+        "p": 0.5116,
+        "q": 0.5116,
+        "blend_p": 0.5073,
+        "agree": 3,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-niagara-sacred-heart",
+        "tip": "2 PM ET",
+        "tip_sort": 840,
+        "neutral": false,
+        "big": false,
+        "team": "Niagara",
+        "opp": "Sacred Heart",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": 195,
+        "priced": true,
+        "p": 0.313,
+        "q": 0.313,
+        "blend_p": 0.3348,
+        "agree": 0,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-presbyterian-radford",
+        "tip": "4 PM ET",
+        "tip_sort": 960,
+        "neutral": false,
+        "big": false,
+        "team": "Presbyterian",
+        "opp": "Radford",
+        "site": "away",
+        "kind": "ml",
+        "line": null,
+        "odds": -101,
+        "priced": true,
+        "p": 0.478,
+        "q": 0.478,
+        "blend_p": 0.4006,
+        "agree": 0,
+        "n": 5
+       },
+       {
+        "id": "2027-01-01-illinois-chicago-belmont",
+        "tip": "5 PM ET",
+        "tip_sort": 1020,
+        "neutral": false,
+        "big": false,
+        "team": "Illinois Chicago",
+        "opp": "Belmont",
+        "site": "away",
+        "kind": "spread",
+        "line": -1.5,
+        "odds": -108,
+        "priced": true,
+        "p": 0.4954,
+        "q": 0.4954,
+        "blend_p": 0.4041,
+        "agree": 1,
+        "n": 5
+       }
+      ],
+      "odds": 2014,
+      "dec": 21.139,
+      "p": 0.03792,
+      "ev": -0.1984,
+      "fair": 2537,
+      "priced": true
+     }
+    ]
+   }
+  },
+  "menu": [
+   {
+    "id": "2027-01-01-canisius-marist",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Marist",
+    "opp": "Canisius",
+    "site": "home",
+    "kind": "spread",
+    "line": -13.5,
+    "odds": -107,
+    "priced": true,
+    "p": 0.493,
+    "q": 0.493,
+    "blend_p": 0.4242,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-canisius-marist",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Marist",
+    "opp": "Canisius",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -960,
+    "priced": true,
+    "p": 0.8964,
+    "q": 0.8964,
+    "blend_p": 0.8226,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-canisius-marist",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Canisius",
+    "opp": "Marist",
+    "site": "away",
+    "kind": "spread",
+    "line": 13.5,
+    "odds": -113,
+    "priced": true,
+    "p": 0.507,
+    "q": 0.507,
+    "blend_p": 0.5758,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-canisius-marist",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Canisius",
+    "opp": "Marist",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 680,
+    "priced": true,
+    "p": 0.1036,
+    "q": 0.1036,
+    "blend_p": 0.1774,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-drake-murray-st",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Murray St.",
+    "opp": "Drake",
+    "site": "home",
+    "kind": "spread",
+    "line": -15.5,
+    "odds": -110,
+    "priced": true,
+    "p": 0.5,
+    "q": 0.5,
+    "blend_p": 0.4573,
+    "agree": 2,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-drake-murray-st",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Murray St.",
+    "opp": "Drake",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -1620,
+    "priced": true,
+    "p": 0.9346,
+    "q": 0.9346,
+    "blend_p": 0.8692,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-drake-murray-st",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Drake",
+    "opp": "Murray St.",
+    "site": "away",
+    "kind": "spread",
+    "line": 15.5,
+    "odds": -110,
+    "priced": true,
+    "p": 0.5,
+    "q": 0.5,
+    "blend_p": 0.5427,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-drake-murray-st",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Drake",
+    "opp": "Murray St.",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 1020,
+    "priced": true,
+    "p": 0.0654,
+    "q": 0.0654,
+    "blend_p": 0.1308,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-iona-siena",
+    "tip_sort": 900,
+    "big": false,
+    "team": "Siena",
+    "opp": "Iona",
+    "site": "home",
+    "kind": "spread",
+    "line": -7.5,
+    "odds": -111,
+    "priced": true,
+    "p": 0.5023,
+    "q": 0.5023,
+    "blend_p": 0.5081,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-iona-siena",
+    "tip_sort": 900,
+    "big": false,
+    "team": "Siena",
+    "opp": "Iona",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -353,
+    "priced": true,
+    "p": 0.764,
+    "q": 0.764,
+    "blend_p": 0.7364,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-iona-siena",
+    "tip_sort": 900,
+    "big": false,
+    "team": "Iona",
+    "opp": "Siena",
+    "site": "away",
+    "kind": "spread",
+    "line": 7.5,
+    "odds": -109,
+    "priced": true,
+    "p": 0.4977,
+    "q": 0.4977,
+    "blend_p": 0.4919,
+    "agree": 2,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-iona-siena",
+    "tip_sort": 900,
+    "big": false,
+    "team": "Iona",
+    "opp": "Siena",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 281,
+    "priced": true,
+    "p": 0.236,
+    "q": 0.236,
+    "blend_p": 0.2636,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-fairfield-rider",
+    "tip_sort": 1140,
+    "big": false,
+    "team": "Rider",
+    "opp": "Fairfield",
+    "site": "home",
+    "kind": "spread",
+    "line": 9.5,
+    "odds": -116,
+    "priced": true,
+    "p": 0.5139,
+    "q": 0.5139,
+    "blend_p": 0.5647,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-fairfield-rider",
+    "tip_sort": 1140,
+    "big": false,
+    "team": "Rider",
+    "opp": "Fairfield",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": 351,
+    "priced": true,
+    "p": 0.1955,
+    "q": 0.1955,
+    "blend_p": 0.2706,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-fairfield-rider",
+    "tip_sort": 1140,
+    "big": false,
+    "team": "Fairfield",
+    "opp": "Rider",
+    "site": "away",
+    "kind": "spread",
+    "line": -9.5,
+    "odds": -104,
+    "priced": true,
+    "p": 0.4861,
+    "q": 0.4861,
+    "blend_p": 0.4353,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-fairfield-rider",
+    "tip_sort": 1140,
+    "big": false,
+    "team": "Fairfield",
+    "opp": "Rider",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -450,
+    "priced": true,
+    "p": 0.8045,
+    "q": 0.8045,
+    "blend_p": 0.7294,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-gardner-webb-winthrop",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Winthrop",
+    "opp": "Gardner Webb",
+    "site": "home",
+    "kind": "spread",
+    "line": -5.5,
+    "odds": -115,
+    "priced": true,
+    "p": 0.5116,
+    "q": 0.5116,
+    "blend_p": 0.5429,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-gardner-webb-winthrop",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Winthrop",
+    "opp": "Gardner Webb",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -245,
+    "priced": true,
+    "p": 0.6925,
+    "q": 0.6925,
+    "blend_p": 0.7109,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-gardner-webb-winthrop",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Gardner Webb",
+    "opp": "Winthrop",
+    "site": "away",
+    "kind": "spread",
+    "line": 5.5,
+    "odds": -105,
+    "priced": true,
+    "p": 0.4884,
+    "q": 0.4884,
+    "blend_p": 0.4571,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-gardner-webb-winthrop",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Gardner Webb",
+    "opp": "Winthrop",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 200,
+    "priced": true,
+    "p": 0.3075,
+    "q": 0.3075,
+    "blend_p": 0.2891,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-niagara-sacred-heart",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Sacred Heart",
+    "opp": "Niagara",
+    "site": "home",
+    "kind": "spread",
+    "line": -5.5,
+    "odds": -114,
+    "priced": true,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.4891,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-niagara-sacred-heart",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Sacred Heart",
+    "opp": "Niagara",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -239,
+    "priced": true,
+    "p": 0.687,
+    "q": 0.687,
+    "blend_p": 0.6652,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-niagara-sacred-heart",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Niagara",
+    "opp": "Sacred Heart",
+    "site": "away",
+    "kind": "spread",
+    "line": 5.5,
+    "odds": -106,
+    "priced": true,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.5109,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-niagara-sacred-heart",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Niagara",
+    "opp": "Sacred Heart",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 195,
+    "priced": true,
+    "p": 0.313,
+    "q": 0.313,
+    "blend_p": 0.3348,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-charleston-southern-longwood",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Longwood",
+    "opp": "Charleston Southern",
+    "site": "home",
+    "kind": "spread",
+    "line": -4.5,
+    "odds": -114,
+    "priced": true,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.5155,
+    "agree": 2,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-charleston-southern-longwood",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Longwood",
+    "opp": "Charleston Southern",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -198,
+    "priced": true,
+    "p": 0.6446,
+    "q": 0.6446,
+    "blend_p": 0.6594,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-charleston-southern-longwood",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Charleston Southern",
+    "opp": "Longwood",
+    "site": "away",
+    "kind": "spread",
+    "line": 4.5,
+    "odds": -106,
+    "priced": true,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.4845,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-charleston-southern-longwood",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Charleston Southern",
+    "opp": "Longwood",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 162,
+    "priced": true,
+    "p": 0.3554,
+    "q": 0.3554,
+    "blend_p": 0.3406,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-merrimack-manhattan",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Manhattan",
+    "opp": "Merrimack",
+    "site": "home",
+    "kind": "spread",
+    "line": 4.5,
+    "odds": -117,
+    "priced": true,
+    "p": 0.5163,
+    "q": 0.5163,
+    "blend_p": 0.5205,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-merrimack-manhattan",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Manhattan",
+    "opp": "Merrimack",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": 147,
+    "priced": true,
+    "p": 0.3789,
+    "q": 0.3789,
+    "blend_p": 0.3741,
+    "agree": 0,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-merrimack-manhattan",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Merrimack",
+    "opp": "Manhattan",
+    "site": "away",
+    "kind": "spread",
+    "line": -4.5,
+    "odds": -103,
+    "priced": true,
+    "p": 0.4837,
+    "q": 0.4837,
+    "blend_p": 0.4795,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-merrimack-manhattan",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Merrimack",
+    "opp": "Manhattan",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -179,
+    "priced": true,
+    "p": 0.6211,
+    "q": 0.6211,
+    "blend_p": 0.6259,
+    "agree": 4,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-saint-peter-s-quinnipiac",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Quinnipiac",
+    "opp": "Saint Peter's",
+    "site": "home",
+    "kind": "spread",
+    "line": -3.5,
+    "odds": -115,
+    "priced": true,
+    "p": 0.5116,
+    "q": 0.5116,
+    "blend_p": 0.5073,
+    "agree": 3,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-saint-peter-s-quinnipiac",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Quinnipiac",
+    "opp": "Saint Peter's",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -185,
+    "priced": true,
+    "p": 0.629,
+    "q": 0.629,
+    "blend_p": 0.6207,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-saint-peter-s-quinnipiac",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Saint Peter's",
+    "opp": "Quinnipiac",
+    "site": "away",
+    "kind": "spread",
+    "line": 3.5,
+    "odds": -105,
+    "priced": true,
+    "p": 0.4884,
+    "q": 0.4884,
+    "blend_p": 0.4927,
+    "agree": 2,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-saint-peter-s-quinnipiac",
+    "tip_sort": 840,
+    "big": false,
+    "team": "Saint Peter's",
+    "opp": "Quinnipiac",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": 152,
+    "priced": true,
+    "p": 0.371,
+    "q": 0.371,
+    "blend_p": 0.3793,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-presbyterian-radford",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Radford",
+    "opp": "Presbyterian",
+    "site": "home",
+    "kind": "spread",
+    "line": -1.5,
+    "odds": -106,
+    "priced": true,
+    "p": 0.4907,
+    "q": 0.4907,
+    "blend_p": 0.5511,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-presbyterian-radford",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Radford",
+    "opp": "Presbyterian",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -120,
+    "priced": true,
+    "p": 0.522,
+    "q": 0.522,
+    "blend_p": 0.5994,
+    "agree": 5,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-presbyterian-radford",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Presbyterian",
+    "opp": "Radford",
+    "site": "away",
+    "kind": "spread",
+    "line": 1.5,
+    "odds": -114,
+    "priced": true,
+    "p": 0.5093,
+    "q": 0.5093,
+    "blend_p": 0.4489,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-presbyterian-radford",
+    "tip_sort": 960,
+    "big": false,
+    "team": "Presbyterian",
+    "opp": "Radford",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -101,
+    "priced": true,
+    "p": 0.478,
+    "q": 0.478,
+    "blend_p": 0.4006,
+    "agree": 0,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-illinois-chicago-belmont",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Belmont",
+    "opp": "Illinois Chicago",
+    "site": "home",
+    "kind": "spread",
+    "line": 1.5,
+    "odds": -112,
+    "priced": true,
+    "p": 0.5046,
+    "q": 0.5046,
+    "blend_p": 0.5959,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-illinois-chicago-belmont",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Belmont",
+    "opp": "Illinois Chicago",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -101,
+    "priced": true,
+    "p": 0.478,
+    "q": 0.478,
+    "blend_p": 0.5478,
+    "agree": 4,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-illinois-chicago-belmont",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Illinois Chicago",
+    "opp": "Belmont",
+    "site": "away",
+    "kind": "spread",
+    "line": -1.5,
+    "odds": -108,
+    "priced": true,
+    "p": 0.4954,
+    "q": 0.4954,
+    "blend_p": 0.4041,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-illinois-chicago-belmont",
+    "tip_sort": 1020,
+    "big": false,
+    "team": "Illinois Chicago",
+    "opp": "Belmont",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -120,
+    "priced": true,
+    "p": 0.522,
+    "q": 0.522,
+    "blend_p": 0.4522,
+    "agree": 1,
+    "n": 5
+   },
+   {
+    "id": "2027-01-01-unc-asheville-usc-upstate",
+    "tip_sort": 840,
+    "big": false,
+    "team": "USC Upstate",
+    "opp": "UNC Asheville",
+    "site": "home",
+    "kind": "spread",
+    "line": -1.5,
+    "odds": -104,
+    "priced": true,
+    "p": 0.485,
+    "q": 0.485,
+    "blend_p": 0.4504,
+    "agree": 1,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-unc-asheville-usc-upstate",
+    "tip_sort": 840,
+    "big": false,
+    "team": "USC Upstate",
+    "opp": "UNC Asheville",
+    "site": "home",
+    "kind": "ml",
+    "line": null,
+    "odds": -118,
+    "priced": true,
+    "p": 0.5186,
+    "q": 0.5186,
+    "blend_p": 0.4998,
+    "agree": 2,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-unc-asheville-usc-upstate",
+    "tip_sort": 840,
+    "big": false,
+    "team": "UNC Asheville",
+    "opp": "USC Upstate",
+    "site": "away",
+    "kind": "spread",
+    "line": 1.5,
+    "odds": -117,
+    "priced": true,
+    "p": 0.515,
+    "q": 0.515,
+    "blend_p": 0.5496,
+    "agree": 3,
+    "n": 4
+   },
+   {
+    "id": "2027-01-01-unc-asheville-usc-upstate",
+    "tip_sort": 840,
+    "big": false,
+    "team": "UNC Asheville",
+    "opp": "USC Upstate",
+    "site": "away",
+    "kind": "ml",
+    "line": null,
+    "odds": -102,
+    "priced": true,
+    "p": 0.4814,
+    "q": 0.4814,
+    "blend_p": 0.5002,
+    "agree": 2,
+    "n": 4
+   }
+  ]
+ },
+ "unmatched": [
+  "Westminster (UT) Griffins"
+ ]
+}

@@ -2,6 +2,7 @@
  "date": "2026-12-31",
  "generated_at": "2026-12-31T20:30:00-05:00",
  "notes": [
+  "GRADED: 25-13 picking winners (66%), average margin miss 9.2. Hammer Marquette +2.5: loss.",
   "38 D1 games on the board (36 locked at tip). Coverage: Torvik 0, Haslametrics 1, ESPN 2, DRatings 2, Massey 1, CBBD 2, DraftKings lines 2.",
   "Didn't load this run: Torvik. Those games use the remaining sources.",
   "6 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
@@ -146,7 +147,30 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±1%)",
-   "result": null
+   "result": {
+    "label": "Won by 46, 19.4 better our number",
+    "tags": [],
+    "score": [
+     66,
+     112
+    ],
+    "model_err": 19.38,
+    "src_err": {
+     "market": 13.5,
+     "hasla": 16.92,
+     "espn": 24.26,
+     "dratings": 16.5,
+     "massey": 19.5
+    },
+    "src_tot_err": {
+     "hasla": 17.5,
+     "dratings": 12.1,
+     "massey": 12.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 14.2
+   }
   },
   {
    "id": "2026-12-31-louisiana-monroe-old-dominion",
@@ -953,7 +977,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±5%)",
-   "result": null
+   "result": {
+    "label": "Won by 12, 3.7 better our number",
+    "tags": [],
+    "score": [
+     72,
+     60
+    ],
+    "model_err": 3.69,
+    "src_err": {
+     "market": 3.5,
+     "hasla": 1.34,
+     "espn": 1.81,
+     "dratings": 3.2,
+     "massey": 4.5,
+     "cbbd": 6.91
+    },
+    "src_tot_err": {
+     "hasla": 14.8,
+     "dratings": 14.0,
+     "massey": 16.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 15.2
+   }
   },
   {
    "id": "2026-12-31-missouri-st-sam-houston-st",
@@ -2099,7 +2147,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 13, 5.8 better our number",
+    "tags": [],
+    "score": [
+     80,
+     67
+    ],
+    "model_err": 5.78,
+    "src_err": {
+     "market": 4.5,
+     "hasla": 2.9,
+     "espn": 7.63,
+     "dratings": 3.7,
+     "massey": 8.5,
+     "cbbd": 6.34
+    },
+    "src_tot_err": {
+     "hasla": 4.3,
+     "dratings": 1.5,
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 0.1
+   }
   },
   {
    "id": "2026-12-31-drexel-william-mary",
@@ -5740,7 +5812,31 @@
    },
    "tier": "Weak",
    "tier_reason": "bad loss in last 2",
-   "result": null
+   "result": {
+    "label": "Won by 2, 8.6 short of our number",
+    "tags": [],
+    "score": [
+     78,
+     80
+    ],
+    "model_err": 8.61,
+    "src_err": {
+     "market": 7.5,
+     "hasla": 12.33,
+     "espn": 7.78,
+     "dratings": 7.9,
+     "massey": 4.5,
+     "cbbd": 10.52
+    },
+    "src_tot_err": {
+     "hasla": 14.9,
+     "dratings": 11.9,
+     "massey": 17.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 14.8
+   }
   },
   {
    "id": "2026-12-31-cal-st-bakersfield-utah-valley",
@@ -6048,7 +6144,27 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±9%)",
-   "result": null
+   "result": {
+    "label": "Won by 7, 2.2 short of our number",
+    "tags": [],
+    "score": [
+     64,
+     57
+    ],
+    "model_err": 2.15,
+    "src_err": {
+     "market": 2.5,
+     "espn": 3.89,
+     "dratings": 2.2,
+     "cbbd": 6.43
+    },
+    "src_tot_err": {
+     "dratings": 19.6
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 19.6
+   }
   },
   {
    "id": "2026-12-31-utah-tech-idaho",
@@ -6193,7 +6309,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null,
+   "result": {
+    "label": "Won by 18, 13.5 better our number",
+    "tags": [],
+    "score": [
+     76,
+     94
+    ],
+    "model_err": 13.53,
+    "src_err": {
+     "market": 12.5,
+     "hasla": 14.15,
+     "espn": 13.37,
+     "dratings": 14.3,
+     "massey": 13.5,
+     "cbbd": 12.0
+    },
+    "src_tot_err": {
+     "hasla": 21.7,
+     "dratings": 13.9,
+     "massey": 14.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 16.4
+   },
    "hammer": {
     "id": "2026-12-31-utah-tech-idaho",
     "team": "Utah Tech",
@@ -6219,7 +6359,7 @@
   "agree": 5,
   "n": 5
  },
- "graded": false,
+ "graded": true,
  "longshots": {
   "v": 1,
   "trust": {
