@@ -1,7 +1,7 @@
 """The Ballgorithm daily run: grade whatever has finished, then build (or refresh) today's slate.
 
 Reads   data/raw/<date>/   (written by collect/collect.py)
-Writes  site/data/state.json, site/data/slate-<date>.json, site/data/index.json
+Writes  site/data/state.json, site/data/slate-<date>.json, site/data/index.json, site/data/teams.json
         (the long-shot finder also writes a one-time backtest onto slates from before it went live)
 
 Safe to run more than once a day: games that have already tipped keep the numbers they had, everything
@@ -536,11 +536,26 @@ def main():
               f"{sum(not d['backtest'] for d in ls['days'].values())} live days, {len(ls['days'])} in all")
     except Exception as e:
         print("long shots record failed:", type(e).__name__, str(e)[:300])
+    try:          # Track record tab: moneyline and against the spread, rebuilt from the slate files
+        import track
+        state["track"] = track.build(SITE, jload(os.path.join(ROOT, "data", "odds_backfill.json"), {}), state["updated"])
+        t = state["track"]
+        print(f"track record: straight up {t['ml']['all']['w']}-{t['ml']['all']['l']}, "
+              f"ATS {t['ats']['all']['w']}-{t['ats']['all']['l']}-{t['ats']['all']['p']}")
+    except Exception as e:
+        print("track record failed:", type(e).__name__, str(e)[:300])
     jsave(os.path.join(SITE, "state.json"), state)
     g = (rep or {}).get("graded", [])
     print(f"graded {len(g)} ({sum(x['won'] for x in g)} right), still pending {((rep or {}).get('left'))}; "
           f"today {len(slate['games'])} games, waiting {len(slate['waiting'])}, hammer "
           f"{(slate.get('hammer') or {}).get('team')} {(slate.get('hammer') or {}).get('spread')}")
+    try:          # Teams tab: every game rebuilt from the slate files, so a failure here can't touch the slate
+        import teamlog
+        tl = teamlog.build(SITE, state["updated"])
+        teamlog.save(tl, SITE)
+        print(f"teams: {len(tl['games'])} games, {sum('sc' in x for x in tl['games'])} graded")
+    except Exception as e:
+        print("teams log failed:", type(e).__name__, str(e)[:300])
     if mom_out:   # never moves the blend; saved after the board so a failure here can't touch the slate
         try:
             momentum.save(mom_out)
