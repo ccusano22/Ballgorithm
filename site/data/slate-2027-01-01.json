@@ -1,9 +1,10 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T13:32:42-05:00",
+ "generated_at": "2027-01-01T20:20:44-05:00",
  "notes": [
-  "12 D1 games on the board. Coverage: Torvik 0, Haslametrics 12, ESPN 12, DRatings 12, Massey 11, CBBD 11, DraftKings lines 12.",
+  "12 D1 games on the board (12 locked at tip). Coverage: Torvik 0, Haslametrics 0, ESPN 0, DRatings 0, Massey 0, CBBD 0, DraftKings lines 0.",
   "Didn't load this run: Torvik. Those games use the remaining sources.",
+  "CBBD joins once both teams in a game have played 5 games and its adjusted ratings are published.",
   "1 ESPN games skipped because one team isn't Division I or its name isn't recognized yet."
  ],
  "games": [
@@ -150,7 +151,31 @@
    },
    "tier": "Strong",
    "tier_reason": "4 core systems agree (win chance ±2%)",
-   "result": null,
+   "result": {
+    "label": "Won by 28, 16.8 better our number",
+    "tags": [],
+    "score": [
+     54,
+     82
+    ],
+    "model_err": 16.81,
+    "src_err": {
+     "market": 14.5,
+     "hasla": 16.99,
+     "espn": 14.97,
+     "dratings": 17.6,
+     "massey": 17.5,
+     "cbbd": 16.84
+    },
+    "src_tot_err": {
+     "hasla": 3.5,
+     "dratings": 5.4,
+     "massey": 5.5
+    },
+    "won": true,
+    "hammer": "loss",
+    "total_err": 4.9
+   },
    "hammer": {
     "id": "2027-01-01-canisius-marist",
     "team": "Canisius",
@@ -306,7 +331,31 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±7%)",
-   "result": null
+   "result": {
+    "label": "Won by 21, 6.8 better our number",
+    "tags": [],
+    "score": [
+     67,
+     88
+    ],
+    "model_err": 6.85,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 4.62,
+     "espn": 6.79,
+     "dratings": 6.3,
+     "massey": 13.5,
+     "cbbd": 2.55
+    },
+    "src_tot_err": {
+     "hasla": 4.7,
+     "dratings": 0.7,
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.4
+   }
   },
   {
    "id": "2027-01-01-iona-siena",
@@ -451,7 +500,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 13, 5.2 better our number",
+    "tags": [],
+    "score": [
+     71,
+     84
+    ],
+    "model_err": 5.25,
+    "src_err": {
+     "market": 5.5,
+     "hasla": 2.6,
+     "espn": 6.57,
+     "dratings": 5.0,
+     "massey": 8.5,
+     "cbbd": 3.02
+    },
+    "src_tot_err": {
+     "hasla": 7.1,
+     "dratings": 5.0,
+     "massey": 3.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.4
+   }
   },
   {
    "id": "2027-01-01-fairfield-rider",
@@ -741,7 +814,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 18, 11.2 better our number",
+    "tags": [],
+    "score": [
+     72,
+     90
+    ],
+    "model_err": 11.18,
+    "src_err": {
+     "market": 12.5,
+     "hasla": 14.41,
+     "espn": 8.71,
+     "dratings": 12.3,
+     "massey": 8.5,
+     "cbbd": 12.13
+    },
+    "src_tot_err": {
+     "hasla": 2.8,
+     "dratings": 2.7,
+     "massey": 1.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 2.3
+   }
   },
   {
    "id": "2027-01-01-niagara-sacred-heart",
@@ -886,7 +983,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 17, 11.8 better our number",
+    "tags": [],
+    "score": [
+     72,
+     89
+    ],
+    "model_err": 11.83,
+    "src_err": {
+     "market": 11.5,
+     "hasla": 12.36,
+     "espn": 10.04,
+     "dratings": 12.1,
+     "massey": 11.5,
+     "cbbd": 13.52
+    },
+    "src_tot_err": {
+     "hasla": 0.5,
+     "dratings": 9.7,
+     "massey": 6.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 5.5
+   }
   },
   {
    "id": "2027-01-01-charleston-southern-longwood",
@@ -1031,7 +1152,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 4",
+    "tags": [],
+    "score": [
+     75,
+     71
+    ],
+    "model_err": 8.97,
+    "src_err": {
+     "market": 8.5,
+     "hasla": 8.4,
+     "espn": 10.76,
+     "dratings": 8.0,
+     "massey": 9.5,
+     "cbbd": 7.59
+    },
+    "src_tot_err": {
+     "hasla": 17.8,
+     "dratings": 14.8,
+     "massey": 13.5
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 15.2
+   }
   },
   {
    "id": "2027-01-01-merrimack-manhattan",
@@ -1174,7 +1319,30 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 4, on our number",
+    "tags": [],
+    "score": [
+     72,
+     68
+    ],
+    "model_err": 0.12,
+    "src_err": {
+     "market": 0.5,
+     "hasla": 0.55,
+     "espn": 1.13,
+     "dratings": 0.6,
+     "massey": 0.5
+    },
+    "src_tot_err": {
+     "hasla": 6.1,
+     "dratings": 6.4,
+     "massey": 0.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.3
+   }
   },
   {
    "id": "2027-01-01-saint-peter-s-quinnipiac",
@@ -1319,7 +1487,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 1, 2.7 short of our number",
+    "tags": [],
+    "score": [
+     60,
+     61
+    ],
+    "model_err": 2.72,
+    "src_err": {
+     "market": 2.5,
+     "hasla": 1.14,
+     "espn": 4.16,
+     "dratings": 3.1,
+     "massey": 3.5,
+     "cbbd": 1.88
+    },
+    "src_tot_err": {
+     "hasla": 3.4,
+     "dratings": 10.1,
+     "massey": 16.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 10.1
+   }
   },
   {
    "id": "2027-01-01-presbyterian-radford",
@@ -1464,7 +1656,31 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Won by 8, 4.9 better our number",
+    "tags": [],
+    "score": [
+     69,
+     77
+    ],
+    "model_err": 4.94,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 7.46,
+     "espn": 3.12,
+     "dratings": 5.0,
+     "massey": 3.5,
+     "cbbd": 5.87
+    },
+    "src_tot_err": {
+     "hasla": 4.6,
+     "dratings": 3.4,
+     "massey": 2.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 1.5
+   }
   },
   {
    "id": "2027-01-01-illinois-chicago-belmont",
@@ -1609,7 +1825,31 @@
    },
    "tier": "Mid",
    "tier_reason": "some source disagreement (win chance ±8%)",
-   "result": null
+   "result": {
+    "label": "Won by 12, 10.5 better our number",
+    "tags": [],
+    "score": [
+     66,
+     78
+    ],
+    "model_err": 10.52,
+    "src_err": {
+     "market": 13.5,
+     "hasla": 10.2,
+     "espn": 11.83,
+     "dratings": 13.6,
+     "massey": 6.5,
+     "cbbd": 10.09
+    },
+    "src_tot_err": {
+     "hasla": 10.9,
+     "dratings": 5.4,
+     "massey": 0.5
+    },
+    "won": true,
+    "hammer": null,
+    "total_err": 4.9
+   }
   },
   {
    "id": "2027-01-01-unc-asheville-usc-upstate",
@@ -1751,7 +1991,29 @@
    },
    "tier": "Mid",
    "tier_reason": "thin margin",
-   "result": null
+   "result": {
+    "label": "Lost by 8",
+    "tags": [],
+    "score": [
+     68,
+     76
+    ],
+    "model_err": 8.01,
+    "src_err": {
+     "market": 6.5,
+     "hasla": 6.35,
+     "espn": 9.42,
+     "dratings": 8.6,
+     "cbbd": 7.38
+    },
+    "src_tot_err": {
+     "hasla": 3.3,
+     "dratings": 2.2
+    },
+    "won": false,
+    "hammer": null,
+    "total_err": 0.2
+   }
   }
  ],
  "waiting": [],
@@ -1778,8 +2040,8 @@
    "mae_ours": 9.66,
    "mae_dk": 9.34
   },
-  "legs": 48,
-  "games": 12,
+  "legs": 0,
+  "games": 0,
   "targets": {
    "500": {
     "pick": {
@@ -2849,824 +3111,7 @@
     ]
    }
   },
-  "menu": [
-   {
-    "id": "2027-01-01-canisius-marist",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Marist",
-    "opp": "Canisius",
-    "site": "home",
-    "kind": "spread",
-    "line": -13.5,
-    "odds": -107,
-    "priced": true,
-    "p": 0.493,
-    "q": 0.493,
-    "blend_p": 0.4242,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-canisius-marist",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Marist",
-    "opp": "Canisius",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -960,
-    "priced": true,
-    "p": 0.8964,
-    "q": 0.8964,
-    "blend_p": 0.8226,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-canisius-marist",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Canisius",
-    "opp": "Marist",
-    "site": "away",
-    "kind": "spread",
-    "line": 13.5,
-    "odds": -113,
-    "priced": true,
-    "p": 0.507,
-    "q": 0.507,
-    "blend_p": 0.5758,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-canisius-marist",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Canisius",
-    "opp": "Marist",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 680,
-    "priced": true,
-    "p": 0.1036,
-    "q": 0.1036,
-    "blend_p": 0.1774,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-drake-murray-st",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Murray St.",
-    "opp": "Drake",
-    "site": "home",
-    "kind": "spread",
-    "line": -15.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5,
-    "q": 0.5,
-    "blend_p": 0.4573,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-drake-murray-st",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Murray St.",
-    "opp": "Drake",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -1620,
-    "priced": true,
-    "p": 0.9346,
-    "q": 0.9346,
-    "blend_p": 0.8692,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-drake-murray-st",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Drake",
-    "opp": "Murray St.",
-    "site": "away",
-    "kind": "spread",
-    "line": 15.5,
-    "odds": -110,
-    "priced": true,
-    "p": 0.5,
-    "q": 0.5,
-    "blend_p": 0.5427,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-drake-murray-st",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Drake",
-    "opp": "Murray St.",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 1020,
-    "priced": true,
-    "p": 0.0654,
-    "q": 0.0654,
-    "blend_p": 0.1308,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-iona-siena",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Siena",
-    "opp": "Iona",
-    "site": "home",
-    "kind": "spread",
-    "line": -7.5,
-    "odds": -111,
-    "priced": true,
-    "p": 0.5023,
-    "q": 0.5023,
-    "blend_p": 0.5081,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-iona-siena",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Siena",
-    "opp": "Iona",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -353,
-    "priced": true,
-    "p": 0.764,
-    "q": 0.764,
-    "blend_p": 0.7364,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-iona-siena",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Iona",
-    "opp": "Siena",
-    "site": "away",
-    "kind": "spread",
-    "line": 7.5,
-    "odds": -109,
-    "priced": true,
-    "p": 0.4977,
-    "q": 0.4977,
-    "blend_p": 0.4919,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-iona-siena",
-    "tip_sort": 900,
-    "big": false,
-    "team": "Iona",
-    "opp": "Siena",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 281,
-    "priced": true,
-    "p": 0.236,
-    "q": 0.236,
-    "blend_p": 0.2636,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-fairfield-rider",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Rider",
-    "opp": "Fairfield",
-    "site": "home",
-    "kind": "spread",
-    "line": 9.5,
-    "odds": -116,
-    "priced": true,
-    "p": 0.5139,
-    "q": 0.5139,
-    "blend_p": 0.5647,
-    "agree": 4,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-fairfield-rider",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Rider",
-    "opp": "Fairfield",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 351,
-    "priced": true,
-    "p": 0.1955,
-    "q": 0.1955,
-    "blend_p": 0.2706,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-fairfield-rider",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Fairfield",
-    "opp": "Rider",
-    "site": "away",
-    "kind": "spread",
-    "line": -9.5,
-    "odds": -104,
-    "priced": true,
-    "p": 0.4861,
-    "q": 0.4861,
-    "blend_p": 0.4353,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-fairfield-rider",
-    "tip_sort": 1140,
-    "big": false,
-    "team": "Fairfield",
-    "opp": "Rider",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -450,
-    "priced": true,
-    "p": 0.8045,
-    "q": 0.8045,
-    "blend_p": 0.7294,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-gardner-webb-winthrop",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Winthrop",
-    "opp": "Gardner Webb",
-    "site": "home",
-    "kind": "spread",
-    "line": -5.5,
-    "odds": -115,
-    "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
-    "blend_p": 0.5429,
-    "agree": 4,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-gardner-webb-winthrop",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Winthrop",
-    "opp": "Gardner Webb",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -245,
-    "priced": true,
-    "p": 0.6925,
-    "q": 0.6925,
-    "blend_p": 0.7109,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-gardner-webb-winthrop",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Gardner Webb",
-    "opp": "Winthrop",
-    "site": "away",
-    "kind": "spread",
-    "line": 5.5,
-    "odds": -105,
-    "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
-    "blend_p": 0.4571,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-gardner-webb-winthrop",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Gardner Webb",
-    "opp": "Winthrop",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 200,
-    "priced": true,
-    "p": 0.3075,
-    "q": 0.3075,
-    "blend_p": 0.2891,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-niagara-sacred-heart",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Sacred Heart",
-    "opp": "Niagara",
-    "site": "home",
-    "kind": "spread",
-    "line": -5.5,
-    "odds": -114,
-    "priced": true,
-    "p": 0.5093,
-    "q": 0.5093,
-    "blend_p": 0.4891,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-niagara-sacred-heart",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Sacred Heart",
-    "opp": "Niagara",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -239,
-    "priced": true,
-    "p": 0.687,
-    "q": 0.687,
-    "blend_p": 0.6652,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-niagara-sacred-heart",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Niagara",
-    "opp": "Sacred Heart",
-    "site": "away",
-    "kind": "spread",
-    "line": 5.5,
-    "odds": -106,
-    "priced": true,
-    "p": 0.4907,
-    "q": 0.4907,
-    "blend_p": 0.5109,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-niagara-sacred-heart",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Niagara",
-    "opp": "Sacred Heart",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 195,
-    "priced": true,
-    "p": 0.313,
-    "q": 0.313,
-    "blend_p": 0.3348,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-charleston-southern-longwood",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Longwood",
-    "opp": "Charleston Southern",
-    "site": "home",
-    "kind": "spread",
-    "line": -4.5,
-    "odds": -114,
-    "priced": true,
-    "p": 0.5093,
-    "q": 0.5093,
-    "blend_p": 0.5155,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-charleston-southern-longwood",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Longwood",
-    "opp": "Charleston Southern",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -198,
-    "priced": true,
-    "p": 0.6446,
-    "q": 0.6446,
-    "blend_p": 0.6594,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-charleston-southern-longwood",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Charleston Southern",
-    "opp": "Longwood",
-    "site": "away",
-    "kind": "spread",
-    "line": 4.5,
-    "odds": -106,
-    "priced": true,
-    "p": 0.4907,
-    "q": 0.4907,
-    "blend_p": 0.4845,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-charleston-southern-longwood",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Charleston Southern",
-    "opp": "Longwood",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 162,
-    "priced": true,
-    "p": 0.3554,
-    "q": 0.3554,
-    "blend_p": 0.3406,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-merrimack-manhattan",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Manhattan",
-    "opp": "Merrimack",
-    "site": "home",
-    "kind": "spread",
-    "line": 4.5,
-    "odds": -117,
-    "priced": true,
-    "p": 0.5163,
-    "q": 0.5163,
-    "blend_p": 0.5205,
-    "agree": 2,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-merrimack-manhattan",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Manhattan",
-    "opp": "Merrimack",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": 147,
-    "priced": true,
-    "p": 0.3789,
-    "q": 0.3789,
-    "blend_p": 0.3741,
-    "agree": 0,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-merrimack-manhattan",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Merrimack",
-    "opp": "Manhattan",
-    "site": "away",
-    "kind": "spread",
-    "line": -4.5,
-    "odds": -103,
-    "priced": true,
-    "p": 0.4837,
-    "q": 0.4837,
-    "blend_p": 0.4795,
-    "agree": 1,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-merrimack-manhattan",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Merrimack",
-    "opp": "Manhattan",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -179,
-    "priced": true,
-    "p": 0.6211,
-    "q": 0.6211,
-    "blend_p": 0.6259,
-    "agree": 4,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-saint-peter-s-quinnipiac",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Quinnipiac",
-    "opp": "Saint Peter's",
-    "site": "home",
-    "kind": "spread",
-    "line": -3.5,
-    "odds": -115,
-    "priced": true,
-    "p": 0.5116,
-    "q": 0.5116,
-    "blend_p": 0.5073,
-    "agree": 3,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-saint-peter-s-quinnipiac",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Quinnipiac",
-    "opp": "Saint Peter's",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -185,
-    "priced": true,
-    "p": 0.629,
-    "q": 0.629,
-    "blend_p": 0.6207,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-saint-peter-s-quinnipiac",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Saint Peter's",
-    "opp": "Quinnipiac",
-    "site": "away",
-    "kind": "spread",
-    "line": 3.5,
-    "odds": -105,
-    "priced": true,
-    "p": 0.4884,
-    "q": 0.4884,
-    "blend_p": 0.4927,
-    "agree": 2,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-saint-peter-s-quinnipiac",
-    "tip_sort": 840,
-    "big": false,
-    "team": "Saint Peter's",
-    "opp": "Quinnipiac",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": 152,
-    "priced": true,
-    "p": 0.371,
-    "q": 0.371,
-    "blend_p": 0.3793,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-presbyterian-radford",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Radford",
-    "opp": "Presbyterian",
-    "site": "home",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -106,
-    "priced": true,
-    "p": 0.4907,
-    "q": 0.4907,
-    "blend_p": 0.5511,
-    "agree": 4,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-presbyterian-radford",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Radford",
-    "opp": "Presbyterian",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -120,
-    "priced": true,
-    "p": 0.522,
-    "q": 0.522,
-    "blend_p": 0.5994,
-    "agree": 5,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-presbyterian-radford",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Presbyterian",
-    "opp": "Radford",
-    "site": "away",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -114,
-    "priced": true,
-    "p": 0.5093,
-    "q": 0.5093,
-    "blend_p": 0.4489,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-presbyterian-radford",
-    "tip_sort": 960,
-    "big": false,
-    "team": "Presbyterian",
-    "opp": "Radford",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -101,
-    "priced": true,
-    "p": 0.478,
-    "q": 0.478,
-    "blend_p": 0.4006,
-    "agree": 0,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-illinois-chicago-belmont",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Belmont",
-    "opp": "Illinois Chicago",
-    "site": "home",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -112,
-    "priced": true,
-    "p": 0.5046,
-    "q": 0.5046,
-    "blend_p": 0.5959,
-    "agree": 4,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-illinois-chicago-belmont",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Belmont",
-    "opp": "Illinois Chicago",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -101,
-    "priced": true,
-    "p": 0.478,
-    "q": 0.478,
-    "blend_p": 0.5478,
-    "agree": 4,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-illinois-chicago-belmont",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Illinois Chicago",
-    "opp": "Belmont",
-    "site": "away",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -108,
-    "priced": true,
-    "p": 0.4954,
-    "q": 0.4954,
-    "blend_p": 0.4041,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-illinois-chicago-belmont",
-    "tip_sort": 1020,
-    "big": false,
-    "team": "Illinois Chicago",
-    "opp": "Belmont",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -120,
-    "priced": true,
-    "p": 0.522,
-    "q": 0.522,
-    "blend_p": 0.4522,
-    "agree": 1,
-    "n": 5
-   },
-   {
-    "id": "2027-01-01-unc-asheville-usc-upstate",
-    "tip_sort": 840,
-    "big": false,
-    "team": "USC Upstate",
-    "opp": "UNC Asheville",
-    "site": "home",
-    "kind": "spread",
-    "line": -1.5,
-    "odds": -104,
-    "priced": true,
-    "p": 0.485,
-    "q": 0.485,
-    "blend_p": 0.4504,
-    "agree": 1,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-unc-asheville-usc-upstate",
-    "tip_sort": 840,
-    "big": false,
-    "team": "USC Upstate",
-    "opp": "UNC Asheville",
-    "site": "home",
-    "kind": "ml",
-    "line": null,
-    "odds": -118,
-    "priced": true,
-    "p": 0.5186,
-    "q": 0.5186,
-    "blend_p": 0.4998,
-    "agree": 2,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-unc-asheville-usc-upstate",
-    "tip_sort": 840,
-    "big": false,
-    "team": "UNC Asheville",
-    "opp": "USC Upstate",
-    "site": "away",
-    "kind": "spread",
-    "line": 1.5,
-    "odds": -117,
-    "priced": true,
-    "p": 0.515,
-    "q": 0.515,
-    "blend_p": 0.5496,
-    "agree": 3,
-    "n": 4
-   },
-   {
-    "id": "2027-01-01-unc-asheville-usc-upstate",
-    "tip_sort": 840,
-    "big": false,
-    "team": "UNC Asheville",
-    "opp": "USC Upstate",
-    "site": "away",
-    "kind": "ml",
-    "line": null,
-    "odds": -102,
-    "priced": true,
-    "p": 0.4814,
-    "q": 0.4814,
-    "blend_p": 0.5002,
-    "agree": 2,
-    "n": 4
-   }
-  ]
+  "menu": []
  },
  "unmatched": [
   "Westminster (UT) Griffins"
